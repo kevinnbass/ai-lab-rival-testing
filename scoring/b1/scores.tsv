@@ -1,0 +1,265 @@
+tester	target	var	lo	base	hi	facts	reason
+Amazon	Anthropic	NEEDS	0	0	2	h3-021,h3-022,h3-023	Claude in Alexa+ and for staff, being reduced; models are not in the printed list; high value if they count, size unknown
+Amazon	Cohere	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Amazon	Google	NEEDS	0	0	0	h3-042,h3-109	Network link only, no contract found
+Amazon	Meta	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Amazon	Microsoft	NEEDS	0	1	2	h3-043	Reported $1B Microsoft 365 licence of 2023; cloud software rather than computing, present status unknown
+Amazon	Mistral	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Amazon	Nvidia	NEEDS	2	2	3	h3-033,h3-034	More than 1 million GPUs being added, price undisclosed; own Trainium as alternative
+Amazon	OpenAI	NEEDS	0	0	1	h1-025,h3-016	Customised OpenAI models for Amazon applications; models are not in the printed list; high value if they count
+Amazon	Reflection	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Amazon	SpaceX	NEEDS	0	0	1	h3-037	13 Falcon 9 launches bought; launches are not in the printed list and no price found
+Amazon	Thinking Machines	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Anthropic	Amazon	NEEDS	3	3	3	h3-018,s0-010	Own prospectus: relies on Amazon; primary training and cloud provider
+Anthropic	Cohere	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Anthropic	Google	NEEDS	3	3	3	h1-073,h2-058,s0-011	Own prospectus: relies on Google
+Anthropic	Meta	NEEDS	0	0	0	h3-069,h3-070	Talks only; Meta declined
+Anthropic	Microsoft	NEEDS	3	3	3	h1-073,s0-012	Own prospectus: relies on Microsoft
+Anthropic	Mistral	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Anthropic	Nvidia	NEEDS	2	3	3	s0-013,h2-019,h1-068	Own prospectus names Nvidia partnership as giving access to compute and SpaceX capacity runs on its GPUs; low 2 because one of four chip families and not in the reliance sentence
+Anthropic	OpenAI	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Anthropic	Reflection	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Anthropic	SpaceX	NEEDS	2	3	3	h2-013,h2-014,h2-015,s0-005,s0-006,s0-007,s0-008,s0-009,s0-013	About $37B a year against 16.5, 11 and 7.2 for the three clouds, about half of these four; low 2 because 13% of all committed spend, not in the reliance sentence, 90-day exit
+Anthropic	Thinking Machines	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Cohere	Amazon	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Cohere	Anthropic	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Cohere	Google	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Cohere	Meta	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Cohere	Microsoft	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Cohere	Mistral	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Cohere	Nvidia	NEEDS	0	0	0	s0-036	Nvidia is an investor; no supply fact
+Cohere	OpenAI	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Cohere	Reflection	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Cohere	SpaceX	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Cohere	Thinking Machines	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Google	Amazon	NEEDS	0	0	0	h2-083,h3-042	No payment found; the joint network link is not a supply contract
+Google	Anthropic	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Google	Cohere	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Google	Meta	NEEDS	0	0	0	h2-081	None found
+Google	Microsoft	NEEDS	0	0	0	h2-082	None found
+Google	Mistral	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Google	Nvidia	NEEDS	1	2	3	h2-079,h2-080,h2-019	Offers Nvidia systems in its cloud, price undisclosed, own TPUs as alternative
+Google	OpenAI	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Google	Reflection	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Google	SpaceX	NEEDS	2	2	2	h2-017,h2-019,h2-020	$920M a month, with large computing of its own
+Google	Thinking Machines	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Meta	Amazon	NEEDS	2	2	2	h3-055,h3-056	Multibillion Graviton deal and Bedrock at scale; alternatives in use
+Meta	Anthropic	NEEDS	0	0	2	h3-062,h3-063,h3-066	Hundreds of millions a month on Claude; models are not in the printed list; high value if they count
+Meta	Cohere	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Meta	Google	NEEDS	2	2	2	h2-064,h2-065,h2-066,h3-054	$10B cloud deal and a multibillion TPU deal reported signed; many alternatives; larger deals unsigned
+Meta	Microsoft	NEEDS	1	1	1	h1-078,h3-059,h3-106	Model access through Azure, hundreds of millions a year; no raw computing contract found
+Meta	Mistral	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Meta	Nvidia	NEEDS	2	3	3	h3-048,h3-072,h3-076	Millions of Nvidia GPUs, probably over a third of its computing; low 2 because no price and 6 GW of AMD is an alternative
+Meta	OpenAI	NEEDS	0	0	1	h3-060	Used OpenAI models to assess its own; models are not in the printed list; high value if they count
+Meta	Reflection	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Meta	SpaceX	NEEDS	0	0	0	h2-024,h3-105	None found
+Meta	Thinking Machines	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Microsoft	Amazon	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Microsoft	Anthropic	NEEDS	0	0	2	h1-062,h1-063,h1-064	Pays a lot for Claude in Copilot and is cutting it; models are not in the printed list; high value if they count
+Microsoft	Cohere	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Microsoft	Google	NEEDS	0	0	0	h1-084,h2-075	None found
+Microsoft	Meta	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Microsoft	Mistral	NEEDS	2	2	2	h1-077	Multibillion commitment for Mistral GPU capacity; large computing of its own
+Microsoft	Nvidia	NEEDS	1	2	3	h1-085,s0-013	Its cloud runs Nvidia GPUs (Anthropic prospectus) but no purchase size or contract is printed; $1B or more is an inference
+Microsoft	OpenAI	NEEDS	0	0	3	h1-044,h1-059,h1-060,h1-061	Needs OpenAI's models and IP, not chips, computing, cloud or shop; high 3 if models count, since its filing says its AI strategy depends on such partners
+Microsoft	Reflection	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Microsoft	SpaceX	NEEDS	0	0	0	h1-083	None found
+Microsoft	Thinking Machines	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Mistral	Amazon	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Mistral	Anthropic	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Mistral	Cohere	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Mistral	Google	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Mistral	Meta	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Mistral	Microsoft	NEEDS	0	1	2	h1-077	Microsoft customers get Mistral's models, read as a shop; otherwise Microsoft is the buyer
+Mistral	Nvidia	NEEDS	0	0	2	h5-094,h5-095,h6-070	Joint model work, but no fact states that Nvidia supplies its chips or computing
+Mistral	OpenAI	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Mistral	Reflection	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Mistral	SpaceX	NEEDS	0	0	0	h2-025	None found; talks only
+Mistral	Thinking Machines	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Nvidia	Amazon	NEEDS	1	1	2	h3-036	Nvidia signed an AWS agreement; size not printed
+Nvidia	Anthropic	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Nvidia	Cohere	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Nvidia	Google	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Nvidia	Meta	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Nvidia	Microsoft	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Nvidia	Mistral	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Nvidia	OpenAI	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Nvidia	Reflection	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Nvidia	SpaceX	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Nvidia	Thinking Machines	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+OpenAI	Amazon	NEEDS	2	2	3	h1-022,h1-024,h1-026	$138B contract, 2 GW Trainium, alternatives in use; also on OpenAI's own list of clouds
+OpenAI	Anthropic	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+OpenAI	Cohere	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+OpenAI	Google	NEEDS	1	2	3	h1-026,h1-027,h1-028,h2-069	OpenAI lists Google Cloud among its clouds and rents its chips; size undisclosed; its models are to be sold there. Named in a list, not called relied on
+OpenAI	Meta	NEEDS	0	0	1	h1-035,h5-193,h5-195	No contract; WhatsApp was an outlet for ChatGPT until Meta closed it, EU ordered access restored, return not checked
+OpenAI	Microsoft	NEEDS	3	3	3	h1-021,h1-045,h1-046	OpenAI names Microsoft its primary cloud partner; $250B Azure contract
+OpenAI	Mistral	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+OpenAI	Nvidia	NEEDS	3	3	3	h1-029,h1-030	OpenAI says its training fleet and most of its inference run on Nvidia
+OpenAI	Reflection	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+OpenAI	SpaceX	NEEDS	0	1	1	h2-087,h2-088	SpaceX's Cursor/Grok Build is a shop where OpenAI models are sold; terms undisclosed, OpenAI had been willing to leave
+OpenAI	Thinking Machines	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Reflection	Amazon	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Reflection	Anthropic	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Reflection	Cohere	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Reflection	Google	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Reflection	Meta	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Reflection	Microsoft	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Reflection	Mistral	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Reflection	Nvidia	NEEDS	1	2	3	h2-022,h2-023	All its known computing is Nvidia chips, but bought from SpaceX, not from Nvidia
+Reflection	OpenAI	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Reflection	SpaceX	NEEDS	3	3	3	h2-022,h2-023,s0-024	First and only known computing contract, $1.8B a year
+Reflection	Thinking Machines	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+SpaceX	Amazon	NEEDS	1	1	1	h3-041,h2-102	AWS sells Grok: a shop; size not printed
+SpaceX	Anthropic	NEEDS	0	0	1	h5-192	Claude models offered in Cursor; models are not in the printed list; high value if they count
+SpaceX	Cohere	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+SpaceX	Google	NEEDS	1	1	1	h2-102	Google Cloud sells Grok: a shop; size not printed
+SpaceX	Meta	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+SpaceX	Microsoft	NEEDS	1	1	1	h1-080,h1-083	Microsoft Foundry sells Grok: a shop; no contract of $1B or more found
+SpaceX	Mistral	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+SpaceX	Nvidia	NEEDS	3	3	3	h2-036,h2-037,h2-039	Musk said the build-out is exclusively Nvidia; up to $51.3B of leased GPU equipment, chip maker named by press
+SpaceX	OpenAI	NEEDS	0	0	1	h2-087,h2-089	OpenAI supplies models for Grok Build; models are not chips, computing, cloud or shop; high value if they count
+SpaceX	Reflection	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+SpaceX	Thinking Machines	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Thinking Machines	Amazon	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Thinking Machines	Anthropic	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Thinking Machines	Cohere	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Thinking Machines	Google	NEEDS	2	2	3	h2-074,s0-029	Single-digit billions of Google Cloud, not exclusive; high 3 if it is a third of its computing
+Thinking Machines	Meta	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Thinking Machines	Microsoft	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Thinking Machines	Mistral	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Thinking Machines	Nvidia	NEEDS	3	3	3	s0-028,h2-074	At least 1 GW of Nvidia systems; the Google contract is Nvidia hardware too
+Thinking Machines	OpenAI	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Thinking Machines	Reflection	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Thinking Machines	SpaceX	NEEDS	0	0	0	none	No fact shows a supply from target to tester
+Amazon	Anthropic	RIVAL	3	3	3	h3-019,s0-017	Anthropic prospectus: Amazon's models compete with ours
+Amazon	Cohere	RIVAL	1	2	2	h3-025,h6-071	No fact on the pair itself, but both offer general models
+Amazon	Google	RIVAL	2	2	3	s0-016,h3-025	Both offer models through their clouds, per Anthropic's prospectus; neither names the other
+Amazon	Meta	RIVAL	2	2	3	h3-025,h3-083,h3-084	Both sell or release general models; no filing names the other
+Amazon	Microsoft	RIVAL	2	3	3	h1-066,s0-016	Microsoft's 2024 filing names Amazon as rival in AI products; low 2 because newer filings name nobody
+Amazon	Mistral	RIVAL	1	2	2	h3-025,h6-069	No fact on the pair itself, but both offer general models
+Amazon	Nvidia	RIVAL	2	2	2	h3-035,s0-022	Rivals in chips
+Amazon	OpenAI	RIVAL	2	2	3	h3-023,h3-024,h3-025	Both sell general models and coding tools (Kiro, Codex); no filing names the other
+Amazon	Reflection	RIVAL	1	2	2	h3-025,h6-073	No fact on the pair itself, but both offer general models
+Amazon	SpaceX	RIVAL	1	2	2	h3-040,h3-041,h3-025	Named rival in satellites, left out of the SpaceX list of AI rivals; both sell general models
+Amazon	Thinking Machines	RIVAL	1	2	2	h3-025,h6-072	No fact on the pair itself, but both offer general models
+Anthropic	Cohere	RIVAL	1	2	2	h6-058,h6-071	No fact on the pair itself, but both offer general models
+Anthropic	Google	RIVAL	3	3	3	h2-059,s0-014	Prospectus: primary competitor
+Anthropic	Meta	RIVAL	2	3	3	h3-082,h3-083,h3-049	Both sell top closed models and coding agents; no filing names the pair
+Anthropic	Microsoft	RIVAL	3	3	3	h1-066,h1-074,s0-016	Named by both sides
+Anthropic	Mistral	RIVAL	2	2	3	h5-204,h6-069	Both sell general models; Mistral's chief speaks of US competitors without naming
+Anthropic	Nvidia	RIVAL	1	1	2	h6-067,s0-013	Nvidia gives away general models but mainly supplies chips
+Anthropic	OpenAI	RIVAL	3	3	3	s0-015	Prospectus: primary competitor
+Anthropic	Reflection	RIVAL	1	2	2	h6-058,h6-073	No fact on the pair itself, but both offer general models
+Anthropic	SpaceX	RIVAL	3	3	3	h2-031	SpaceX prospectus: key competitor
+Anthropic	Thinking Machines	RIVAL	1	2	2	h6-058,h6-072	No fact on the pair itself, but both offer general models
+Cohere	Google	RIVAL	1	2	2	h6-071,h6-059	No fact on the pair itself, but both offer general models
+Cohere	Meta	RIVAL	1	2	2	h6-071,h6-062	No fact on the pair itself, but both offer general models
+Cohere	Microsoft	RIVAL	1	2	2	h6-071,h6-064	No fact on the pair itself, but both offer general models
+Cohere	Mistral	RIVAL	1	2	3	h6-068,h6-069,h6-071	No fact on the pair, but both offer general open-weight models
+Cohere	Nvidia	RIVAL	1	1	2	h6-067,h6-071,s0-036	Both release open models; Nvidia is mainly chip maker and investor
+Cohere	OpenAI	RIVAL	1	2	2	h6-071,h6-056	No fact on the pair itself, but both offer general models
+Cohere	Reflection	RIVAL	1	2	2	h6-071,h6-073	No fact on the pair itself, but both offer general models
+Cohere	SpaceX	RIVAL	1	2	2	h6-071,h6-061	No fact on the pair itself, but both offer general models
+Cohere	Thinking Machines	RIVAL	1	2	2	h6-071,h6-072	No fact on the pair itself, but both offer general models
+Google	Meta	RIVAL	2	3	3	h2-105,h3-082,h3-083	Both sell top closed models and assistants; no filing names the pair
+Google	Microsoft	RIVAL	2	3	3	h1-066,h1-067	Microsoft's 2024 filing names Google as rival in AI products; newer filings name nobody
+Google	Mistral	RIVAL	1	2	2	h6-059,h6-069	No fact on the pair itself, but both offer general models
+Google	Nvidia	RIVAL	2	2	2	s0-021,h3-035	Rivals in chips
+Google	OpenAI	RIVAL	3	3	3	h2-070,h5-225	Both sell top models and assistants; press: fierce competitors
+Google	Reflection	RIVAL	1	2	2	h6-059,h6-073	No fact on the pair itself, but both offer general models
+Google	SpaceX	RIVAL	3	3	3	h2-032,h2-035	SpaceX prospectus: key competitor
+Google	Thinking Machines	RIVAL	1	2	2	h6-059,h6-072	No fact on the pair itself, but both offer general models
+Meta	Microsoft	RIVAL	2	3	3	h1-066,h5-194	Microsoft's 2024 filing names Meta as rival in AI products; newer filings name nobody
+Meta	Mistral	RIVAL	1	2	2	h6-062,h6-069	No fact on the pair itself, but both offer general models
+Meta	Nvidia	RIVAL	1	1	2	h6-067,h3-084,h3-074	Both release open models; Nvidia is mainly supplier and partner
+Meta	OpenAI	RIVAL	2	3	3	h3-082,h3-083,h5-193	Both sell top models and assistants; no filing names the pair
+Meta	Reflection	RIVAL	1	2	2	h6-062,h6-073	No fact on the pair itself, but both offer general models
+Meta	SpaceX	RIVAL	3	3	3	h2-033,h3-051	SpaceX prospectus: key competitor
+Meta	Thinking Machines	RIVAL	1	2	2	h6-062,h6-072	No fact on the pair itself, but both offer general models
+Microsoft	Mistral	RIVAL	1	2	2	h1-051,h1-077,h6-069	Both sell models, but Microsoft is partner and customer
+Microsoft	Nvidia	RIVAL	2	2	2	s0-023	Rivals in chips
+Microsoft	OpenAI	RIVAL	2	3	3	h1-047,h1-059,h1-066,h1-067	Named rival in Microsoft's 2024 filing; own MAI models since; newer filings name nobody
+Microsoft	Reflection	RIVAL	1	2	2	h6-064,h6-073	No fact on the pair itself, but both offer general models
+Microsoft	SpaceX	RIVAL	3	3	3	h1-081,h2-034	SpaceX prospectus: key competitor
+Microsoft	Thinking Machines	RIVAL	1	2	2	h6-064,h6-072	No fact on the pair itself, but both offer general models
+Mistral	Nvidia	RIVAL	1	1	2	h5-094,h6-067,h6-070	Both release open models but build them together
+Mistral	OpenAI	RIVAL	2	2	3	h5-205,h6-069	Both sell general models; Mistral's chief speaks of US competitors without naming
+Mistral	Reflection	RIVAL	1	2	2	h6-069,h6-073	No fact on the pair itself, but both offer general models
+Mistral	SpaceX	RIVAL	1	2	2	h2-030,h6-069	Both sell general models; SpaceX names only open source model providers in general
+Mistral	Thinking Machines	RIVAL	1	2	2	h6-069,h6-072	No fact on the pair itself, but both offer general models
+Nvidia	OpenAI	RIVAL	1	1	2	h6-067,h1-029	Nvidia gives away general models but mainly supplies chips
+Nvidia	Reflection	RIVAL	1	1	2	h5-097,h6-067,h6-073	Both release open models but are coalition partners
+Nvidia	SpaceX	RIVAL	1	1	2	h6-067,h2-037	Nvidia gives away general models but mainly supplies chips
+Nvidia	Thinking Machines	RIVAL	1	1	2	h5-098,h6-067,h6-072	Both release open models but are coalition partners
+OpenAI	Reflection	RIVAL	1	2	2	h6-056,h6-073	No fact on the pair itself, but both offer general models
+OpenAI	SpaceX	RIVAL	3	3	3	h1-082,h2-030	SpaceX prospectus: key competitor
+OpenAI	Thinking Machines	RIVAL	1	2	2	h6-056,h6-072	No fact on the pair itself, but both offer general models
+Reflection	SpaceX	RIVAL	1	2	2	h6-073,h6-061	No fact on the pair itself, but both offer general models
+Reflection	Thinking Machines	RIVAL	1	2	2	h6-073,h6-072	No fact on the pair itself, but both offer general models
+SpaceX	Thinking Machines	RIVAL	1	2	2	h6-061,h6-072	No fact on the pair itself, but both offer general models
+Amazon	Anthropic	FEUD	0	0	1	h3-020,h5-226	Reported private concern to officials, not public; nothing else found
+Amazon	Cohere	FEUD	0	0	0	none	None found
+Amazon	Google	FEUD	0	0	0	none	None found
+Amazon	Meta	FEUD	2	2	2	h3-057,h3-058	Amazon blocked Meta's Muse and accused it over credentials
+Amazon	Microsoft	FEUD	0	0	1	h5-156,h3-044,h3-110	Reported thought of a suit, none filed, dispute settled; the UK complaint is outside 24 months
+Amazon	Mistral	FEUD	0	0	0	none	None found
+Amazon	Nvidia	FEUD	0	0	0	none	None found
+Amazon	OpenAI	FEUD	0	0	0	none	None found
+Amazon	Reflection	FEUD	0	0	0	none	None found
+Amazon	SpaceX	FEUD	1	2	2	h3-038,h3-039	Formal petition to the FCC against SpaceX and an answer; satellites, not AI models
+Amazon	Thinking Machines	FEUD	0	0	0	none	None found
+Anthropic	Cohere	FEUD	0	0	0	none	None found
+Anthropic	Google	FEUD	0	0	0	h5-225	None found
+Anthropic	Meta	FEUD	1	2	2	h3-068,h5-207,h5-229,h5-234,h5-235	Money on opposite sides of the regulation fight; low 1 because it went to different races
+Anthropic	Microsoft	FEUD	0	1	1	h5-208,h5-224	Head of Microsoft AI criticised Anthropic's approach, but is not the group's chief executive; Nadella named no lab
+Anthropic	Mistral	FEUD	1	1	1	h5-203,h5-204	Mistral's chief executive criticised Anthropic
+Anthropic	Nvidia	FEUD	1	1	1	h5-206,h5-209,h5-211	Both chief executives criticised the other
+Anthropic	OpenAI	FEUD	2	2	2	h5-187,h5-188,h5-213,h5-212,h5-233,h1-089	Cut-off of access in 2025 and money on opposite sides (OpenAI side is its president's own)
+Anthropic	Reflection	FEUD	0	0	0	none	None found
+Anthropic	SpaceX	FEUD	1	2	2	h5-189,h5-216,h5-217,h2-095,h2-096,h5-202	Access cut in January 2026 and insults by Musk; low 1 because since taken back
+Anthropic	Thinking Machines	FEUD	0	0	0	none	None found
+Cohere	Google	FEUD	0	0	0	none	None found
+Cohere	Meta	FEUD	0	0	0	none	None found
+Cohere	Microsoft	FEUD	0	0	0	none	None found
+Cohere	Mistral	FEUD	0	0	0	none	None found
+Cohere	Nvidia	FEUD	0	0	0	none	None found
+Cohere	OpenAI	FEUD	0	0	0	none	None found
+Cohere	Reflection	FEUD	0	0	0	none	None found
+Cohere	SpaceX	FEUD	0	0	0	none	None found
+Cohere	Thinking Machines	FEUD	0	0	0	none	None found
+Google	Meta	FEUD	0	0	0	none	None found
+Google	Microsoft	FEUD	0	0	0	h3-044	The UK licensing complaint is outside 24 months
+Google	Mistral	FEUD	0	0	0	none	None found
+Google	Nvidia	FEUD	0	0	0	none	None found
+Google	OpenAI	FEUD	0	1	1	h5-219	Mild criticism by the chief of Google DeepMind, not of the parent
+Google	Reflection	FEUD	0	0	0	none	None found
+Google	SpaceX	FEUD	0	0	1	h2-097	None confirmed; unopened press leads on Musk criticism
+Google	Thinking Machines	FEUD	0	0	0	none	None found
+Meta	Microsoft	FEUD	1	2	2	h5-194,h5-195	WhatsApp shut out Copilot; general rule, EU order against it since
+Meta	Mistral	FEUD	0	0	0	none	None found
+Meta	Nvidia	FEUD	0	0	0	none	None found
+Meta	OpenAI	FEUD	1	2	2	h5-193,h5-195,h5-220	WhatsApp shut out ChatGPT; general rule, EU order against it since
+Meta	Reflection	FEUD	0	0	0	none	None found
+Meta	SpaceX	FEUD	0	0	0	none	None found
+Meta	Thinking Machines	FEUD	0	0	0	none	None found
+Microsoft	Mistral	FEUD	0	0	0	none	None found
+Microsoft	Nvidia	FEUD	0	0	0	none	None found
+Microsoft	OpenAI	FEUD	0	0	1	h5-155,h5-157,h5-223	Reported thought of a suit, none filed, dispute settled; Nadella named no lab
+Microsoft	Reflection	FEUD	0	0	0	none	None found
+Microsoft	SpaceX	FEUD	2	3	3	h1-087,h5-143	Musk, who controls SpaceX, sued Microsoft in the OpenAI case; Microsoft won in May 2026
+Microsoft	Thinking Machines	FEUD	0	0	0	none	None found
+Mistral	Nvidia	FEUD	0	0	0	none	None found
+Mistral	OpenAI	FEUD	0	1	1	h5-205	Mistral's chief accused competitors of negligence; OpenAI is the article's reading
+Mistral	Reflection	FEUD	0	0	0	none	None found
+Mistral	SpaceX	FEUD	0	0	0	none	None found
+Mistral	Thinking Machines	FEUD	0	0	0	none	None found
+Nvidia	OpenAI	FEUD	0	0	0	none	None found
+Nvidia	Reflection	FEUD	0	0	0	none	None found
+Nvidia	SpaceX	FEUD	0	0	0	none	None found
+Nvidia	Thinking Machines	FEUD	0	0	0	none	None found
+OpenAI	Reflection	FEUD	0	0	0	none	None found
+OpenAI	SpaceX	FEUD	3	3	3	h5-145,h5-148,h5-149,h5-141,h2-085	Several suits, two still alive
+OpenAI	Thinking Machines	FEUD	0	0	0	none	None found
+Reflection	SpaceX	FEUD	0	0	0	none	None found
+Reflection	Thinking Machines	FEUD	0	0	0	none	None found
+SpaceX	Thinking Machines	FEUD	0	0	0	none	None found

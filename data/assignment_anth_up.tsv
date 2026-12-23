@@ -1,0 +1,13 @@
+round	target	lead	second	lead_value	second_value	lead_share	second_share
+1	OpenAI	Mistral	SpaceX	3.5	2.0	0.54	0.42
+1	Anthropic	OpenAI	Mistral	2.5	2.5	0.95	0.53
+1	Google	OpenAI	Reflection	2.0	2.0	0.62	0.53
+1	SpaceX	Microsoft	Thinking Machines	3.0	3.0	0.47	0.42
+1	Meta	Thinking Machines	OpenAI	3.0	2.5	0.35	0.57
+1	Microsoft	Reflection	Google	3.0	2.5	0.44	0.50
+1	Amazon	Google	Reflection	3.0	2.0	0.68	0.37
+1	Nvidia	Google	Meta	1.0	0.5	0.71	0.59
+2	Mistral	Meta	SpaceX	4.0	3.0	0.37	0.29
+2	Cohere	Meta	Microsoft	4.0	3.0	0.22	0.16
+2	Thinking Machines	Anthropic	Mistral	3.0	1.0	0.25	0.13
+2	Reflection	Anthropic	Thinking Machines	3.0	1.0	0.31	0.31

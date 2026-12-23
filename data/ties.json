@@ -1,0 +1,72 @@
+{
+ "best_total": 40.0,
+ "ties": 42,
+ "fixed_seats": [
+  [
+   "Google",
+   "Amazon"
+  ],
+  [
+   "Google",
+   "Nvidia"
+  ],
+  [
+   "Meta",
+   "Nvidia"
+  ],
+  [
+   "Microsoft",
+   "SpaceX"
+  ],
+  [
+   "Mistral",
+   "Anthropic"
+  ],
+  [
+   "Mistral",
+   "OpenAI"
+  ],
+  [
+   "OpenAI",
+   "Anthropic"
+  ],
+  [
+   "OpenAI",
+   "Google"
+  ],
+  [
+   "OpenAI",
+   "Meta"
+  ],
+  [
+   "SpaceX",
+   "OpenAI"
+  ],
+  [
+   "Thinking Machines",
+   "SpaceX"
+  ]
+ ],
+ "open_seats": {
+  "Google": [
+   "Mistral",
+   "Reflection"
+  ],
+  "Meta": [
+   "Mistral",
+   "Reflection",
+   "Thinking Machines"
+  ],
+  "Microsoft": [
+   "Google",
+   "Meta",
+   "Reflection",
+   "Thinking Machines"
+  ],
+  "Amazon": [
+   "Mistral",
+   "Reflection",
+   "Thinking Machines"
+  ]
+ }
+}

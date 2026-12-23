@@ -1,0 +1,805 @@
+tester	target	var	lo	base	hi	basis	facts
+OpenAI	-	SKILL	3	3	3		h6-029,h6-092,h6-107,h6-110
+OpenAI	Anthropic	OWN	0	0	0		none
+OpenAI	Anthropic	PAID	0	0	0		none
+OpenAI	Anthropic	NEEDS	0	0	0		none
+OpenAI	Anthropic	FATE	2	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+OpenAI	Anthropic	RIVAL	3	3	3		s0-015
+OpenAI	Anthropic	FEUD	2	2	2	cut-off; money on opposite sides	h5-187,h5-212,h5-213,h5-233
+OpenAI	Google	OWN	0	0	0		none
+OpenAI	Google	PAID	0	0	0		none
+OpenAI	Google	NEEDS	1	1	2	one of five clouds, and a new shop	h1-026,h1-028
+OpenAI	Google	FATE	2	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+OpenAI	Google	RIVAL	3	3	3		h1-066,h2-035
+OpenAI	Google	FEUD	0	1	1	mild	h5-219
+OpenAI	SpaceX	OWN	0	0	0		none
+OpenAI	SpaceX	PAID	1	1	2	terms undisclosed	h2-087,h2-089
+OpenAI	SpaceX	NEEDS	0	1	1	a sales channel	h2-087
+OpenAI	SpaceX	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+OpenAI	SpaceX	RIVAL	3	3	3		h2-030
+OpenAI	SpaceX	FEUD	3	3	3	two suits pending, one lost	h5-145,h5-148,h5-142,h2-085
+OpenAI	Meta	OWN	0	0	0		none
+OpenAI	Meta	PAID	0	1	1	model use through Azure, being restricted	h3-060
+OpenAI	Meta	NEEDS	0	0	0		none
+OpenAI	Meta	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+OpenAI	Meta	RIVAL	2	3	3	assistants for the same public	h3-049,h5-193
+OpenAI	Meta	FEUD	1	2	2	shut out of WhatsApp	h5-193,h5-195
+OpenAI	Microsoft	OWN	3	3	3	24%	h1-001
+OpenAI	Microsoft	PAID	0	0	0		none
+OpenAI	Microsoft	NEEDS	3	3	3	its primary cloud	h1-045,h1-046
+OpenAI	Microsoft	FATE	2	2	3	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+OpenAI	Microsoft	RIVAL	2	3	3	named in 2024, not in 2026	h1-066
+OpenAI	Microsoft	FEUD	0	1	1	considered a suit; settled	h5-155,h5-157
+OpenAI	Amazon	OWN	2	2	2	$50.0 billion paid; about 5% in press	h1-005,h1-006,h3-015
+OpenAI	Amazon	PAID	0	1	1	staff use of Codex; custom models	h3-016,h3-023
+OpenAI	Amazon	NEEDS	2	2	3	$138 billion, with alternatives	h1-022,h1-024
+OpenAI	Amazon	FATE	1	2	2	; same safety body; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+OpenAI	Amazon	RIVAL	2	2	3	both sell coding models	h3-026
+OpenAI	Amazon	FEUD	0	0	0		none
+OpenAI	Nvidia	OWN	2	2	2	3.47%	h1-007
+OpenAI	Nvidia	PAID	0	0	0		none
+OpenAI	Nvidia	NEEDS	3	3	3	training fleet runs on Nvidia	h1-029,h1-030
+OpenAI	Nvidia	FATE	0	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+OpenAI	Nvidia	RIVAL	1	1	2		none
+OpenAI	Nvidia	FEUD	0	0	0		none
+OpenAI	Mistral	OWN	0	0	0		none
+OpenAI	Mistral	PAID	0	0	0		none
+OpenAI	Mistral	NEEDS	0	0	0		none
+OpenAI	Mistral	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+OpenAI	Mistral	RIVAL	1	2	2	both sell general models	none
+OpenAI	Mistral	FEUD	0	1	1		h5-205
+OpenAI	Cohere	OWN	0	0	0		none
+OpenAI	Cohere	PAID	0	0	0		none
+OpenAI	Cohere	NEEDS	0	0	0		none
+OpenAI	Cohere	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+OpenAI	Cohere	RIVAL	1	2	2	both sell general models	none
+OpenAI	Cohere	FEUD	0	0	0		none
+OpenAI	Thinking Machines	OWN	0	0	0		none
+OpenAI	Thinking Machines	PAID	0	0	0		none
+OpenAI	Thinking Machines	NEEDS	0	0	0		none
+OpenAI	Thinking Machines	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+OpenAI	Thinking Machines	RIVAL	1	2	2	both sell general models	none
+OpenAI	Thinking Machines	FEUD	0	0	0		none
+OpenAI	Reflection	OWN	0	0	0		none
+OpenAI	Reflection	PAID	0	0	0		none
+OpenAI	Reflection	NEEDS	0	0	0		none
+OpenAI	Reflection	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+OpenAI	Reflection	RIVAL	1	2	2	both sell general models	none
+OpenAI	Reflection	FEUD	0	0	0		none
+Anthropic	-	SKILL	3	3	3		h6-028,h6-093,h6-111,h6-120
+Anthropic	OpenAI	OWN	0	0	0		none
+Anthropic	OpenAI	PAID	0	0	0		none
+Anthropic	OpenAI	NEEDS	0	0	0		none
+Anthropic	OpenAI	FATE	2	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Anthropic	OpenAI	RIVAL	3	3	3		s0-015
+Anthropic	OpenAI	FEUD	2	2	2	cut-off; money on opposite sides	h5-187,h5-212,h5-213,h5-233
+Anthropic	Google	OWN	3	3	3	13.4%	h2-047,s0-002
+Anthropic	Google	PAID	0	0	0		none
+Anthropic	Google	NEEDS	3	3	3	named in its prospectus	s0-011
+Anthropic	Google	FATE	2	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Anthropic	Google	RIVAL	3	3	3		s0-014
+Anthropic	Google	FEUD	0	0	0		none
+Anthropic	SpaceX	OWN	0	0	0		none
+Anthropic	SpaceX	PAID	0	0	0		none
+Anthropic	SpaceX	NEEDS	2	3	3	largest monthly computing bill it prints, over a third per year; cancellable	s0-005,h2-013,h2-058
+Anthropic	SpaceX	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Anthropic	SpaceX	RIVAL	3	3	3		h2-031
+Anthropic	SpaceX	FEUD	0	2	2	cut-off in Jan. 2026, since cooled	h5-189,h5-216,h5-217,h2-096
+Anthropic	Meta	OWN	0	0	0		none
+Anthropic	Meta	PAID	2	2	2	hundreds of millions a month against a $17.0 billion quarter, under 10%	h3-062,h3-063,h3-064
+Anthropic	Meta	NEEDS	0	0	0		none
+Anthropic	Meta	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Anthropic	Meta	RIVAL	2	2	3		h3-049
+Anthropic	Meta	FEUD	1	2	2	money on opposite sides	h5-235,h3-067,h5-207
+Anthropic	Microsoft	OWN	1	2	2	up to $5 billion of 2025 at a $350 billion valuation plus 0.09%; percent not printed	s0-004,h1-068,h1-069
+Anthropic	Microsoft	PAID	1	1	2	"a lot of money", undisclosed, being cut	h1-063,h1-064
+Anthropic	Microsoft	NEEDS	3	3	3	named in its prospectus	s0-012
+Anthropic	Microsoft	FATE	2	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Anthropic	Microsoft	RIVAL	3	3	3		h1-074
+Anthropic	Microsoft	FEUD	0	1	1		h5-208,h5-224
+Anthropic	Amazon	OWN	3	3	3	14.6%	h3-008,s0-001
+Anthropic	Amazon	PAID	1	1	2	undisclosed	h3-022,h3-021,h3-023
+Anthropic	Amazon	NEEDS	3	3	3	named in its prospectus	s0-010,h3-018
+Anthropic	Amazon	FATE	1	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Anthropic	Amazon	RIVAL	2	3	3		h3-019
+Anthropic	Amazon	FEUD	0	0	1	one unnamed source	h3-020
+Anthropic	Nvidia	OWN	1	2	2	0.91% from the IPO purchase alone, earlier shares on top	s0-003,h1-068
+Anthropic	Nvidia	PAID	0	0	0		none
+Anthropic	Nvidia	NEEDS	2	2	3	one of four chip families	s0-013
+Anthropic	Nvidia	FATE	0	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Anthropic	Nvidia	RIVAL	1	1	2		none
+Anthropic	Nvidia	FEUD	1	1	2	chief executives; export controls	h5-206,h5-209,h5-211,h5-201
+Anthropic	Mistral	OWN	0	0	0		none
+Anthropic	Mistral	PAID	0	0	0		none
+Anthropic	Mistral	NEEDS	0	0	0		none
+Anthropic	Mistral	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Anthropic	Mistral	RIVAL	1	2	2	both sell general models	none
+Anthropic	Mistral	FEUD	0	1	1		h5-203,h5-204
+Anthropic	Cohere	OWN	0	0	0		none
+Anthropic	Cohere	PAID	0	0	0		none
+Anthropic	Cohere	NEEDS	0	0	0		none
+Anthropic	Cohere	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Anthropic	Cohere	RIVAL	1	2	2	both sell general models	none
+Anthropic	Cohere	FEUD	0	0	0		none
+Anthropic	Thinking Machines	OWN	0	0	0		none
+Anthropic	Thinking Machines	PAID	0	0	0		none
+Anthropic	Thinking Machines	NEEDS	0	0	0		none
+Anthropic	Thinking Machines	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Anthropic	Thinking Machines	RIVAL	1	2	2	both sell general models	none
+Anthropic	Thinking Machines	FEUD	0	0	0		none
+Anthropic	Reflection	OWN	0	0	0		none
+Anthropic	Reflection	PAID	0	0	0		none
+Anthropic	Reflection	NEEDS	0	0	0		none
+Anthropic	Reflection	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Anthropic	Reflection	RIVAL	1	2	2	both sell general models	none
+Anthropic	Reflection	FEUD	0	0	0		none
+Google	-	SKILL	3	3	3		h6-030,h6-094,h6-123
+Google	OpenAI	OWN	0	0	0		none
+Google	OpenAI	PAID	1	1	2	undisclosed	h1-026,h2-069
+Google	OpenAI	NEEDS	0	0	0		none
+Google	OpenAI	FATE	2	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Google	OpenAI	RIVAL	3	3	3		h1-066,h2-035
+Google	OpenAI	FEUD	0	1	1	mild	h5-219
+Google	Anthropic	OWN	3	3	3	13.4%	h2-047,s0-002
+Google	Anthropic	PAID	2	2	2	3.2% of its yearly revenue	s0-007,h2-056
+Google	Anthropic	NEEDS	0	1	1	sells Claude in its cloud	h2-047
+Google	Anthropic	FATE	2	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Google	Anthropic	RIVAL	3	3	3		s0-014
+Google	Anthropic	FEUD	0	0	0		none
+Google	SpaceX	OWN	2	2	2	4.1%	h2-001,h2-002
+Google	SpaceX	PAID	0	0	0		none
+Google	SpaceX	NEEDS	2	2	2	$11 billion a year, with alternatives	h2-017,h2-019
+Google	SpaceX	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Google	SpaceX	RIVAL	3	3	3		h2-032
+Google	SpaceX	FEUD	0	0	0		none
+Google	Meta	OWN	0	0	0		none
+Google	Meta	PAID	1	1	2	about 0.3% known; larger deals unsigned	h2-064,h2-065,h2-066
+Google	Meta	NEEDS	0	0	0		none
+Google	Meta	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Google	Meta	RIVAL	2	3	3		h3-049
+Google	Meta	FEUD	0	0	0		none
+Google	Microsoft	OWN	0	0	0		none
+Google	Microsoft	PAID	0	0	0		none
+Google	Microsoft	NEEDS	0	0	0		none
+Google	Microsoft	FATE	2	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Google	Microsoft	RIVAL	2	3	3	named in 2024, not in 2026	h1-066,h1-067
+Google	Microsoft	FEUD	0	0	0		none
+Google	Amazon	OWN	0	0	0		none
+Google	Amazon	PAID	0	0	0		none
+Google	Amazon	NEEDS	0	0	0		none
+Google	Amazon	FATE	1	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Google	Amazon	RIVAL	2	2	3	cloud	h1-066,s0-046
+Google	Amazon	FEUD	0	0	0		none
+Google	Nvidia	OWN	0	0	0		none
+Google	Nvidia	PAID	0	0	0		none
+Google	Nvidia	NEEDS	2	2	2	own chips in use	h2-080
+Google	Nvidia	FATE	0	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Google	Nvidia	RIVAL	2	2	2	chips	s0-021
+Google	Nvidia	FEUD	0	0	0		none
+Google	Mistral	OWN	0	0	0		none
+Google	Mistral	PAID	0	1	1	a cloud customer in 2025, size undisclosed	s0-048
+Google	Mistral	NEEDS	0	0	0		none
+Google	Mistral	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Google	Mistral	RIVAL	1	2	2	both sell general models	none
+Google	Mistral	FEUD	0	0	0		none
+Google	Cohere	OWN	0	0	0		none
+Google	Cohere	PAID	0	0	0		none
+Google	Cohere	NEEDS	0	0	0		none
+Google	Cohere	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Google	Cohere	RIVAL	1	2	2	both sell general models	none
+Google	Cohere	FEUD	0	0	0		none
+Google	Thinking Machines	OWN	0	0	0		none
+Google	Thinking Machines	PAID	1	1	1	single-digit billions in all	h2-074
+Google	Thinking Machines	NEEDS	0	0	0		none
+Google	Thinking Machines	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Google	Thinking Machines	RIVAL	1	2	2	both sell general models	none
+Google	Thinking Machines	FEUD	0	0	0		none
+Google	Reflection	OWN	0	0	0		none
+Google	Reflection	PAID	1	1	2	a cloud customer, size undisclosed	s0-047
+Google	Reflection	NEEDS	0	0	0		none
+Google	Reflection	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Google	Reflection	RIVAL	1	2	2	both sell general models	none
+Google	Reflection	FEUD	0	0	0		none
+SpaceX	-	SKILL	1	2	3	half the top score; narrow tests of rivals	h6-040,h6-095,h6-139,h6-140
+SpaceX	OpenAI	OWN	0	0	0		none
+SpaceX	OpenAI	PAID	0	0	0		none
+SpaceX	OpenAI	NEEDS	1	1	2	OpenAI models inside Grok Build	h2-087,h2-085
+SpaceX	OpenAI	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+SpaceX	OpenAI	RIVAL	3	3	3		h2-030
+SpaceX	OpenAI	FEUD	3	3	3	two suits pending, one lost	h5-145,h5-148,h5-142,h2-085
+SpaceX	Anthropic	OWN	0	0	0		none
+SpaceX	Anthropic	PAID	3	3	3	34.5% of its yearly revenue	h2-011,h2-012,h2-013
+SpaceX	Anthropic	NEEDS	0	0	1	access was cut in Jan. 2026	h5-189
+SpaceX	Anthropic	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+SpaceX	Anthropic	RIVAL	3	3	3		h2-031
+SpaceX	Anthropic	FEUD	0	2	2	cut-off in Jan. 2026, since cooled	h5-189,h5-216,h5-217,h2-096
+SpaceX	Google	OWN	2	2	2	4.1%	h2-001,h2-002
+SpaceX	Google	PAID	2	3	3	19% of the latest quarter annualised, about 8% at guidance	h2-017,h2-018
+SpaceX	Google	NEEDS	0	1	1	a shop for Grok	h2-018
+SpaceX	Google	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+SpaceX	Google	RIVAL	3	3	3		h2-032
+SpaceX	Google	FEUD	0	0	0		none
+SpaceX	Meta	OWN	0	0	0		none
+SpaceX	Meta	PAID	0	0	0		none
+SpaceX	Meta	NEEDS	0	0	0		none
+SpaceX	Meta	FATE	0	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+SpaceX	Meta	RIVAL	3	3	3		h2-033
+SpaceX	Meta	FEUD	0	0	0		none
+SpaceX	Microsoft	OWN	0	0	0		none
+SpaceX	Microsoft	PAID	0	0	0		none
+SpaceX	Microsoft	NEEDS	1	1	1	a shop for Grok	h1-080
+SpaceX	Microsoft	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+SpaceX	Microsoft	RIVAL	3	3	3		h2-034
+SpaceX	Microsoft	FEUD	1	3	3	co-defendant, won May 2026	h5-143,h1-087
+SpaceX	Amazon	OWN	0	0	0		none
+SpaceX	Amazon	PAID	1	1	2	13 launches, price undisclosed	h3-037
+SpaceX	Amazon	NEEDS	1	1	1	a shop for Grok	h3-041
+SpaceX	Amazon	FATE	0	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+SpaceX	Amazon	RIVAL	1	1	2	satellites	h3-040
+SpaceX	Amazon	FEUD	2	2	2	petition to the regulator	h3-038,h3-039
+SpaceX	Nvidia	OWN	1	1	2	0.96% of all shares, 1.6% of Class A	h2-005
+SpaceX	Nvidia	PAID	0	0	0		none
+SpaceX	Nvidia	NEEDS	3	3	3	builds only on Nvidia by its own account	h2-036,h2-037,h2-039
+SpaceX	Nvidia	FATE	0	1	2	; same safety body	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+SpaceX	Nvidia	RIVAL	1	1	1		none
+SpaceX	Nvidia	FEUD	0	0	0		none
+SpaceX	Mistral	OWN	0	0	0		none
+SpaceX	Mistral	PAID	0	0	0		none
+SpaceX	Mistral	NEEDS	0	0	0		none
+SpaceX	Mistral	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+SpaceX	Mistral	RIVAL	1	1	2		none
+SpaceX	Mistral	FEUD	0	0	0		none
+SpaceX	Cohere	OWN	0	0	0		none
+SpaceX	Cohere	PAID	0	0	0		none
+SpaceX	Cohere	NEEDS	0	0	0		none
+SpaceX	Cohere	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+SpaceX	Cohere	RIVAL	1	1	2		none
+SpaceX	Cohere	FEUD	0	0	0		none
+SpaceX	Thinking Machines	OWN	0	0	0		none
+SpaceX	Thinking Machines	PAID	0	0	0		none
+SpaceX	Thinking Machines	NEEDS	0	0	0		none
+SpaceX	Thinking Machines	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+SpaceX	Thinking Machines	RIVAL	1	1	2		none
+SpaceX	Thinking Machines	FEUD	0	0	0		none
+SpaceX	Reflection	OWN	0	0	0		none
+SpaceX	Reflection	PAID	2	2	2	3.1% of its yearly revenue	h2-022,s0-024
+SpaceX	Reflection	NEEDS	0	0	0		none
+SpaceX	Reflection	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+SpaceX	Reflection	RIVAL	1	1	2		none
+SpaceX	Reflection	FEUD	0	0	0		none
+Meta	-	SKILL	2	3	3	full report on the newest model still to come	h6-031,h6-096,h6-126,h6-127
+Meta	OpenAI	OWN	0	0	0		none
+Meta	OpenAI	PAID	0	0	1	advertising not researched	none
+Meta	OpenAI	NEEDS	0	1	1	model access, restricted	h3-060,h3-067
+Meta	OpenAI	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Meta	OpenAI	RIVAL	2	3	3	assistants for the same public	h3-049,h5-193
+Meta	OpenAI	FEUD	1	2	2	shut out of WhatsApp	h5-193,h5-195
+Meta	Anthropic	OWN	0	0	0		none
+Meta	Anthropic	PAID	0	0	1	advertising not researched	none
+Meta	Anthropic	NEEDS	1	1	2	coding tools, cut back	h3-062,h3-066,h3-067
+Meta	Anthropic	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Meta	Anthropic	RIVAL	2	2	3		h3-049
+Meta	Anthropic	FEUD	1	2	2	money on opposite sides	h5-235,h3-067,h5-207
+Meta	Google	OWN	0	0	0		none
+Meta	Google	PAID	0	0	1	advertising not researched	none
+Meta	Google	NEEDS	2	2	2	multibillion chip rental	h2-065,h3-052,h3-054
+Meta	Google	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Meta	Google	RIVAL	2	3	3		h3-049
+Meta	Google	FEUD	0	0	0		none
+Meta	SpaceX	OWN	0	0	0		none
+Meta	SpaceX	PAID	0	0	1	advertising not researched	none
+Meta	SpaceX	NEEDS	0	0	0		none
+Meta	SpaceX	FATE	0	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Meta	SpaceX	RIVAL	3	3	3		h2-033
+Meta	SpaceX	FEUD	0	0	0		none
+Meta	Microsoft	OWN	0	0	0		none
+Meta	Microsoft	PAID	0	0	1	advertising not researched	none
+Meta	Microsoft	NEEDS	1	1	1	model access	h3-059
+Meta	Microsoft	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Meta	Microsoft	RIVAL	2	2	3		h1-066
+Meta	Microsoft	FEUD	1	2	2	shut out of WhatsApp	h5-194
+Meta	Amazon	OWN	0	0	0		none
+Meta	Amazon	PAID	0	0	1	advertising not researched	none
+Meta	Amazon	NEEDS	2	2	2	multibillion processor deal	h3-055,h3-056
+Meta	Amazon	FATE	1	1	2	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Meta	Amazon	RIVAL	1	2	2	shopping agents; open models	h3-057
+Meta	Amazon	FEUD	2	2	2	agent blocked and accused	h3-057,h3-058
+Meta	Nvidia	OWN	0	1	1	$3 billion announced, about 0.2%	h3-073,h3-075
+Meta	Nvidia	PAID	0	0	1	advertising not researched	none
+Meta	Nvidia	NEEDS	2	2	3	millions of GPUs; AMD and Google as alternatives	h3-072,h3-048,h3-076
+Meta	Nvidia	FATE	0	1	3	; same safety body	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Meta	Nvidia	RIVAL	1	1	2	open models	none
+Meta	Nvidia	FEUD	0	0	0		none
+Meta	Mistral	OWN	0	0	0		none
+Meta	Mistral	PAID	0	0	1	advertising not researched	none
+Meta	Mistral	NEEDS	0	0	0		none
+Meta	Mistral	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065
+Meta	Mistral	RIVAL	1	2	2	both sell general models	none
+Meta	Mistral	FEUD	0	0	0		none
+Meta	Cohere	OWN	0	0	0		none
+Meta	Cohere	PAID	0	0	1	advertising not researched	none
+Meta	Cohere	NEEDS	0	0	0		none
+Meta	Cohere	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065
+Meta	Cohere	RIVAL	1	2	2	both sell general models	none
+Meta	Cohere	FEUD	0	0	0		none
+Meta	Thinking Machines	OWN	0	0	0		none
+Meta	Thinking Machines	PAID	0	0	1	advertising not researched	none
+Meta	Thinking Machines	NEEDS	0	0	0		none
+Meta	Thinking Machines	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065
+Meta	Thinking Machines	RIVAL	1	2	2	both sell general models	none
+Meta	Thinking Machines	FEUD	0	0	0		none
+Meta	Reflection	OWN	0	0	0		none
+Meta	Reflection	PAID	0	0	1	advertising not researched	none
+Meta	Reflection	NEEDS	0	0	0		none
+Meta	Reflection	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065
+Meta	Reflection	RIVAL	1	2	2	both sell general models	none
+Meta	Reflection	FEUD	0	0	0		none
+Microsoft	-	SKILL	1	2	3	no index score; narrow test of a rival	h6-048,h6-097,h6-131
+Microsoft	OpenAI	OWN	3	3	3	24%	h1-001
+Microsoft	OpenAI	PAID	2	3	3	10.8% of the latest quarter, 7.3% of fiscal 2026	h1-015,h1-016
+Microsoft	OpenAI	NEEDS	2	3	3	rights to its models run through its products	h1-044,h1-059,h1-060,h1-061
+Microsoft	OpenAI	FATE	2	2	3	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Microsoft	OpenAI	RIVAL	2	3	3	named in 2024, not in 2026	h1-066
+Microsoft	OpenAI	FEUD	0	1	1	considered a suit; settled	h5-155,h5-157
+Microsoft	Anthropic	OWN	1	2	2	up to $5 billion of 2025 at a $350 billion valuation plus 0.09%; percent not printed	s0-004,h1-068,h1-069
+Microsoft	Anthropic	PAID	2	2	2	2.0% of its yearly revenue	s0-009,h1-072
+Microsoft	Anthropic	NEEDS	1	2	2	Copilot choice, being cut	h1-059,h1-062,h1-063
+Microsoft	Anthropic	FATE	2	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Microsoft	Anthropic	RIVAL	3	3	3		h1-074
+Microsoft	Anthropic	FEUD	0	1	1		h5-208,h5-224
+Microsoft	Google	OWN	0	0	0		none
+Microsoft	Google	PAID	0	0	0		none
+Microsoft	Google	NEEDS	0	0	0		none
+Microsoft	Google	FATE	2	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Microsoft	Google	RIVAL	2	3	3	named in 2024, not in 2026	h1-066,h1-067
+Microsoft	Google	FEUD	0	0	0		none
+Microsoft	SpaceX	OWN	0	0	0		none
+Microsoft	SpaceX	PAID	0	0	0		none
+Microsoft	SpaceX	NEEDS	0	0	0		none
+Microsoft	SpaceX	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Microsoft	SpaceX	RIVAL	3	3	3		h2-034
+Microsoft	SpaceX	FEUD	1	3	3	co-defendant, won May 2026	h5-143,h1-087
+Microsoft	Meta	OWN	0	0	0		none
+Microsoft	Meta	PAID	1	1	1	hundreds of millions a year	h1-078,h3-059
+Microsoft	Meta	NEEDS	0	0	0		none
+Microsoft	Meta	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Microsoft	Meta	RIVAL	2	2	3		h1-066
+Microsoft	Meta	FEUD	1	2	2	shut out of WhatsApp	h5-194
+Microsoft	Amazon	OWN	0	0	0		none
+Microsoft	Amazon	PAID	0	0	0		none
+Microsoft	Amazon	NEEDS	0	0	0		none
+Microsoft	Amazon	FATE	1	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Microsoft	Amazon	RIVAL	2	2	3		h1-066
+Microsoft	Amazon	FEUD	0	1	1	same	h5-156,h5-157
+Microsoft	Nvidia	OWN	0	0	0		none
+Microsoft	Nvidia	PAID	0	0	0		none
+Microsoft	Nvidia	NEEDS	1	2	3	runs Nvidia computing for others; no figure	s0-012,s0-013
+Microsoft	Nvidia	FATE	0	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Microsoft	Nvidia	RIVAL	1	2	2	chips	s0-023
+Microsoft	Nvidia	FEUD	0	0	0		none
+Microsoft	Mistral	OWN	1	1	1	below 1% by the regulator	s0-035,h1-075
+Microsoft	Mistral	PAID	0	0	0		none
+Microsoft	Mistral	NEEDS	1	2	2	rents its capacity in Europe	h1-077
+Microsoft	Mistral	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Microsoft	Mistral	RIVAL	1	1	2		none
+Microsoft	Mistral	FEUD	0	0	0		none
+Microsoft	Cohere	OWN	0	0	0		none
+Microsoft	Cohere	PAID	0	0	0		none
+Microsoft	Cohere	NEEDS	0	0	0		none
+Microsoft	Cohere	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Microsoft	Cohere	RIVAL	1	1	2		none
+Microsoft	Cohere	FEUD	0	0	0		none
+Microsoft	Thinking Machines	OWN	0	0	0		none
+Microsoft	Thinking Machines	PAID	0	0	0		none
+Microsoft	Thinking Machines	NEEDS	0	0	0		none
+Microsoft	Thinking Machines	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Microsoft	Thinking Machines	RIVAL	1	1	2		none
+Microsoft	Thinking Machines	FEUD	0	0	0		none
+Microsoft	Reflection	OWN	0	0	0		none
+Microsoft	Reflection	PAID	0	0	0		none
+Microsoft	Reflection	NEEDS	0	0	0		none
+Microsoft	Reflection	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Microsoft	Reflection	RIVAL	1	1	2		none
+Microsoft	Reflection	FEUD	0	0	0		none
+Amazon	-	SKILL	0	1	2	service card; no test of a rival	h6-039,h6-098,h6-141
+Amazon	OpenAI	OWN	2	2	2	$50.0 billion paid; about 5% in press	h1-005,h1-006,h3-015
+Amazon	OpenAI	PAID	2	2	2	2.1% of its yearly revenue	h1-022,h3-005
+Amazon	OpenAI	NEEDS	1	1	2	custom models promised	h3-016,h3-017
+Amazon	OpenAI	FATE	1	2	2	; same safety body; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Amazon	OpenAI	RIVAL	2	2	3	both sell coding models	h3-026
+Amazon	OpenAI	FEUD	0	0	0		none
+Amazon	Anthropic	OWN	3	3	3	14.6%	h3-008,s0-001
+Amazon	Anthropic	PAID	2	2	2	1.4% of its yearly revenue	s0-008,h3-007
+Amazon	Anthropic	NEEDS	1	2	2	Alexa and coding, falling	h3-021,h3-022,h3-023
+Amazon	Anthropic	FATE	1	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Amazon	Anthropic	RIVAL	2	3	3		h3-019
+Amazon	Anthropic	FEUD	0	0	1	one unnamed source	h3-020
+Amazon	Google	OWN	0	0	0		none
+Amazon	Google	PAID	0	0	0		none
+Amazon	Google	NEEDS	0	0	0		none
+Amazon	Google	FATE	1	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Amazon	Google	RIVAL	2	2	3	cloud	h1-066,s0-046
+Amazon	Google	FEUD	0	0	0		none
+Amazon	SpaceX	OWN	0	0	0		none
+Amazon	SpaceX	PAID	0	0	0		none
+Amazon	SpaceX	NEEDS	1	1	2	launches	h3-037
+Amazon	SpaceX	FATE	0	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Amazon	SpaceX	RIVAL	1	1	2	satellites	h3-040
+Amazon	SpaceX	FEUD	2	2	2	petition to the regulator	h3-038,h3-039
+Amazon	Meta	OWN	0	0	0		none
+Amazon	Meta	PAID	1	1	2	multibillion over years, undisclosed	h3-056
+Amazon	Meta	NEEDS	0	0	0		none
+Amazon	Meta	FATE	1	1	2	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Amazon	Meta	RIVAL	1	2	2	shopping agents; open models	h3-057
+Amazon	Meta	FEUD	2	2	2	agent blocked and accused	h3-057,h3-058
+Amazon	Microsoft	OWN	0	0	0		none
+Amazon	Microsoft	PAID	0	0	0		none
+Amazon	Microsoft	NEEDS	0	0	0		none
+Amazon	Microsoft	FATE	1	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Amazon	Microsoft	RIVAL	2	2	3		h1-066
+Amazon	Microsoft	FEUD	0	1	1	same	h5-156,h5-157
+Amazon	Nvidia	OWN	0	0	0		none
+Amazon	Nvidia	PAID	1	1	2	undisclosed	h3-036
+Amazon	Nvidia	NEEDS	2	2	2	own chips in use	h3-033
+Amazon	Nvidia	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Amazon	Nvidia	RIVAL	2	2	2	chips	s0-022
+Amazon	Nvidia	FEUD	0	0	0		none
+Amazon	Mistral	OWN	0	0	0		none
+Amazon	Mistral	PAID	0	0	0		none
+Amazon	Mistral	NEEDS	0	0	0		none
+Amazon	Mistral	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Amazon	Mistral	RIVAL	1	2	2	open-weight models	h6-066
+Amazon	Mistral	FEUD	0	0	0		none
+Amazon	Cohere	OWN	0	0	0		none
+Amazon	Cohere	PAID	0	0	0		none
+Amazon	Cohere	NEEDS	0	0	0		none
+Amazon	Cohere	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Amazon	Cohere	RIVAL	1	2	2	open-weight models	h6-066
+Amazon	Cohere	FEUD	0	0	0		none
+Amazon	Thinking Machines	OWN	0	0	0		none
+Amazon	Thinking Machines	PAID	0	0	0		none
+Amazon	Thinking Machines	NEEDS	0	0	0		none
+Amazon	Thinking Machines	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Amazon	Thinking Machines	RIVAL	1	2	2	open-weight models	h6-066
+Amazon	Thinking Machines	FEUD	0	0	0		none
+Amazon	Reflection	OWN	0	0	0		none
+Amazon	Reflection	PAID	0	0	0		none
+Amazon	Reflection	NEEDS	0	0	0		none
+Amazon	Reflection	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Amazon	Reflection	RIVAL	1	2	2	open-weight models	h6-066
+Amazon	Reflection	FEUD	0	0	0		none
+Nvidia	-	SKILL	0	1	1	2024 tool, old models	h6-046,h6-099,h6-138
+Nvidia	OpenAI	OWN	2	2	2	3.47%	h1-007
+Nvidia	OpenAI	PAID	1	3	3	about $600 billion through 2030 by a press relay of Huang	h1-032,h1-033
+Nvidia	OpenAI	NEEDS	0	0	0		none
+Nvidia	OpenAI	FATE	0	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Nvidia	OpenAI	RIVAL	1	1	2		none
+Nvidia	OpenAI	FEUD	0	0	0		none
+Nvidia	Anthropic	OWN	1	2	2	0.91% from the IPO purchase alone, earlier shares on top	s0-003,h1-068
+Nvidia	Anthropic	PAID	1	1	2	mostly through clouds	s0-012
+Nvidia	Anthropic	NEEDS	0	0	0		none
+Nvidia	Anthropic	FATE	0	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Nvidia	Anthropic	RIVAL	1	1	2		none
+Nvidia	Anthropic	FEUD	1	1	2	chief executives; export controls	h5-206,h5-209,h5-211,h5-201
+Nvidia	Google	OWN	0	0	0		none
+Nvidia	Google	PAID	1	1	2	undisclosed	h2-080
+Nvidia	Google	NEEDS	0	0	0		none
+Nvidia	Google	FATE	0	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Nvidia	Google	RIVAL	2	2	2	chips	s0-021
+Nvidia	Google	FEUD	0	0	0		none
+Nvidia	SpaceX	OWN	1	1	2	0.96% of all shares, 1.6% of Class A	h2-005
+Nvidia	SpaceX	PAID	1	2	3	$51.3 billion of leased equipment	h2-036,h2-037,h2-038
+Nvidia	SpaceX	NEEDS	0	0	0		none
+Nvidia	SpaceX	FATE	0	1	2	; same safety body	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Nvidia	SpaceX	RIVAL	1	1	1		none
+Nvidia	SpaceX	FEUD	0	0	0		none
+Nvidia	Meta	OWN	0	1	1	$3 billion announced, about 0.2%	h3-073,h3-075
+Nvidia	Meta	PAID	1	1	2	millions of GPUs planned, price undisclosed	h3-072
+Nvidia	Meta	NEEDS	0	0	0		none
+Nvidia	Meta	FATE	0	1	3	; same safety body	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Nvidia	Meta	RIVAL	1	1	2	open models	none
+Nvidia	Meta	FEUD	0	0	0		none
+Nvidia	Microsoft	OWN	0	0	0		none
+Nvidia	Microsoft	PAID	1	1	2	undisclosed	h1-085
+Nvidia	Microsoft	NEEDS	0	0	0		none
+Nvidia	Microsoft	FATE	0	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Nvidia	Microsoft	RIVAL	1	2	2	chips	s0-023
+Nvidia	Microsoft	FEUD	0	0	0		none
+Nvidia	Amazon	OWN	0	0	0		none
+Nvidia	Amazon	PAID	1	1	2	more than 1 million GPUs, price undisclosed	h3-033,h3-034
+Nvidia	Amazon	NEEDS	1	1	1	a cloud customer	h3-036
+Nvidia	Amazon	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Nvidia	Amazon	RIVAL	2	2	2	chips	s0-022
+Nvidia	Amazon	FEUD	0	0	0		none
+Nvidia	Mistral	OWN	1	2	3	undisclosed	s0-034
+Nvidia	Mistral	PAID	1	1	2	undisclosed	s0-034,s0-042
+Nvidia	Mistral	NEEDS	0	0	0		none
+Nvidia	Mistral	FATE	2	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Nvidia	Mistral	RIVAL	1	1	2		none
+Nvidia	Mistral	FEUD	0	0	0		none
+Nvidia	Cohere	OWN	1	2	3	undisclosed	s0-036
+Nvidia	Cohere	PAID	0	1	1	small	s0-036
+Nvidia	Cohere	NEEDS	0	0	0		none
+Nvidia	Cohere	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Nvidia	Cohere	RIVAL	1	1	2		none
+Nvidia	Cohere	FEUD	0	0	0		none
+Nvidia	Thinking Machines	OWN	1	2	3	undisclosed, "significant"	s0-027
+Nvidia	Thinking Machines	PAID	1	1	2	one gigawatt from 2027	s0-028
+Nvidia	Thinking Machines	NEEDS	0	0	0		none
+Nvidia	Thinking Machines	FATE	1	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Nvidia	Thinking Machines	RIVAL	1	1	2		none
+Nvidia	Thinking Machines	FEUD	0	0	0		none
+Nvidia	Reflection	OWN	2	2	3	$800 million of a $2 billion round	s0-025
+Nvidia	Reflection	PAID	0	1	1	through SpaceX	s0-024
+Nvidia	Reflection	NEEDS	0	0	0		none
+Nvidia	Reflection	FATE	1	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Nvidia	Reflection	RIVAL	1	1	2		none
+Nvidia	Reflection	FEUD	0	0	0		none
+Mistral	-	SKILL	0	2	3	refusal charts only	h6-037,h6-100,h6-135
+Mistral	OpenAI	OWN	0	0	0		none
+Mistral	OpenAI	PAID	0	0	0		none
+Mistral	OpenAI	NEEDS	0	0	0		none
+Mistral	OpenAI	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Mistral	OpenAI	RIVAL	1	2	2	both sell general models	none
+Mistral	OpenAI	FEUD	0	1	1		h5-205
+Mistral	Anthropic	OWN	0	0	0		none
+Mistral	Anthropic	PAID	0	0	0		none
+Mistral	Anthropic	NEEDS	0	0	0		none
+Mistral	Anthropic	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Mistral	Anthropic	RIVAL	1	2	2	both sell general models	none
+Mistral	Anthropic	FEUD	0	1	1		h5-203,h5-204
+Mistral	Google	OWN	0	0	0		none
+Mistral	Google	PAID	0	0	0		none
+Mistral	Google	NEEDS	0	1	1	a cloud customer in 2025, size undisclosed; now has its own data centers	s0-048,s0-042
+Mistral	Google	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Mistral	Google	RIVAL	1	2	2	both sell general models	none
+Mistral	Google	FEUD	0	0	0		none
+Mistral	SpaceX	OWN	0	0	0		none
+Mistral	SpaceX	PAID	0	0	0		none
+Mistral	SpaceX	NEEDS	0	0	0		none
+Mistral	SpaceX	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Mistral	SpaceX	RIVAL	1	1	2		none
+Mistral	SpaceX	FEUD	0	0	0		none
+Mistral	Meta	OWN	0	0	0		none
+Mistral	Meta	PAID	0	0	0		none
+Mistral	Meta	NEEDS	0	0	0		none
+Mistral	Meta	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065
+Mistral	Meta	RIVAL	1	2	2	both sell general models	none
+Mistral	Meta	FEUD	0	0	0		none
+Mistral	Microsoft	OWN	1	1	1	below 1% by the regulator	s0-035,h1-075
+Mistral	Microsoft	PAID	2	3	3	a multibillion contract against about $1 billion of yearly revenue	h1-077,s0-045
+Mistral	Microsoft	NEEDS	0	1	1	a customer and a shop	h1-077
+Mistral	Microsoft	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Mistral	Microsoft	RIVAL	1	1	2		none
+Mistral	Microsoft	FEUD	0	0	0		none
+Mistral	Amazon	OWN	0	0	0		none
+Mistral	Amazon	PAID	0	0	0		none
+Mistral	Amazon	NEEDS	0	0	0		none
+Mistral	Amazon	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Mistral	Amazon	RIVAL	1	2	2	open-weight models	h6-066
+Mistral	Amazon	FEUD	0	0	0		none
+Mistral	Nvidia	OWN	1	2	3	undisclosed	s0-034
+Mistral	Nvidia	PAID	0	0	0		none
+Mistral	Nvidia	NEEDS	2	3	3	trained on Nvidia, models built with Nvidia	s0-034,h5-094,h6-070
+Mistral	Nvidia	FATE	2	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Mistral	Nvidia	RIVAL	1	1	2		none
+Mistral	Nvidia	FEUD	0	0	0		none
+Mistral	Cohere	OWN	0	0	0		none
+Mistral	Cohere	PAID	0	0	0		none
+Mistral	Cohere	NEEDS	0	0	0		none
+Mistral	Cohere	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Mistral	Cohere	RIVAL	1	2	2	open-weight models	none
+Mistral	Cohere	FEUD	0	0	0		none
+Mistral	Thinking Machines	OWN	0	0	0		none
+Mistral	Thinking Machines	PAID	0	0	0		none
+Mistral	Thinking Machines	NEEDS	0	0	0		none
+Mistral	Thinking Machines	FATE	1	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Mistral	Thinking Machines	RIVAL	1	2	2	open-weight models	none
+Mistral	Thinking Machines	FEUD	0	0	0		none
+Mistral	Reflection	OWN	0	0	0		none
+Mistral	Reflection	PAID	0	0	0		none
+Mistral	Reflection	NEEDS	0	0	0		none
+Mistral	Reflection	FATE	1	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Mistral	Reflection	RIVAL	1	2	2	open-weight models	none
+Mistral	Reflection	FEUD	0	0	0		none
+Cohere	-	SKILL	0	1	1	2025 test only	h6-047,h6-102,h6-132
+Cohere	OpenAI	OWN	0	0	0		none
+Cohere	OpenAI	PAID	0	0	0		none
+Cohere	OpenAI	NEEDS	0	0	0		none
+Cohere	OpenAI	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Cohere	OpenAI	RIVAL	1	2	2	both sell general models	none
+Cohere	OpenAI	FEUD	0	0	0		none
+Cohere	Anthropic	OWN	0	0	0		none
+Cohere	Anthropic	PAID	0	0	0		none
+Cohere	Anthropic	NEEDS	0	0	0		none
+Cohere	Anthropic	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Cohere	Anthropic	RIVAL	1	2	2	both sell general models	none
+Cohere	Anthropic	FEUD	0	0	0		none
+Cohere	Google	OWN	0	0	0		none
+Cohere	Google	PAID	0	0	0		none
+Cohere	Google	NEEDS	0	0	0		none
+Cohere	Google	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Cohere	Google	RIVAL	1	2	2	both sell general models	none
+Cohere	Google	FEUD	0	0	0		none
+Cohere	SpaceX	OWN	0	0	0		none
+Cohere	SpaceX	PAID	0	0	0		none
+Cohere	SpaceX	NEEDS	0	0	0		none
+Cohere	SpaceX	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Cohere	SpaceX	RIVAL	1	1	2		none
+Cohere	SpaceX	FEUD	0	0	0		none
+Cohere	Meta	OWN	0	0	0		none
+Cohere	Meta	PAID	0	0	0		none
+Cohere	Meta	NEEDS	0	0	0		none
+Cohere	Meta	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065
+Cohere	Meta	RIVAL	1	2	2	both sell general models	none
+Cohere	Meta	FEUD	0	0	0		none
+Cohere	Microsoft	OWN	0	0	0		none
+Cohere	Microsoft	PAID	0	0	0		none
+Cohere	Microsoft	NEEDS	0	0	0		none
+Cohere	Microsoft	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Cohere	Microsoft	RIVAL	1	1	2		none
+Cohere	Microsoft	FEUD	0	0	0		none
+Cohere	Amazon	OWN	0	0	0		none
+Cohere	Amazon	PAID	0	0	0		none
+Cohere	Amazon	NEEDS	0	0	0		none
+Cohere	Amazon	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Cohere	Amazon	RIVAL	1	2	2	open-weight models	h6-066
+Cohere	Amazon	FEUD	0	0	0		none
+Cohere	Nvidia	OWN	1	2	3	undisclosed	s0-036
+Cohere	Nvidia	PAID	0	0	0		none
+Cohere	Nvidia	NEEDS	1	2	3	no figure read	s0-036
+Cohere	Nvidia	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Cohere	Nvidia	RIVAL	1	1	2		none
+Cohere	Nvidia	FEUD	0	0	0		none
+Cohere	Mistral	OWN	0	0	0		none
+Cohere	Mistral	PAID	0	0	0		none
+Cohere	Mistral	NEEDS	0	0	0		none
+Cohere	Mistral	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Cohere	Mistral	RIVAL	1	2	2	open-weight models	none
+Cohere	Mistral	FEUD	0	0	0		none
+Cohere	Thinking Machines	OWN	0	0	0		none
+Cohere	Thinking Machines	PAID	0	0	0		none
+Cohere	Thinking Machines	NEEDS	0	0	0		none
+Cohere	Thinking Machines	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Cohere	Thinking Machines	RIVAL	1	2	2	open-weight models	none
+Cohere	Thinking Machines	FEUD	0	0	0		none
+Cohere	Reflection	OWN	0	0	0		none
+Cohere	Reflection	PAID	0	0	0		none
+Cohere	Reflection	NEEDS	0	0	0		none
+Cohere	Reflection	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Cohere	Reflection	RIVAL	1	2	2	open-weight models	none
+Cohere	Reflection	FEUD	0	0	0		none
+Thinking Machines	-	SKILL	0	2	2	narrow tests	h6-043,h6-103,h6-133
+Thinking Machines	OpenAI	OWN	0	0	0		none
+Thinking Machines	OpenAI	PAID	0	0	0		none
+Thinking Machines	OpenAI	NEEDS	0	0	0		none
+Thinking Machines	OpenAI	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Thinking Machines	OpenAI	RIVAL	1	2	2	both sell general models	none
+Thinking Machines	OpenAI	FEUD	0	0	0		none
+Thinking Machines	Anthropic	OWN	0	0	0		none
+Thinking Machines	Anthropic	PAID	0	0	0		none
+Thinking Machines	Anthropic	NEEDS	0	0	0		none
+Thinking Machines	Anthropic	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Thinking Machines	Anthropic	RIVAL	1	2	2	both sell general models	none
+Thinking Machines	Anthropic	FEUD	0	0	0		none
+Thinking Machines	Google	OWN	0	0	0		none
+Thinking Machines	Google	PAID	0	0	0		none
+Thinking Machines	Google	NEEDS	2	2	3	cloud contract in single-digit billions	h2-074,s0-029
+Thinking Machines	Google	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Thinking Machines	Google	RIVAL	1	2	2	both sell general models	none
+Thinking Machines	Google	FEUD	0	0	0		none
+Thinking Machines	SpaceX	OWN	0	0	0		none
+Thinking Machines	SpaceX	PAID	0	0	0		none
+Thinking Machines	SpaceX	NEEDS	0	0	0		none
+Thinking Machines	SpaceX	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Thinking Machines	SpaceX	RIVAL	1	1	2		none
+Thinking Machines	SpaceX	FEUD	0	0	0		none
+Thinking Machines	Meta	OWN	0	0	0		none
+Thinking Machines	Meta	PAID	0	0	0		none
+Thinking Machines	Meta	NEEDS	0	0	0		none
+Thinking Machines	Meta	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065
+Thinking Machines	Meta	RIVAL	1	2	2	both sell general models	none
+Thinking Machines	Meta	FEUD	0	0	0		none
+Thinking Machines	Microsoft	OWN	0	0	0		none
+Thinking Machines	Microsoft	PAID	0	0	0		none
+Thinking Machines	Microsoft	NEEDS	0	0	0		none
+Thinking Machines	Microsoft	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Thinking Machines	Microsoft	RIVAL	1	1	2		none
+Thinking Machines	Microsoft	FEUD	0	0	0		none
+Thinking Machines	Amazon	OWN	0	0	0		none
+Thinking Machines	Amazon	PAID	0	0	0		none
+Thinking Machines	Amazon	NEEDS	0	0	0		none
+Thinking Machines	Amazon	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Thinking Machines	Amazon	RIVAL	1	2	2	open-weight models	h6-066
+Thinking Machines	Amazon	FEUD	0	0	0		none
+Thinking Machines	Nvidia	OWN	1	2	3	undisclosed, "significant"	s0-027
+Thinking Machines	Nvidia	PAID	0	0	0		none
+Thinking Machines	Nvidia	NEEDS	3	3	3	one gigawatt of Nvidia systems	s0-028,s0-027
+Thinking Machines	Nvidia	FATE	1	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Thinking Machines	Nvidia	RIVAL	1	1	2		none
+Thinking Machines	Nvidia	FEUD	0	0	0		none
+Thinking Machines	Mistral	OWN	0	0	0		none
+Thinking Machines	Mistral	PAID	0	0	0		none
+Thinking Machines	Mistral	NEEDS	0	0	0		none
+Thinking Machines	Mistral	FATE	1	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Thinking Machines	Mistral	RIVAL	1	2	2	open-weight models	none
+Thinking Machines	Mistral	FEUD	0	0	0		none
+Thinking Machines	Cohere	OWN	0	0	0		none
+Thinking Machines	Cohere	PAID	0	0	0		none
+Thinking Machines	Cohere	NEEDS	0	0	0		none
+Thinking Machines	Cohere	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Thinking Machines	Cohere	RIVAL	1	2	2	open-weight models	none
+Thinking Machines	Cohere	FEUD	0	0	0		none
+Thinking Machines	Reflection	OWN	0	0	0		none
+Thinking Machines	Reflection	PAID	0	0	0		none
+Thinking Machines	Reflection	NEEDS	0	0	0		none
+Thinking Machines	Reflection	FATE	1	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Thinking Machines	Reflection	RIVAL	1	2	2	open-weight models	none
+Thinking Machines	Reflection	FEUD	0	0	0		none
+Reflection	-	SKILL	2	2	2	full safety report; tests of rivals’ open models	h6-045,h6-104,h6-137,s0-043,s0-044
+Reflection	OpenAI	OWN	0	0	0		none
+Reflection	OpenAI	PAID	0	0	0		none
+Reflection	OpenAI	NEEDS	0	0	0		none
+Reflection	OpenAI	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Reflection	OpenAI	RIVAL	1	2	2	both sell general models	none
+Reflection	OpenAI	FEUD	0	0	0		none
+Reflection	Anthropic	OWN	0	0	0		none
+Reflection	Anthropic	PAID	0	0	0		none
+Reflection	Anthropic	NEEDS	0	0	0		none
+Reflection	Anthropic	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Reflection	Anthropic	RIVAL	1	2	2	both sell general models	none
+Reflection	Anthropic	FEUD	0	0	0		none
+Reflection	Google	OWN	0	0	0		none
+Reflection	Google	PAID	0	0	0		none
+Reflection	Google	NEEDS	1	1	2	a cloud customer, size undisclosed	s0-047
+Reflection	Google	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Reflection	Google	RIVAL	1	2	2	both sell general models	none
+Reflection	Google	FEUD	0	0	0		none
+Reflection	SpaceX	OWN	0	0	0		none
+Reflection	SpaceX	PAID	0	0	0		none
+Reflection	SpaceX	NEEDS	3	3	3	first and largest computing contract	h2-022,h2-023
+Reflection	SpaceX	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Reflection	SpaceX	RIVAL	1	1	2		none
+Reflection	SpaceX	FEUD	0	0	0		none
+Reflection	Meta	OWN	0	0	0		none
+Reflection	Meta	PAID	0	0	0		none
+Reflection	Meta	NEEDS	0	0	0		none
+Reflection	Meta	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065
+Reflection	Meta	RIVAL	1	2	2	both sell general models	none
+Reflection	Meta	FEUD	0	0	0		none
+Reflection	Microsoft	OWN	0	0	0		none
+Reflection	Microsoft	PAID	0	0	0		none
+Reflection	Microsoft	NEEDS	0	0	0		none
+Reflection	Microsoft	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Reflection	Microsoft	RIVAL	1	1	2		none
+Reflection	Microsoft	FEUD	0	0	0		none
+Reflection	Amazon	OWN	0	0	0		none
+Reflection	Amazon	PAID	0	0	0		none
+Reflection	Amazon	NEEDS	0	0	0		none
+Reflection	Amazon	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Reflection	Amazon	RIVAL	1	2	2	open-weight models	h6-066
+Reflection	Amazon	FEUD	0	0	0		none
+Reflection	Nvidia	OWN	2	2	3	$800 million of a $2 billion round	s0-025
+Reflection	Nvidia	PAID	0	0	0		none
+Reflection	Nvidia	NEEDS	2	3	3	all of its known chips	s0-025,s0-024
+Reflection	Nvidia	FATE	1	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Reflection	Nvidia	RIVAL	1	1	2		none
+Reflection	Nvidia	FEUD	0	0	0		none
+Reflection	Mistral	OWN	0	0	0		none
+Reflection	Mistral	PAID	0	0	0		none
+Reflection	Mistral	NEEDS	0	0	0		none
+Reflection	Mistral	FATE	1	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Reflection	Mistral	RIVAL	1	2	2	open-weight models	none
+Reflection	Mistral	FEUD	0	0	0		none
+Reflection	Cohere	OWN	0	0	0		none
+Reflection	Cohere	PAID	0	0	0		none
+Reflection	Cohere	NEEDS	0	0	0		none
+Reflection	Cohere	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Reflection	Cohere	RIVAL	1	2	2	open-weight models	none
+Reflection	Cohere	FEUD	0	0	0		none
+Reflection	Thinking Machines	OWN	0	0	0		none
+Reflection	Thinking Machines	PAID	0	0	0		none
+Reflection	Thinking Machines	NEEDS	0	0	0		none
+Reflection	Thinking Machines	FATE	1	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Reflection	Thinking Machines	RIVAL	1	2	2	open-weight models	none
+Reflection	Thinking Machines	FEUD	0	0	0		none

@@ -1,0 +1,34 @@
+claim_id	claim	facts_or_data
+T1	The eight labs that signed the White House Accord on Super Intelligence are Amazon, Anthropic, Google, Meta, Microsoft, Nvidia, OpenAI and SpaceX	h5-058 to h5-065
+T2	10 of the 28 possible pairs among the eight are off limits in at least one direction because of money	data/pairs.tsv
+T3	Anthropic is in 5 of those 10 pairs	data/pairs.tsv
+T4	No disqualifying money tie was found between Meta and any of the other seven, so money keeps it from testing none of them	data/pairs.tsv; every OWN, PAID, NEEDS fact naming Meta
+A1	SpaceX tests OpenAI: two SpaceX lawsuits against OpenAI are still open	h5-145,h5-146,h5-148,h5-149
+A2	OpenAI tests Anthropic: direct rivals, no money tie found between the two	s0-015; no OWN, PAID or NEEDS fact between them
+A3	OpenAI tests Google: top rivals, though OpenAI rents some Google cloud	h1-026,h1-028,h2-069
+A4	OpenAI tests Meta: Meta shut ChatGPT out of WhatsApp; the EU ordered Meta in June to reopen WhatsApp to rival assistants	h5-193,h5-195
+A5	Google tests Microsoft: rivals in search and cloud	h1-067,h3-044
+A6	Microsoft tests SpaceX: Musk sued Microsoft and lost	h5-143,h1-087
+A7	Google tests Amazon: cloud rivals	h3-044,s0-046
+A8	Google tests Nvidia: rival chips, but also a customer	s0-021,h2-080
+A9	Meta tests Nvidia: Meta is building on its chips, with millions planned	h3-072
+A10	Mistral, Thinking Machines and Reflection are the only labs of the twelve that release their strongest model's weights and reach a skill score of 2	h6-100,h6-103,h6-133,h6-134,h6-135,h6-136,s0-043,s0-044
+A11	Closed labs (strongest model's weights not public): OpenAI, Anthropic, Google, Meta, Microsoft, SpaceX. Open: Amazon, Nvidia, Mistral, Thinking Machines	h6-056 to h6-073
+M1	Microsoft owns about 24% of OpenAI, which was about 11% of Microsoft's revenue last quarter	h1-001,h1-015
+M2	Amazon has put $50 billion into OpenAI, which has committed $138 billion to Amazon's cloud	h1-005,h1-022
+M3	Nvidia is a shareholder of OpenAI and its main chip supplier	h1-008,h1-029,h1-030
+M4	Amazon owns 14.6% of Anthropic, which has committed at least $110 billion to Amazon's cloud	h3-008,h3-007
+M5	Google owns 13.4% of Anthropic, which has committed at least $121 billion to Google's cloud	h2-047,h2-056
+M6	Anthropic agreed to pay SpaceX up to $120.5 billion for computing, cancellable from early 2027, and was reportedly 34.5% of SpaceX's revenue last quarter	h2-014,h2-011,h2-012,h2-015
+M7	Microsoft is a shareholder of Anthropic, which has committed at least $47 billion to Microsoft's cloud	h1-069,h1-070,h1-072
+M8	Nvidia bought $10 billion of Anthropic stock at its IPO; its chips run part of Anthropic's computing	s0-003,h1-070,h2-048,s0-013
+M9	Google owns about 4% of SpaceX and pays it $920 million a month for computing	h2-001,h2-003,h2-017
+M10	SpaceX chose to build its AI computing only on Nvidia chips, by Musk's account; Nvidia owns about 1% of it	h2-037,h2-005,h2-036
+E1	In a field experiment in India, auditors chosen by lot, paid from a common pool, re-checked and rewarded for accuracy were 80 percent less likely to file a false pass	h7-001,h7-004
+E2	US accounting firms inspected rival firms under a written ban on swaps	h7-015,h7-016
+S1	Skill scores: OpenAI, Anthropic, Google, Meta 3; SpaceX, Microsoft, Mistral, Thinking Machines, Reflection 2; Amazon, Nvidia, Cohere 1	data/scores.tsv rows var SKILL; METHOD.md 1.1 point 3 and 1.3
+S2	Every OWN and PAID score above 0 follows the printed cut-offs, as amended in METHOD.md 1.3	data/scores.tsv; METHOD.md
+A12	Reflection tests Amazon: both release their strongest model's weights	h6-066,h6-073
+A13	Mistral and Thinking Machines: no money tie found to the labs they test. Reflection has used Google Cloud; no tie found to the other labs it tests	data/pairs.tsv; s0-047,s0-048
+A14	Mistral, Thinking Machines and Reflection all have Nvidia as a shareholder and use its chips	s0-034,s0-027,s0-025,s0-028,s0-042,s0-024
+T5	42 round-1 assignments tie for the best total and 11 of the 16 seats are the same in all of them	data/ties.json

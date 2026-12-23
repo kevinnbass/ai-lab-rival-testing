@@ -1,0 +1,27 @@
+{
+ "runs": 4000,
+ "solved_round1": 3570,
+ "solved_round2": 3550,
+ "seed": 20261223,
+ "notes": [
+  "Nvidia: rule 4 bent",
+  "round 2: Mistral: rule 4 bent",
+  "round 2: Reflection: rule 4 bent"
+ ],
+ "bent_in_shaken_runs": {
+  "round 2: cap raised to 4": 0.484,
+  "Nvidia: rule 4 bent": 0.332,
+  "round 2: Reflection: rule 4 bent": 0.295,
+  "round 2: Thinking Machines: rule 4 bent": 0.261,
+  "round 2: Mistral: rule 4 bent": 0.25,
+  "Amazon: rule 4 bent": 0.117,
+  "round 2: Cohere: rule 4 bent": 0.113,
+  "Anthropic: rule 4 bent": 0.082,
+  "SpaceX: rule 4 bent": 0.074,
+  "OpenAI: rule 4 bent": 0.053,
+  "Microsoft: rule 4 bent": 0.053,
+  "Meta: rule 4 bent": 0.046,
+  "Google: rule 4 bent": 0.044,
+  "round 2: cap raised to 5": 0.017
+ }
+}
