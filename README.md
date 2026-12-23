@@ -5,6 +5,10 @@ If a government made AI labs test each other's models, which rival would look ha
 ![Who should test whom](figure/card1.png)
 ![Pairs that money spoils](figure/card2.png)
 
+## The money map on its own
+
+[Money gets in the way in 10 of the 28 pairs among the eight labs. Anthropic is in five of them](money_ties_among_the_eight_ai_labs/). One card, the ten ties with the words and the address of each source, the 28 pairs, the rule, a script that counts them again, and what it does not show. It does not say who should test whom.
+
 ## What is here
 - `METHOD.md`: the rules, scores and cut-offs, with every later change dated. Version 1.0, frozen before collection, is in `data/`.
 - `data/facts.tsv`: 888 facts, each with its quotation, address, date, grade (A filing or official document, B the company's own statement, C press with a named source or its own reporting, D press citing unnamed people) and the sha256 of the page as saved. Saved pages are not republished. Three facts from two draft papers marked not for quotation are left out; no score or printed statement uses them.

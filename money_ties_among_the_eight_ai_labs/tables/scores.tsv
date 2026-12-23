@@ -1,0 +1,169 @@
+tester	target	what	low	score	high	percent_that_decides	why	facts
+Amazon	Anthropic	OWN	3	3	3	14.6	14.6%	h3-008 s0-001
+Amazon	Anthropic	PAID	2	2	2	1.4	1.4% of its yearly revenue	s0-008 h3-007
+Amazon	Anthropic	NEEDS	1	2	2		Alexa and coding, falling	h3-021 h3-022 h3-023
+Amazon	Google	OWN	0	0	0		none found	
+Amazon	Google	PAID	0	0	0		none found	
+Amazon	Google	NEEDS	0	0	0		none found	
+Amazon	Meta	OWN	0	0	0		none found	
+Amazon	Meta	PAID	1	1	2		multibillion over years, undisclosed	h3-056
+Amazon	Meta	NEEDS	0	0	0		none found	
+Amazon	Microsoft	OWN	0	0	0		none found	
+Amazon	Microsoft	PAID	0	0	0		none found	
+Amazon	Microsoft	NEEDS	0	1	2		none found	
+Amazon	Nvidia	OWN	0	0	0		none found	
+Amazon	Nvidia	PAID	1	1	2		undisclosed	h3-036
+Amazon	Nvidia	NEEDS	2	2	3		own chips in use	h3-033
+Amazon	OpenAI	OWN	2	2	2		$50.0 billion paid; about 5% in press	h1-005 h1-006 h3-015
+Amazon	OpenAI	PAID	2	2	2	2.1	2.1% of its yearly revenue	h1-022 h3-005
+Amazon	OpenAI	NEEDS	0	1	2		custom models promised	h3-016 h3-017
+Amazon	SpaceX	OWN	0	0	0		none found	
+Amazon	SpaceX	PAID	0	0	0		none found	
+Amazon	SpaceX	NEEDS	0	0	2		launches	h3-037
+Anthropic	Amazon	OWN	3	3	3	14.6	14.6%	h3-008 s0-001
+Anthropic	Amazon	PAID	1	1	2		undisclosed	h3-022 h3-021 h3-023
+Anthropic	Amazon	NEEDS	3	3	3		named in its prospectus	s0-010 h3-018
+Anthropic	Google	OWN	3	3	3	13.4	13.4%	h2-047 s0-002
+Anthropic	Google	PAID	0	0	0		none found	
+Anthropic	Google	NEEDS	3	3	3		named in its prospectus	s0-011
+Anthropic	Meta	OWN	0	0	0		none found	
+Anthropic	Meta	PAID	2	2	2		hundreds of millions a month against a $17.0 billion quarter, under 10%	h3-062 h3-063 h3-064
+Anthropic	Meta	NEEDS	0	0	0		none found	
+Anthropic	Microsoft	OWN	1	2	2		up to $5 billion of 2025 at a $350 billion valuation plus 0.09%; percent not printed	s0-004 h1-068 h1-069
+Anthropic	Microsoft	PAID	1	1	2		a lot of money, undisclosed, being cut	h1-063 h1-064
+Anthropic	Microsoft	NEEDS	3	3	3		named in its prospectus	s0-012
+Anthropic	Nvidia	OWN	1	2	2		0.91% from the IPO purchase alone, earlier shares on top	s0-003 h1-068
+Anthropic	Nvidia	PAID	0	0	0		none found	
+Anthropic	Nvidia	NEEDS	2	3	3		one of four chip families	s0-013
+Anthropic	OpenAI	OWN	0	0	0		none found	
+Anthropic	OpenAI	PAID	0	0	0		none found	
+Anthropic	OpenAI	NEEDS	0	0	0		none found	
+Anthropic	SpaceX	OWN	0	0	0		none found	
+Anthropic	SpaceX	PAID	0	0	0		none found	
+Anthropic	SpaceX	NEEDS	2	3	3		largest monthly computing bill it prints, over a third per year; cancellable	s0-005 h2-013 h2-058
+Google	Amazon	OWN	0	0	0		none found	
+Google	Amazon	PAID	0	0	0		none found	
+Google	Amazon	NEEDS	0	0	0		none found	
+Google	Anthropic	OWN	3	3	3	13.4	13.4%	h2-047 s0-002
+Google	Anthropic	PAID	2	2	2	3.2	3.2% of its yearly revenue	s0-007 h2-056
+Google	Anthropic	NEEDS	0	0	1		sells Claude in its cloud	h2-047
+Google	Meta	OWN	0	0	0		none found	
+Google	Meta	PAID	1	1	2		about 0.3% known; larger deals unsigned	h2-064 h2-065 h2-066
+Google	Meta	NEEDS	0	0	0		none found	
+Google	Microsoft	OWN	0	0	0		none found	
+Google	Microsoft	PAID	0	0	0		none found	
+Google	Microsoft	NEEDS	0	0	0		none found	
+Google	Nvidia	OWN	0	0	0		none found	
+Google	Nvidia	PAID	0	0	0		none found	
+Google	Nvidia	NEEDS	1	2	3		own chips in use	h2-080
+Google	OpenAI	OWN	0	0	0		none found	
+Google	OpenAI	PAID	1	1	2		undisclosed	h1-026 h2-069
+Google	OpenAI	NEEDS	0	0	0		none found	
+Google	SpaceX	OWN	2	2	2	4.1	4.1%	h2-001 h2-002
+Google	SpaceX	PAID	0	0	0		none found	
+Google	SpaceX	NEEDS	2	2	2		$11 billion a year, with alternatives	h2-017 h2-019
+Meta	Amazon	OWN	0	0	0		none found	
+Meta	Amazon	PAID	0	0	1		money paid to Meta for advertising was not researched	
+Meta	Amazon	NEEDS	2	2	2		multibillion processor deal	h3-055 h3-056
+Meta	Anthropic	OWN	0	0	0		none found	
+Meta	Anthropic	PAID	0	0	1		money paid to Meta for advertising was not researched	
+Meta	Anthropic	NEEDS	1	2	2		coding tools, cut back	h3-062 h3-066 h3-067
+Meta	Google	OWN	0	0	0		none found	
+Meta	Google	PAID	0	0	1		money paid to Meta for advertising was not researched	
+Meta	Google	NEEDS	2	2	2		multibillion chip rental	h2-065 h3-052 h3-054
+Meta	Microsoft	OWN	0	0	0		none found	
+Meta	Microsoft	PAID	0	0	1		money paid to Meta for advertising was not researched	
+Meta	Microsoft	NEEDS	0	1	1		model access	h3-059
+Meta	Nvidia	OWN	0	1	1		$3 billion announced, about 0.2%	h3-073 h3-075
+Meta	Nvidia	PAID	0	0	1		money paid to Meta for advertising was not researched	
+Meta	Nvidia	NEEDS	2	2	3		millions of GPUs; AMD and Google as alternatives	h3-072 h3-048 h3-076
+Meta	OpenAI	OWN	0	0	0		none found	
+Meta	OpenAI	PAID	0	0	1		money paid to Meta for advertising was not researched	
+Meta	OpenAI	NEEDS	0	1	1		model access, restricted	h3-060 h3-067
+Meta	SpaceX	OWN	0	0	0		none found	
+Meta	SpaceX	PAID	0	0	1		money paid to Meta for advertising was not researched	
+Meta	SpaceX	NEEDS	0	0	0		none found	
+Microsoft	Amazon	OWN	0	0	0		none found	
+Microsoft	Amazon	PAID	0	0	0		none found	
+Microsoft	Amazon	NEEDS	0	0	0		none found	
+Microsoft	Anthropic	OWN	1	2	2		up to $5 billion of 2025 at a $350 billion valuation plus 0.09%; percent not printed	s0-004 h1-068 h1-069
+Microsoft	Anthropic	PAID	2	2	2	2.0	2.0% of its yearly revenue	s0-009 h1-072
+Microsoft	Anthropic	NEEDS	1	2	2		Copilot choice, being cut	h1-059 h1-062 h1-063
+Microsoft	Google	OWN	0	0	0		none found	
+Microsoft	Google	PAID	0	0	0		none found	
+Microsoft	Google	NEEDS	0	0	0		none found	
+Microsoft	Meta	OWN	0	0	0		none found	
+Microsoft	Meta	PAID	1	1	1		hundreds of millions a year	h1-078 h3-059
+Microsoft	Meta	NEEDS	0	0	1		none found	
+Microsoft	Nvidia	OWN	0	0	0		none found	
+Microsoft	Nvidia	PAID	0	0	0		none found	
+Microsoft	Nvidia	NEEDS	1	2	3		runs Nvidia computing for others; no figure	s0-012 s0-013
+Microsoft	OpenAI	OWN	3	3	3	24	24%	h1-001
+Microsoft	OpenAI	PAID	2	3	3	10.8	10.8% of the latest quarter, 7.3% of fiscal 2026	h1-015 h1-016
+Microsoft	OpenAI	NEEDS	2	3	3		rights to its models run through its products	h1-044 h1-059 h1-060 h1-061
+Microsoft	SpaceX	OWN	0	0	0		none found	
+Microsoft	SpaceX	PAID	0	0	0		none found	
+Microsoft	SpaceX	NEEDS	0	0	0		none found	
+Nvidia	Amazon	OWN	0	0	0		none found	
+Nvidia	Amazon	PAID	1	1	2		more than 1 million GPUs, price undisclosed	h3-033 h3-034
+Nvidia	Amazon	NEEDS	1	1	2		a cloud customer	h3-036
+Nvidia	Anthropic	OWN	1	2	2		0.91% from the IPO purchase alone, earlier shares on top	s0-003 h1-068
+Nvidia	Anthropic	PAID	1	1	2		mostly through clouds	s0-012
+Nvidia	Anthropic	NEEDS	0	0	0		none found	
+Nvidia	Google	OWN	0	0	0		none found	
+Nvidia	Google	PAID	1	1	2		undisclosed	h2-080
+Nvidia	Google	NEEDS	0	0	0		none found	
+Nvidia	Meta	OWN	0	1	1		$3 billion announced, about 0.2%	h3-073 h3-075
+Nvidia	Meta	PAID	1	1	2		millions of GPUs planned, price undisclosed	h3-072
+Nvidia	Meta	NEEDS	0	0	0		none found	
+Nvidia	Microsoft	OWN	0	0	0		none found	
+Nvidia	Microsoft	PAID	1	1	2		undisclosed	h1-085
+Nvidia	Microsoft	NEEDS	0	0	0		none found	
+Nvidia	OpenAI	OWN	2	2	2	3.47	3.47%	h1-007
+Nvidia	OpenAI	PAID	1	3	3		about $600 billion through 2030 by a press relay of Huang	h1-032 h1-033
+Nvidia	OpenAI	NEEDS	0	0	0		none found	
+Nvidia	SpaceX	OWN	1	1	2	0.96	0.96% of all shares, 1.6% of Class A	h2-005
+Nvidia	SpaceX	PAID	1	2	3		$51.3 billion of leased equipment	h2-036 h2-037 h2-038
+Nvidia	SpaceX	NEEDS	0	0	0		none found	
+OpenAI	Amazon	OWN	2	2	2		$50.0 billion paid; about 5% in press	h1-005 h1-006 h3-015
+OpenAI	Amazon	PAID	0	1	1		staff use of Codex; custom models	h3-016 h3-023
+OpenAI	Amazon	NEEDS	2	2	3		$138 billion, with alternatives	h1-022 h1-024
+OpenAI	Anthropic	OWN	0	0	0		none found	
+OpenAI	Anthropic	PAID	0	0	0		none found	
+OpenAI	Anthropic	NEEDS	0	0	0		none found	
+OpenAI	Google	OWN	0	0	0		none found	
+OpenAI	Google	PAID	0	0	0		none found	
+OpenAI	Google	NEEDS	1	1	3		one of five clouds, and a new shop	h1-026 h1-028
+OpenAI	Meta	OWN	0	0	0		none found	
+OpenAI	Meta	PAID	0	1	1		model use through Azure, being restricted	h3-060
+OpenAI	Meta	NEEDS	0	0	1		none found	
+OpenAI	Microsoft	OWN	3	3	3	24	24%	h1-001
+OpenAI	Microsoft	PAID	0	0	0		none found	
+OpenAI	Microsoft	NEEDS	3	3	3		its primary cloud	h1-045 h1-046
+OpenAI	Nvidia	OWN	2	2	2	3.47	3.47%	h1-007
+OpenAI	Nvidia	PAID	0	0	0		none found	
+OpenAI	Nvidia	NEEDS	3	3	3		training fleet runs on Nvidia	h1-029 h1-030
+OpenAI	SpaceX	OWN	0	0	0		none found	
+OpenAI	SpaceX	PAID	1	1	2		terms undisclosed	h2-087 h2-089
+OpenAI	SpaceX	NEEDS	0	1	1		a sales channel	h2-087
+SpaceX	Amazon	OWN	0	0	0		none found	
+SpaceX	Amazon	PAID	1	1	2		13 launches, price undisclosed	h3-037
+SpaceX	Amazon	NEEDS	1	1	1		a shop for Grok	h3-041
+SpaceX	Anthropic	OWN	0	0	0		none found	
+SpaceX	Anthropic	PAID	3	3	3	34.5	34.5% of its yearly revenue	h2-011 h2-012 h2-013
+SpaceX	Anthropic	NEEDS	0	0	1		access was cut in Jan. 2026	h5-189
+SpaceX	Google	OWN	2	2	2	4.1	4.1%	h2-001 h2-002
+SpaceX	Google	PAID	2	3	3	19	19% of the latest quarter annualised, about 8% at guidance	h2-017 h2-018
+SpaceX	Google	NEEDS	0	1	1		a shop for Grok	h2-018
+SpaceX	Meta	OWN	0	0	0		none found	
+SpaceX	Meta	PAID	0	0	0		none found	
+SpaceX	Meta	NEEDS	0	0	0		none found	
+SpaceX	Microsoft	OWN	0	0	0		none found	
+SpaceX	Microsoft	PAID	0	0	0		none found	
+SpaceX	Microsoft	NEEDS	1	1	1		a shop for Grok	h1-080
+SpaceX	Nvidia	OWN	1	1	2	0.96	0.96% of all shares, 1.6% of Class A	h2-005
+SpaceX	Nvidia	PAID	0	0	0		none found	
+SpaceX	Nvidia	NEEDS	2	3	3		builds only on Nvidia by its own account	h2-036 h2-037 h2-039
+SpaceX	OpenAI	OWN	0	0	0		none found	
+SpaceX	OpenAI	PAID	0	0	0		none found	
+SpaceX	OpenAI	NEEDS	0	1	2		OpenAI models inside Grok Build	h2-087 h2-085

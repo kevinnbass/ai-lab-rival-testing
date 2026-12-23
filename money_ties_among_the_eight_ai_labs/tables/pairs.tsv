@@ -1,0 +1,29 @@
+lab_1	lab_2	lab_1_tests_lab_2	lab_2_tests_lab_1	money_in_the_way
+Amazon	Anthropic	barred	barred	yes
+Amazon	Google	may test	may test	no
+Amazon	Meta	may test	may test	no
+Amazon	Microsoft	may test	may test	no
+Amazon	Nvidia	may test	may test	no
+Amazon	OpenAI	barred	barred	yes
+Amazon	SpaceX	may test	may test	no
+Anthropic	Google	barred	barred	yes
+Anthropic	Meta	may test	may test	no
+Anthropic	Microsoft	barred	barred	yes
+Anthropic	Nvidia	barred	may test	yes
+Anthropic	OpenAI	may test	may test	no
+Anthropic	SpaceX	barred	barred	yes
+Google	Meta	may test	may test	no
+Google	Microsoft	may test	may test	no
+Google	Nvidia	may test	may test	no
+Google	OpenAI	may test	may test	no
+Google	SpaceX	barred	barred	yes
+Meta	Microsoft	may test	may test	no
+Meta	Nvidia	may test	may test	no
+Meta	OpenAI	may test	may test	no
+Meta	SpaceX	may test	may test	no
+Microsoft	Nvidia	may test	may test	no
+Microsoft	OpenAI	barred	barred	yes
+Microsoft	SpaceX	may test	may test	no
+Nvidia	OpenAI	barred	barred	yes
+Nvidia	SpaceX	may test	barred	yes
+OpenAI	SpaceX	may test	may test	no
