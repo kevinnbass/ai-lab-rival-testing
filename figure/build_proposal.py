@@ -37,7 +37,7 @@ def legend(y):
         s+=f'<path d="M{x} {y-9}H{x+52}" stroke="{c}" stroke-width="6.5"{d} marker-end="url(#{m})"/>'+T(x+70,y,l,26,fill=INK2); x+=w+24
     return s
 y=1628; rules=''
-for k,(t,l) in enumerate([('1. No big money tie',['Money rules out','10 of the 28 pairs.']),('2. No swaps',['If you test a lab, it','never tests you.']),('3. One outsider',['Open labs check closed','ones, closed check open.'])]):
+for k,(t,l) in enumerate([('1. No big money tie',['Money gets in the way','in 10 of the 28 pairs.']),('2. No swaps',['If you test a lab, it','never tests you.']),('3. One outsider',['Open labs check closed','ones, closed check open.'])]):
     rules+=T(72+k*510,y,t,32,700)+TL(72+k*510,y+38,l,26,1.3,fill=INK2)
 foot=TL(72,1746,['Black: its strongest model is closed. White: anybody can download it. 42 line-ups score the same, this is one of them.','Sources: filings, court records, the labs’ reports and press to Dec. 23, 2026. Made with Claude, by Anthropic.'],21,1.45,fill=MUTE)
 top=T(72,130,'Who should test whom? A first proposal',72,650,INK,fam='Newsreader',ls=-1.4)+TL(72,186,['Two testers for each of the eight AI labs that signed the White House accord.'],32,fill=INK2)
