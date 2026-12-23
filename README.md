@@ -33,4 +33,7 @@ Python 3.10 or later, no packages. Chrome is needed only for the PNG files.
 - Several stakes and contracts are undisclosed; those scores carry a range.
 - No study tests AI labs as inspectors. The rules borrow from research on auditors.
 
-Fonts: Inter and Newsreader, under the SIL Open Font License (files beside them).
+## License
+[Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0) covers this repository: cards, page, tables, method and scripts. Copy, change and reuse them, also commercially, if you credit Kevin Bass, link to this repository and say what you changed.
+
+Not covered: the quotations in the fact tables, which belong to their publishers, and the fonts Inter and Newsreader, which are under the SIL Open Font License (files beside them).
