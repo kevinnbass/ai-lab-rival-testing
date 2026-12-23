@@ -2,6 +2,14 @@
 
 If a government made AI labs test each other's models, which rival would look hardest at each lab, and which would go easy? Facts are as of December 23, 2026.
 
+## A first proposal
+
+![Who should test whom? A first proposal: arrows from tester to tested among eight AI labs and three outsiders](figure/proposal.png)
+
+One of 42 line-ups that tie for the top score. `figure/build_proposal.py` draws it from the same data as the detailed card below. The EU ordered Meta in June 2026 to reopen WhatsApp to rival assistants. Musk's suit against Microsoft was lost at trial.
+
+## The two detailed cards
+
 ![Who should test whom](figure/card1.png)
 ![Pairs that money spoils](figure/card2.png)
 
