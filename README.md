@@ -2,17 +2,23 @@
 
 If a government made AI labs test each other's models, which rival would look hardest at each lab, and which would go easy? Facts are as of December 23, 2026.
 
-## The wide map
-
-![Two testers for each of 22 labs, Chinese labs included, with substitutes and the labs money rules out](figure/wide_full.png)
-
-Every lab at once: the eight that signed the White House Accord, four smaller Western ones and ten Chinese ones. Each gets two testers, up to three substitutes, and a list of the labs money keeps away. The Chinese labs are optional: [the same map without them](figure/wide_west.png) is solved again from scratch. For closed US models the map shows who has the motive to look hard, not what terms and law allow today.
-
 ## A first proposal
 
 ![Who should test whom? A first proposal: arrows from tester to tested among eight AI labs and three outsiders](figure/proposal.png)
 
 One of 42 line-ups that tie for the top score. `figure/build_proposal.py` draws it from the same data as the detailed card below. The EU ordered Meta in June 2026 to reopen WhatsApp to rival assistants. Musk's suit against Microsoft was lost at trial.
+
+## Twelve labs, with substitutes
+
+![Two testers for each of twelve labs, with substitutes and the labs money rules out](figure/wide_west.png)
+
+The eight labs that signed the White House Accord and four smaller ones, all placed at once. Each gets two testers, up to three substitutes, and a list of the labs money keeps away. Of the 16 seats in the first proposal, 14 are the same here; the other two move because the four smaller labs now need testers too.
+
+## The same map with the Chinese labs
+
+![Two testers for each of 22 labs, Chinese labs included, with substitutes and the labs money rules out](figure/wide_full.png)
+
+An option, solved again from scratch with ten Chinese labs. For closed models it shows who has the motive to look hard, not what terms and law allow today.
 
 ## The two detailed cards
 
