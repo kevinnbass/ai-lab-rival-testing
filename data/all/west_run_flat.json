@@ -1,0 +1,158 @@
+{
+ "mode": "west",
+ "runs": 1600,
+ "solved": 1557,
+ "seed": 20261223,
+ "total": 86.5,
+ "labs": 15,
+ "targets": 15,
+ "testers": [
+  "OpenAI",
+  "Anthropic",
+  "Google",
+  "SpaceX",
+  "Meta",
+  "Microsoft",
+  "Mistral",
+  "Thinking Machines",
+  "Reflection",
+  "Apple",
+  "IBM"
+ ],
+ "seats": 30,
+ "fixed": 12,
+ "could_also_sit": [
+  [
+   "OpenAI",
+   "Mistral"
+  ],
+  [
+   "OpenAI",
+   "Reflection"
+  ],
+  [
+   "Anthropic",
+   "Mistral"
+  ],
+  [
+   "Anthropic",
+   "Subquadratic"
+  ],
+  [
+   "Google",
+   "Cohere"
+  ],
+  [
+   "Meta",
+   "Thinking Machines"
+  ],
+  [
+   "Microsoft",
+   "Thinking Machines"
+  ],
+  [
+   "Microsoft",
+   "Reflection"
+  ],
+  [
+   "Microsoft",
+   "IBM"
+  ],
+  [
+   "Mistral",
+   "Meta"
+  ],
+  [
+   "Mistral",
+   "Amazon"
+  ],
+  [
+   "Mistral",
+   "Cohere"
+  ],
+  [
+   "Mistral",
+   "Subquadratic"
+  ],
+  [
+   "Thinking Machines",
+   "OpenAI"
+  ],
+  [
+   "Thinking Machines",
+   "Anthropic"
+  ],
+  [
+   "Thinking Machines",
+   "Microsoft"
+  ],
+  [
+   "Thinking Machines",
+   "Amazon"
+  ],
+  [
+   "Thinking Machines",
+   "Cohere"
+  ],
+  [
+   "Thinking Machines",
+   "Apple"
+  ],
+  [
+   "Reflection",
+   "Anthropic"
+  ],
+  [
+   "Reflection",
+   "Google"
+  ],
+  [
+   "Reflection",
+   "Meta"
+  ],
+  [
+   "Reflection",
+   "Cohere"
+  ],
+  [
+   "Reflection",
+   "Subquadratic"
+  ],
+  [
+   "Reflection",
+   "Apple"
+  ],
+  [
+   "IBM",
+   "Reflection"
+  ],
+  [
+   "IBM",
+   "Subquadratic"
+  ],
+  [
+   "IBM",
+   "Apple"
+  ]
+ ],
+ "kept_from_first_proposal": 11,
+ "notes": [
+  "Mistral: rule 4 bent",
+  "Thinking Machines: rule 4 bent",
+  "Reflection: rule 4 bent"
+ ],
+ "bent_in_shaken_runs": {
+  "cap raised to 4": 0.512,
+  "Mistral: rule 4 bent": 0.438,
+  "Nvidia: rule 4 bent": 0.392,
+  "Thinking Machines: rule 4 bent": 0.349,
+  "Reflection: rule 4 bent": 0.344,
+  "Cohere: rule 4 bent": 0.253,
+  "IBM: rule 4 bent": 0.223,
+  "Amazon: rule 4 bent": 0.173,
+  "Google: rule 4 bent": 0.13,
+  "Nvidia: rule 3 bent": 0.095,
+  "SpaceX: rule 4 bent": 0.079,
+  "Meta: rule 4 bent": 0.076
+ }
+}

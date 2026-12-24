@@ -1,9 +1,9 @@
 """Numbers printed on the wide maps, counted from the data: python3 -I scripts/wide_stats.py"""
-import csv,json,itertools
+import csv,json,itertools,sys
 from pathlib import Path
-W=Path(__file__).resolve().parents[1]/'data/wide'; rd=lambda p:list(csv.DictReader(open(W/p,newline=''),delimiter='\t')); L={l['lab']:l for l in rd('labs.tsv')}; CH=[l for l in L if L[l]['home']=='China']; WE=[l for l in L if l not in CH]
+W=Path(sys.argv[1]).resolve() if len(sys.argv)>1 else Path(__file__).resolve().parents[1]/'data/wide'; rd=lambda p:list(csv.DictReader(open(W/p,newline=''),delimiter='\t')); L={l['lab']:l for l in rd('labs.tsv')}; CH=[l for l in L if L[l]['home']=='China']; WE=[l for l in L if l not in CH]
 o={}
-for m in('full','west','tested'):
+for m in[m for m in('full','west','tested') if (W/f'{m}_run.json').is_file()]:
     P={(r['tester'],r['target']):r for r in rd(f'{m}_pairs.tsv')}; S=rd(f'{m}_seats.tsv'); R=json.load(open(W/f'{m}_run.json')); d=o[m]={}
     d['seats']=len(S); d['fixed']=sum(s['fixed']=='yes' for s in S); d['solved']=R['solved']; d['total']=R['total']; d['bent']=R['notes']; d['load']={i:sum(s['tester']==i for s in S) for i in R['testers']}
     b=[r for r in P.values() if r['role']=='bench']; n={j:sum(r['target']==j and r['bench_note']=='-' for r in b) for j in {r['target'] for r in P.values()}}; d['bench_min']=min(n.values()); d['bench_by_target']=n

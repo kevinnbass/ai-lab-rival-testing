@@ -1,0 +1,592 @@
+{
+ "mode": "full",
+ "runs": 1600,
+ "solved": 1600,
+ "seed": 20261223,
+ "total": 191.5,
+ "labs": 33,
+ "targets": 33,
+ "testers": [
+  "OpenAI",
+  "Anthropic",
+  "Google",
+  "SpaceX",
+  "Meta",
+  "Microsoft",
+  "Mistral",
+  "Thinking Machines",
+  "Reflection",
+  "DeepSeek",
+  "Moonshot",
+  "Alibaba",
+  "MiniMax",
+  "Z.ai",
+  "Apple",
+  "IBM",
+  "Huawei",
+  "Ant Group",
+  "Meituan"
+ ],
+ "seats": 66,
+ "fixed": 15,
+ "could_also_sit": [
+  [
+   "OpenAI",
+   "Cohere"
+  ],
+  [
+   "OpenAI",
+   "Thinking Machines"
+  ],
+  [
+   "OpenAI",
+   "Reflection"
+  ],
+  [
+   "OpenAI",
+   "Z.ai"
+  ],
+  [
+   "OpenAI",
+   "Baidu"
+  ],
+  [
+   "OpenAI",
+   "Subquadratic"
+  ],
+  [
+   "OpenAI",
+   "Ant Group"
+  ],
+  [
+   "OpenAI",
+   "Meituan"
+  ],
+  [
+   "OpenAI",
+   "China Telecom"
+  ],
+  [
+   "OpenAI",
+   "China Mobile"
+  ],
+  [
+   "OpenAI",
+   "iFlytek"
+  ],
+  [
+   "Anthropic",
+   "DeepSeek"
+  ],
+  [
+   "Google",
+   "Cohere"
+  ],
+  [
+   "Google",
+   "DeepSeek"
+  ],
+  [
+   "Google",
+   "Z.ai"
+  ],
+  [
+   "Google",
+   "ByteDance"
+  ],
+  [
+   "Google",
+   "Meituan"
+  ],
+  [
+   "Google",
+   "China Telecom"
+  ],
+  [
+   "Google",
+   "China Mobile"
+  ],
+  [
+   "SpaceX",
+   "Cohere"
+  ],
+  [
+   "SpaceX",
+   "Thinking Machines"
+  ],
+  [
+   "SpaceX",
+   "Tencent"
+  ],
+  [
+   "SpaceX",
+   "ByteDance"
+  ],
+  [
+   "SpaceX",
+   "Ant Group"
+  ],
+  [
+   "SpaceX",
+   "China Telecom"
+  ],
+  [
+   "SpaceX",
+   "China Mobile"
+  ],
+  [
+   "Meta",
+   "Thinking Machines"
+  ],
+  [
+   "Meta",
+   "Reflection"
+  ],
+  [
+   "Meta",
+   "ByteDance"
+  ],
+  [
+   "Meta",
+   "IBM"
+  ],
+  [
+   "Meta",
+   "Ant Group"
+  ],
+  [
+   "Microsoft",
+   "Google"
+  ],
+  [
+   "Microsoft",
+   "Cohere"
+  ],
+  [
+   "Microsoft",
+   "Thinking Machines"
+  ],
+  [
+   "Microsoft",
+   "Reflection"
+  ],
+  [
+   "Microsoft",
+   "Alibaba"
+  ],
+  [
+   "Microsoft",
+   "China Telecom"
+  ],
+  [
+   "Microsoft",
+   "China Mobile"
+  ],
+  [
+   "Mistral",
+   "Meta"
+  ],
+  [
+   "Mistral",
+   "Amazon"
+  ],
+  [
+   "Mistral",
+   "MiniMax"
+  ],
+  [
+   "Mistral",
+   "Z.ai"
+  ],
+  [
+   "Mistral",
+   "Tencent"
+  ],
+  [
+   "Mistral",
+   "ByteDance"
+  ],
+  [
+   "Mistral",
+   "Xiaomi"
+  ],
+  [
+   "Mistral",
+   "Subquadratic"
+  ],
+  [
+   "Mistral",
+   "Huawei"
+  ],
+  [
+   "Mistral",
+   "Ant Group"
+  ],
+  [
+   "Mistral",
+   "China Telecom"
+  ],
+  [
+   "Mistral",
+   "China Mobile"
+  ],
+  [
+   "Mistral",
+   "SenseTime"
+  ],
+  [
+   "Mistral",
+   "iFlytek"
+  ],
+  [
+   "Thinking Machines",
+   "Microsoft"
+  ],
+  [
+   "Thinking Machines",
+   "Amazon"
+  ],
+  [
+   "Thinking Machines",
+   "Cohere"
+  ],
+  [
+   "Thinking Machines",
+   "DeepSeek"
+  ],
+  [
+   "Thinking Machines",
+   "MiniMax"
+  ],
+  [
+   "Thinking Machines",
+   "ByteDance"
+  ],
+  [
+   "Thinking Machines",
+   "Subquadratic"
+  ],
+  [
+   "Thinking Machines",
+   "Apple"
+  ],
+  [
+   "Thinking Machines",
+   "IBM"
+  ],
+  [
+   "Thinking Machines",
+   "Huawei"
+  ],
+  [
+   "Thinking Machines",
+   "Ant Group"
+  ],
+  [
+   "Thinking Machines",
+   "China Telecom"
+  ],
+  [
+   "Thinking Machines",
+   "China Mobile"
+  ],
+  [
+   "Thinking Machines",
+   "SenseTime"
+  ],
+  [
+   "Thinking Machines",
+   "iFlytek"
+  ],
+  [
+   "Reflection",
+   "Meta"
+  ],
+  [
+   "Reflection",
+   "Cohere"
+  ],
+  [
+   "Reflection",
+   "DeepSeek"
+  ],
+  [
+   "Reflection",
+   "Alibaba"
+  ],
+  [
+   "Reflection",
+   "MiniMax"
+  ],
+  [
+   "Reflection",
+   "Tencent"
+  ],
+  [
+   "Reflection",
+   "ByteDance"
+  ],
+  [
+   "Reflection",
+   "Subquadratic"
+  ],
+  [
+   "Reflection",
+   "Apple"
+  ],
+  [
+   "Reflection",
+   "Huawei"
+  ],
+  [
+   "Reflection",
+   "Ant Group"
+  ],
+  [
+   "Reflection",
+   "China Telecom"
+  ],
+  [
+   "Reflection",
+   "China Mobile"
+  ],
+  [
+   "Reflection",
+   "SenseTime"
+  ],
+  [
+   "Reflection",
+   "iFlytek"
+  ],
+  [
+   "DeepSeek",
+   "OpenAI"
+  ],
+  [
+   "DeepSeek",
+   "Google"
+  ],
+  [
+   "DeepSeek",
+   "SpaceX"
+  ],
+  [
+   "DeepSeek",
+   "Meta"
+  ],
+  [
+   "DeepSeek",
+   "Mistral"
+  ],
+  [
+   "DeepSeek",
+   "Thinking Machines"
+  ],
+  [
+   "DeepSeek",
+   "StepFun"
+  ],
+  [
+   "DeepSeek",
+   "Xiaomi"
+  ],
+  [
+   "DeepSeek",
+   "Baidu"
+  ],
+  [
+   "DeepSeek",
+   "Apple"
+  ],
+  [
+   "DeepSeek",
+   "iFlytek"
+  ],
+  [
+   "Moonshot",
+   "DeepSeek"
+  ],
+  [
+   "Moonshot",
+   "Z.ai"
+  ],
+  [
+   "Moonshot",
+   "China Telecom"
+  ],
+  [
+   "Moonshot",
+   "SenseTime"
+  ],
+  [
+   "Moonshot",
+   "iFlytek"
+  ],
+  [
+   "Alibaba",
+   "Meta"
+  ],
+  [
+   "Alibaba",
+   "Microsoft"
+  ],
+  [
+   "Alibaba",
+   "Thinking Machines"
+  ],
+  [
+   "Alibaba",
+   "IBM"
+  ],
+  [
+   "MiniMax",
+   "Meta"
+  ],
+  [
+   "MiniMax",
+   "Reflection"
+  ],
+  [
+   "MiniMax",
+   "JD.com"
+  ],
+  [
+   "Z.ai",
+   "Anthropic"
+  ],
+  [
+   "Z.ai",
+   "Google"
+  ],
+  [
+   "Z.ai",
+   "SpaceX"
+  ],
+  [
+   "Z.ai",
+   "Meta"
+  ],
+  [
+   "Z.ai",
+   "Microsoft"
+  ],
+  [
+   "Z.ai",
+   "Thinking Machines"
+  ],
+  [
+   "Z.ai",
+   "Reflection"
+  ],
+  [
+   "Z.ai",
+   "Moonshot"
+  ],
+  [
+   "Z.ai",
+   "Xiaomi"
+  ],
+  [
+   "Z.ai",
+   "Subquadratic"
+  ],
+  [
+   "Z.ai",
+   "Apple"
+  ],
+  [
+   "Z.ai",
+   "iFlytek"
+  ],
+  [
+   "Apple",
+   "Ant Group"
+  ],
+  [
+   "IBM",
+   "Cohere"
+  ],
+  [
+   "IBM",
+   "Reflection"
+  ],
+  [
+   "IBM",
+   "Alibaba"
+  ],
+  [
+   "IBM",
+   "Tencent"
+  ],
+  [
+   "IBM",
+   "ByteDance"
+  ],
+  [
+   "IBM",
+   "Subquadratic"
+  ],
+  [
+   "IBM",
+   "Ant Group"
+  ],
+  [
+   "IBM",
+   "China Telecom"
+  ],
+  [
+   "IBM",
+   "China Mobile"
+  ],
+  [
+   "Huawei",
+   "Amazon"
+  ],
+  [
+   "Ant Group",
+   "Google"
+  ],
+  [
+   "Ant Group",
+   "Subquadratic"
+  ],
+  [
+   "Ant Group",
+   "Apple"
+  ],
+  [
+   "Meituan",
+   "Google"
+  ],
+  [
+   "Meituan",
+   "Tencent"
+  ],
+  [
+   "Meituan",
+   "SenseTime"
+  ],
+  [
+   "Meituan",
+   "iFlytek"
+  ]
+ ],
+ "kept_from_first_proposal": 5,
+ "notes": [
+  "cap raised to 4"
+ ],
+ "bent_in_shaken_runs": {
+  "cap raised to 4": 0.617,
+  "cap raised to 5": 0.337,
+  "Anthropic: rule 4 bent": 0.246,
+  "China Mobile: rule 4 bent": 0.237,
+  "Google: rule 4 bent": 0.237,
+  "Alibaba: rule 4 bent": 0.138,
+  "OpenAI: rule 4 bent": 0.136,
+  "Microsoft: rule 4 bent": 0.111,
+  "ByteDance: rule 4 bent": 0.106,
+  "Subquadratic: rule 4 bent": 0.102,
+  "StepFun: rule 4 bent": 0.08,
+  "JD.com: rule 4 bent": 0.076
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "mode": "west",
+ "runs": 1600,
+ "solved": 1599,
+ "seed": 20261223,
+ "total": 90.0,
+ "labs": 15,
+ "targets": 15,
+ "testers": [
+  "OpenAI",
+  "Anthropic",
+  "Google",
+  "SpaceX",
+  "Meta",
+  "Microsoft",
+  "Mistral",
+  "Thinking Machines",
+  "Reflection",
+  "Apple",
+  "IBM"
+ ],
+ "seats": 30,
+ "fixed": 12,
+ "could_also_sit": [
+  [
+   "OpenAI",
+   "Mistral"
+  ],
+  [
+   "Anthropic",
+   "Nvidia"
+  ],
+  [
+   "Google",
+   "Subquadratic"
+  ],
+  [
+   "Meta",
+   "Reflection"
+  ],
+  [
+   "Microsoft",
+   "Thinking Machines"
+  ],
+  [
+   "Microsoft",
+   "Reflection"
+  ],
+  [
+   "Mistral",
+   "Meta"
+  ],
+  [
+   "Mistral",
+   "Amazon"
+  ],
+  [
+   "Mistral",
+   "Cohere"
+  ],
+  [
+   "Mistral",
+   "Subquadratic"
+  ],
+  [
+   "Thinking Machines",
+   "OpenAI"
+  ],
+  [
+   "Thinking Machines",
+   "Meta"
+  ],
+  [
+   "Thinking Machines",
+   "Amazon"
+  ],
+  [
+   "Thinking Machines",
+   "Cohere"
+  ],
+  [
+   "Thinking Machines",
+   "Apple"
+  ],
+  [
+   "Thinking Machines",
+   "IBM"
+  ],
+  [
+   "Reflection",
+   "OpenAI"
+  ],
+  [
+   "Reflection",
+   "Microsoft"
+  ],
+  [
+   "Reflection",
+   "Cohere"
+  ],
+  [
+   "Reflection",
+   "Subquadratic"
+  ],
+  [
+   "Reflection",
+   "Apple"
+  ],
+  [
+   "Reflection",
+   "IBM"
+  ],
+  [
+   "Apple",
+   "Nvidia"
+  ],
+  [
+   "IBM",
+   "Google"
+  ],
+  [
+   "IBM",
+   "Thinking Machines"
+  ],
+  [
+   "IBM",
+   "Subquadratic"
+  ],
+  [
+   "IBM",
+   "Apple"
+  ]
+ ],
+ "kept_from_first_proposal": 8,
+ "notes": [
+  "Mistral: rule 4 bent",
+  "Thinking Machines: rule 4 bent",
+  "IBM: rule 4 bent"
+ ],
+ "bent_in_shaken_runs": {
+  "Nvidia: rule 4 bent": 0.423,
+  "Mistral: rule 4 bent": 0.412,
+  "cap raised to 4": 0.35,
+  "Thinking Machines: rule 4 bent": 0.31,
+  "Reflection: rule 4 bent": 0.274,
+  "IBM: rule 4 bent": 0.25,
+  "Cohere: rule 4 bent": 0.213,
+  "Amazon: rule 4 bent": 0.096,
+  "Google: rule 4 bent": 0.057,
+  "SpaceX: rule 4 bent": 0.053,
+  "OpenAI: rule 4 bent": 0.042,
+  "cap raised to 5": 0.034
+ }
+}

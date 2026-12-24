@@ -194,3 +194,81 @@ Version 1.12, 2026-12-24 (UTC), after the third check of the wide maps (check/c7
    it runs hundreds of thousands of its own chips (s1-022). By the same sentence OpenAI goes from 3 to 2, high 3 (s1-021); the pair stays barred, because Nvidia also holds about 3.5% of it.
 2. SpaceX's 3 rests on Musk's account that it builds only on Nvidia. At 2 the pair would not be barred, and the Western count would be 15 of 66.
 3. Moonshot's and MiniMax's 2 were set by hand on facts the blind scorers had not seen (1.11). Both had given 3 without them. At 3 the count would be 3 of 120.
+
+Version 2.0, 2026-12-24, at the owner's word ("have a comprehensive chinese labs version and a comprehensive western labs version"), written before the facts on the added labs were
+collected and before any of their pairs was scored. Definitions, cut-offs and rules 1 to 5 hold as printed.
+1. TWO MAPS. WESTERN: every lab controlled from the US, Canada or Europe that passes the entry test. FULL: the same labs and every lab controlled from China that passes it. The maps of 1.7 to 1.12 (12 and 22 labs) stay
+   as they were published.
+2. ENTRY TEST, one for all: makes its own general-purpose language model, released a new one since Dec. 23, 2025, and is either among the twelve best developers on the index as read on Dec. 23, 2026, or has raised or
+   spends at least $1 billion a year on AI. "On AI" and not "on models", because no company prints the second figure; 1.9 (2) had read it so for Baidu, Xiaomi and ByteDance, and the same reading now goes for Western companies.
+3. A lab this project had missed: Subquadratic (US), ninth on the index. Candidates by spending: Apple, IBM, Poolside; Huawei, Ant Group (InclusionAI), Meituan. A census of further candidates is part of the collection. Every
+   candidate is recorded with the reason it is in or out.
+4. A lab whose model is built on another lab's model still counts as its own maker if it trains and releases the result under its name; the tie goes into NEEDS and FATE (c).
+5. TIES. Of the line-ups with the top score, the one drawn keeps the most pairings of the first proposal (data/assignment.tsv), which readers have seen; among those, the one that survives the shaken runs most often. The figure says so.
+   How many line-ups tie, and which seats are fixed, is reported as before.
+6. EVIDENCE BEFORE SCORES. For every lab, old and new, one search is made over all saved pages for the makers of the chips it trains and runs its models on, and the hits go into the fact file the blind scorers read (the lesson of 1.9 to 1.12).
+
+Version 2.1, 2026-12-24, rulings on the entry test after the census (facts n1 to n6) and before any pair of the added labs was scored.
+1. "GENERAL-PURPOSE": a model built for one use only does not count. Out for that reason: Poolside, Cognition and Kuaishou (coding, or video and images), Salesforce (customer relations), NetEase (education), Perplexity (web
+   research). Poolside had also licensed its technology to Nvidia and stopped hosting its models.
+2. "$1 BILLION A YEAR ON AI": (i) a figure printed by the company or the press for AI, for models or for AI computing; or (ii) money raised within the last twelve months; or (iii), where no such figure is printed, total research of at least $4
+   billion a year with AI named by the company among the reasons, since a quarter of it would do. By (i): Meituan (n5-037), China Telecom (n6-048), China Mobile (n6-051), as before Tencent, ByteDance, Xiaomi and Baidu. By (iii): Apple (n2-004,
+   n2-005), IBM (n3-003), Huawei (n4-009), Ant Group (n5-002, n5-003) and JD.com (n6-062).
+3. IN, WESTERN (15): the twelve, Subquadratic (rank nine), Apple, IBM. IN, CHINA-BASED (16): the ten, Huawei, Ant Group, Meituan, JD.com, China Telecom, China Mobile. Together 31.
+4. NEAR MISSES: iFlytek (about $0.75 billion a year), SenseTime ($1.75 billion in two years), Li Auto (about $0.9 billion). NOT SETTLED for want of a figure: Shanghai AI Laboratory, vivo, ServiceNow. SSI has no released model. Everything else in the
+   census fails; the reasons are in facts n6. Labs from other countries that might pass (Korea, Japan, the Emirates) belong to neither map.
+5. SCORING. Three blind scorers score every pair with an added lab on OWN, PAID, NEEDS, RIVAL and FEUD, and the added labs on SKILL; the middle value counts, the range is everything any of them allowed. The author scores none of these pairs. FATE follows
+   from release and membership by script. A maker of chips is read by 1.9 (1), Huawei like Nvidia.
+
+Version 2.2, 2026-12-24, written after the first of the three blind scorers had asked about it (b7), before the files of the other two were opened and before any solve.
+1. APP STORES, one reading for all 31 labs. That a lab's app can be had in a phone maker's or Google's store counts 0: it holds for nearly every lab with an app, so it tells none from another. Where the lab's own annual report, prospectus or listing document NAMES the
+   store or the phone system of another of the 31 as something its business depends on or is exposed to, NEEDS towards that company is 2, range 1 to 3: named as in section 2, but with the web and other stores in use, as another maker's chips lower a 3 to a 2 in 1.9 (1).
+2. EVIDENCE FIRST. The latest such document of every one of the 31 that publishes one is searched for it (facts n8). The rule is applied by script (scripts/app_stores.py) to old and added labs alike; where another tie gives more, the larger value counts, each of low, base and high for itself.
+   Labs that publish no such document stay at what the scorers gave.
+
+Version 2.3, 2026-12-24, record of the third wave of scoring, before any solve.
+1. THE THREE SCORERS (b7, b8, b9) scored 1,651 rows each. No two of them are more than one step apart anywhere, so nothing was settled by hand; middle value and widest range count as printed in 2.1 (5). Most rows are 0 for all three, so agreement is counted on the rows that are not:
+   OWN 8 of 8 the same, PAID 37 of 44, NEEDS 54 of 68, RIVAL 205 of 234, FEUD 5 of 10, SKILL 7 of 7. Taken alone, each bars the same pairs, but for one: b9 also bars Meituan from testing Huawei.
+2. NOT BLIND TO 2.2: version 2.2 was added to this page while b9 was waiting to start, and b9 read it. Its values for Anthropic and SpaceX towards Apple (2, range 1 to 3) are therefore not independent of that rule, which sets these two scores in any case. b7 and b8 had started before.
+3. The stress test "first scorer alone" of the earlier maps has no counterpart here, since the author scored none of the added pairs. In its place each map is solved three more times with the values of one blind scorer alone for all added pairs.
+
+Version 2.4, 2026-12-24, readings of 2.2 after its facts (n8, n9) and before any solve.
+1. NAMED, towards Apple and Google alike: Anthropic, SpaceX, Meta, MiniMax and JD.com. Nobody names Microsoft's store or Windows, Huawei's, Xiaomi's or Tencent's store that way. Microsoft and Alphabet state the same exposure without naming an owner, which does not count.
+2. "LATEST DOCUMENT" means the latest that carries risk factors: a Hong Kong or Chinese annual report has no such chapter, so its silence shows nothing. For MiniMax that is its prospectus of Dec. 31, 2025, which names both (n9-001, n9-002), and not its annual report of April 2026, which names
+   nobody (n9-003); for Z.ai likewise the prospectus, which names nobody.
+3. NOT COUNTED: JD.com towards Tencent (n9-006), a place in WeChat described as a benefit of a partnership in the business section, not as a dependence; Apple towards Google and Microsoft (n8-012, n8-013), whose systems it names as rivals; Z.ai towards Tencent (n9-027).
+4. The maps of 12 and 22 labs were solved without this rule. It would mark down MiniMax testing Google there; the maps of this version take their place.
+
+Version 2.5, 2026-12-24, after the first independent check of the two comprehensive maps (check/c8 to c11) and the searches it led to (facts n10 to n13), before any new solve. No map of version 2.4 was published.
+1. HOLDINGS SEARCHED AGAIN FOR ALL. The check found two holdings missed on saved pages. The investor lists of every lab were then read for all others (n10, n13). Corrected by the cut-offs of section 2: Meituan / DeepSeek 1, range 0 to 1 (0.50%, as China Telecom); China Mobile / Moonshot 2, range 1 to 3 (size undisclosed);
+   Alibaba / Z.ai 2, range 1 to 2 (1.39% through a company of the group, inferred from two filings, beside Ant's 3.3%); JD.com / DeepSeek 1 (0.70%); IBM / Mistral 1, range 1 to 2 (one of about twenty buyers of an 8% round, since diluted). OpenAI / SpaceX and Microsoft / SpaceX 0, high 1: a start-up fund that may still hold shares.
+   A FOUNDER'S OWN FUND (Shunwei, of Xiaomi's founder, in Z.ai, MiniMax, StepFun and Moonshot) is not the company: 0, high 1, all four alike.
+2. FEUD has no step for a price war or for a rule that closes accounts for a whole country: Alibaba / Meituan 0, high 2; Alibaba / JD.com 0, high 1 (its lawsuit was decided in 2023, before the window); Anthropic / Ant Group 0, high 2, like the other labs under the same rule. ByteDance / JD.com 2, range 2 to 3: the court has taken the case against staff JD.com backs.
+3. Two scores made even: Apple's SKILL has low 0 (both points rest on one report of 2024, as with MiniMax's one table); Baidu towards Nvidia 1, range 1 to 2 (slight use, as with Xiaomi and Z.ai).
+4. APP STORES: five more companies' documents with risk factors were read (n11). Xiaomi names Google's Android as a dependence (n11-001, its own latest such document, of 2021): NEEDS 2, range 1 to 3. Tencent, Meituan, China Telecom and China Mobile name nobody.
+5. ENTRY TEST, three readings made even. (a) "GENERAL-PURPOSE": the maker offers the model for general use, or the independent index scores it on its general tests. Amazon's Ergo is built mainly for software work but has an index score (35); Kuaishou files its models under "general-purpose" but builds each for coding or for long video, and
+   the index has a score for none: a close call, out. (b) "A YEAR" is the last four reported quarters or the last full year, whichever is higher; for a company whose whole business is AI, all research and capital spending counts, at the highest reading its own reports allow. By this SENSETIME (research and capital spending of about $1.01 billion in 2025, about
+   $1.2 billion a year at the pace of the first half of 2026) and IFLYTEK ($0.93 to $1.06 billion, by the measure) are IN, and the Chinese set has 18 labs. JD.com stands at $4.3 billion by the four quarters. Li Auto (about $0.9 billion), vivo and ServiceNow ($3.5 billion of research, under the $4 billion of 2.1) stay out.
+   (c) THINKING MACHINES is in on a computing deal printed as "single-digit billions" whose length is not given, and a $5 billion round reported as about to close: likely above the line, not shown. Cohere has "most" of a target of CAD 7 billion, the closed sum not printed.
+6. Corrections are rows of data/all_corrections.tsv, applied by scripts/corrections.py after the merge, in all scorers' files, since none of the scorers had these facts. The two labs of 5 (b) are scored by three new scorers, as in 2.1 (5), without the author.
+
+Version 2.6, 2026-12-24, answers to the check of the final Western map (check/c12: no item wrong). No score and no seat changes.
+1. THE APP-STORE READING SPARES SOME LABS A BAR, and the maker's own company is one of them. By the words of section 2 alone a supplier named in a filing is a 3; 2.2 reads a named store as 2. Read as 3 for Anthropic, SpaceX and Meta towards Apple and Google, money would rule out 22 of the 105 Western pairings, not 18, and Apple's
+   list of barred labs would name those three. The line-up drawn would still have the top total and break no rule (check/c12).
+2. Left as they were, with the reason: Anthropic towards Nvidia 2 (it trains on several makers' chips; the 2 rests on contracts above $1 billion); Microsoft / Anthropic 2, range 1 to 2 (estimates of the holding run from 0.8 to 1.1%; the pair is barred either way); Google / Thinking Machines 0 (one secondary page, contradicted by the company's own list).
+3. IF THE START-UP FUND KEPT ITS SHARES (OpenAI / SpaceX and Microsoft / SpaceX both 1, not 0), another line-up would lead the drawn one by half a point. No page shows whether it did.
+4. SUBQUADRATIC: its first model was converted from another lab's open model; whether its present one was trained from scratch is open. It is in by 2.0 (4).
+5. SUBSTITUTES leave out labs the target itself tests and labs that money bars from both seated testers, as 1.7 has it; the cards now say both.
+
+Version 2.7, 2026-12-24, before any pair of SenseTime or iFlytek was scored.
+1. SENSETIME: strongest model closed, small ones open, read as closed like Alibaba. IFLYTEK: strongest model closed; one state paper calls it open, the repositories do not show it, so closed, and in the shaken runs either. Both signed the Chinese safety pledge. FATE (c): iFlytek and Huawei 0, middle 1 (joint work on models and the computing centre they
+   were trained on, as Huawei and Z.ai); iFlytek and China Mobile high 1 (a joint device line).
+2. Anthropic publicly accused SenseTime as well (n14-059, Sept. 10, 2026): with the six named before, seven of the eighteen Chinese labs of this map.
+
+Version 2.8, 2026-12-24, after the check of the map of 33 labs (check/c13, c14: "may be shown as it stands"; one score wrong, no seat touched by it).
+1. SENSETIME / Z.AI, RIVAL 3, range 2 to 3, not 2: Z.ai's prospectus ranks a "Company C" that fits SenseTime in the table that gives iFlytek, Alibaba and Baidu their 3 (s1-023).
+2. ONE READING OF SMALL BUYERS: a named buyer behind the lead of one round, whose whole round is about a tenth of the company or less, is 1, range 1 to 2, for China Mobile / Moonshot as for IBM / Mistral. An unnamed telecom operator was to lead a round of StepFun: China Mobile and China Telecom 0, high 1.
+3. SENSETIME AND IFLYTEK AS RIVALS: 2 with JD.com, like every other Chinese lab; high 3 with StepFun. With the nine Chinese labs that are 3 to one another they stay at 2, high 3, because the independent index has a score for neither and "top-tier" is not shown. Were all of these 3, another line-up would lead the drawn one by half a point (check/c13).
+4. IFLYTEK is in at the line: $1.06 billion is the widest of its own measures and counts some research twice; without that about $0.9 billion. SENSETIME stands at about $1.01 billion for 2025.
+5. RE-SCORED EARLIER, recorded here: the needs and payments between Z.ai and Tencent and between Z.ai and Alibaba were scored again by b7 to b9 on facts n7 (named in scripts/merge_all.py).
+6. The scorers b10 to b12 had read the app-store rule, which a script applies, not they.

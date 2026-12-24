@@ -1,0 +1,50 @@
+item	verdict	source	correction
+1 finding c8: IBM / Mistral OWN high 3 too wide	CONFIRMED	METHOD 2.5 (1); all_corrections.tsv row IBM/Mistral	taken up: yes
+1 finding c8: Apple SKILL low should be 0	CONFIRMED	METHOD 2.5 (3); scores.tsv 0/2/3	taken up: yes
+1 finding c8: investor lists not searched for all labs	CONFIRMED	METHOD 2.5 (1); helpers/n10, n13	taken up: yes
+1 finding c8 and c10: Anthropic towards Apple is 2 by rule 2.2, but 3 (barred) by the words of section 2	CONFIRMED WITH A QUALIFICATION	n2-033 opened: "we depend in part on operating systems ... such as Apple’s App Store"; 2.5 (4) only extends the rule; alt.py	taken up: no. The reading favors Anthropic, SpaceX and Meta alike. At 3 for all three, towards Apple and Google, the drawn line-up still reaches the best total 86.5 and breaks no rule; barred pairs go from 18 to 22 and Apple’s "Nobody" becomes three names. For Anthropic alone: 19. Answer it in METHOD or on the page
+1 finding c8: Anthropic towards Nvidia rests only on the $1 billion limb	CONFIRMED WITH A QUALIFICATION	s0-013; alt.py	taken up: no. Hard on Anthropic. At 1: 17 barred, line-up still at the top
+1 findings c8: SpaceX towards Nvidia, SpaceX/Apple FEUD, Apple paid by Google, Subquadratic RIVAL	CONFIRMED	c8 asked for no change of score; METHOD 1.12 (2)	nothing to take up
+1 finding c9: substitutes are not the labs a pale seat would go to	CONFIRMED	footer: "a pale seat may go to a lab not listed"	taken up: yes
+1 finding c9: which three labs get two outsiders	CONFIRMED	footer: "Three labs get two outsiders, here ..."	taken up: yes
+1 finding c9: labs the target tests are left out of the substitutes	CONFIRMED WITH A QUALIFICATION	footer; west_pairs.tsv bench_note	taken up: partly, see the words on substitutes
+1 finding c9: legend "same kind of lab"	CONFIRMED	legend: "same release style"	taken up: yes
+1 finding c10: the bar of skill is low; first proposal unexplained; Anthropic is itself on the map	CONFIRMED	footer	taken up: yes, all three
+1 finding c11: Thinking Machines passes the money test on no figure	CONFIRMED WITH A QUALIFICATION	METHOD 2.5 (5c): "likely above the line, not shown"; n12-001 to n12-006	taken up: partly. In METHOD, not on the card
+1 finding c11: Cohere, sum closed not printed	CONFIRMED	METHOD 2.5 (5c)	taken up: yes
+1 finding c11: why Amazon counts as general-purpose	CONFIRMED	METHOD 2.5 (5a)	taken up: yes
+1 finding c11: ServiceNow unsettled	CONFIRMED	METHOD 2.5 (5b); n12	taken up: yes: out
+1 finding c11: whether Subquadratic trained Savant from scratch is open	CONFIRMED WITH A QUALIFICATION	n1-014 to n1-016; METHOD 2.0 (4)	taken up: no. It stays in by 2.0 (4); say on the page that the origin is open
+1 correction IBM / Mistral OWN 1, range 1 to 2	CONFIRMED WITH A QUALIFICATION	n13-019 opened: IBM among the investors, EUR 468 million of equity; n3-008: still in the active portfolio	the printed cut-off for an undisclosed size is 2; 1 is an inference (many buyers, later dilution). 2.5 states it. At 2 the drawn line-up still has the top total and 18 are barred
+1 correction OpenAI / SpaceX OWN 0, high 1	CONFIRMED WITH A QUALIFICATION	n13-011 opened: seed of 2023 led by OpenAI’s Startup Fund; n13-013: Cursor holders paid in 389,289,254 SpaceX shares	follows, since no page shows the fund kept its shares. If this and the next row are both 1, the best total is 86.0 and the drawn line-up has 85.5: no longer a top line-up
+1 correction Microsoft / SpaceX OWN 0, high 1	CONFIRMED WITH A QUALIFICATION	n13-012 opened: "outside backers, Microsoft included"	as the row above
+1 correction Apple SKILL 0/2/3	CONFIRMED	n2-068 to n2-070 opened: 6.3% against GPT-4 28.8%, report of July 2024	
+1 correction Ant Group / Anthropic FEUD 0, high 2	CONFIRMED	n5-062 opened: the same passage treats Ant and ByteDance alike	not on the Western map
+1 correction Baidu towards Nvidia NEEDS 1/1/2	CONFIRMED	s1-005, s1-006, k2-035: quotations found in the saved copies	not on the Western map
+1 left out of n13: Microsoft / Anthropic OWN 1, high 2	CONFIRMED WITH A QUALIFICATION	n13-006: estimate 0.8 to 1.1%; scores.tsv has 1/2/2; 2.5 is silent	hard on Anthropic. At 1 the pair stays barred both ways and nothing on the map moves. Record why 2 stays
+1 left out of n13: Google / Thinking Machines OWN	CONFIRMED WITH A QUALIFICATION	n13-024: one secondary page names GV; n13 says do not score; scores.tsv 0/0/0	2.5 gives other unproven holdings 0, high 1. No effect at 1; say why it is 0/0/0
+1 left out of n13: other holdings	CONFIRMED	n13 table against scores.tsv: Nvidia in Anthropic 2, OpenAI 2, Reflection 2 (high 3), SpaceX 1; Google in SpaceX 2; Amazon in OpenAI 2; Microsoft in Mistral 1	none left out that changes a base score
+2 smallest limit	CONFIRMED	s9.txt	three; one and two have no solution
+2 fewest one-sided targets	CONFIRMED	s9.txt	three
+2 best total	CONFIRMED	s9.txt	86.5, and the drawn line-up has it
+2 seats in every top line-up	CONFIRMED	s9.txt	12 of 30, seat by seat; the 28 possible newcomers also match
+2 most pairings of the first proposal kept	CONFIRMED	s9.txt	11 of 16; the drawn one also has the highest sum of shares
+2 rules 1 to 5	CONFIRMED	s9.txt	no barred pair, swap, barred co-testers or overload
+2 order of substitutes, barred lists	CONFIRMED	fig9.txt	no difference
+2 eight stress tests	CONFIRMED	s9.txt, fig9.txt	each reaches the best total of its own scores and keeps the rules. Seats kept of 30: seed7 28, flat 30, anth_up 23, anth_down 18, home 30, b7 28, b8 22, b9 25
+3 arrows, ends, colors, pale, dashed, boxes, heads, names, lists	CONFIRMED	fig9.txt; the 11 "words" lines there come only from the script joining lines that the svg sets apart; w9.py finds every printed line	IBM testing Nvidia is the one dashed seat. The svg’s spoken label also lists the 30 seats rightly
+3 PNG	CONFIRMED	opened whole and in two enlarged parts	nothing clipped or colliding
+4 title and subtitle: fifteen labs, two testers each, 18 of 105	CONFIRMED	own count, fig9.txt	
+4 "In: every lab with ... a top-twelve place ... or about $1 billion a year for AI"	CONFIRMED WITH A QUALIFICATION	h6-028 to h6-050, n1-003; n12-001 to n12-006	Thinking Machines is 18th on the index and no figure of $1 billion a year is shown; METHOD 2.5 says so, the card does not. Suggest adding "(Thinking Machines: likely, no figure printed)"
+4 "White box, open: ... can be tested today without its maker"	CONFIRMED	h6-066 to h6-073, n3-001, h3-026: Amazon’s licence limits only sellers of model access	
+4 "at most three"; Amazon, Nvidia, Cohere, Subquadratic not fit	CONFIRMED	scores.tsv SKILL 1, 1, 1, 0	
+4 two points of three; five clear the bar beyond doubt, the other six on narrow or older tests	CONFIRMED	scores.tsv low values; h6-139, h6-131, h6-135, h6-133, n2-068, n3-070, n3-079	Reflection’s and Anthropic’s test passages read in the saved originals
+4 12 of 30 the same in all; 11 of 16 kept; eight signers	CONFIRMED	s9.txt; h5-058 to h5-065	
+4 three labs get two outsiders because the open labs have no seat left	CONFIRMED	fifteen seats wanted, twelve there	
+4 "Substitutes are ranked by score alone, without the labs the target itself tests"	CONFIRMED WITH A QUALIFICATION	west_pairs.tsv	two more are left out because money bars them from both seated testers: Microsoft for Thinking Machines (3.0, above the printed Apple 2.5 and IBM 1.5) and SpaceX for Amazon (2.0). Equal scores are ordered by share of shaken runs. Suggest "without labs the target itself tests or that are barred from both its testers"
+4 "one may first have to give up a seat or fit neither"	CONFIRMED	fig9.txt	8 of 45 fit neither seat
+4 barred lists name only labs fit to test	CONFIRMED	fig9.txt	
+4 Nvidia’s two testers both use its chips	CONFIRMED	n3-035 to n3-037, h2-080	
+4 29 at the worst reading	CONFIRMED	fig9.txt, alt.py	
+4 sources to Dec. 23, 2026; scored and checked with Claude, by Anthropic, one of the labs on this map	CONFIRMED WITH A QUALIFICATION	facts.tsv source dates, searched for Dec. 24 and later	the evidence includes undated web pages as opened on Dec. 24 (for example n1-004, n12-053); no dated publication after Dec. 23 was found. "To Dec. 24" would be exact
+Fairness to Anthropic	CONFIRMED WITH A QUALIFICATION	s9.txt, alt.py	no number or seat found bent in its favor. The app-store reading (2, not 3) spares it, SpaceX and Meta a bar. Its ties one step weaker move 12 of 30 seats

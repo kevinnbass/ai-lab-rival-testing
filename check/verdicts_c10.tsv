@@ -1,0 +1,49 @@
+item	verdict	source	correction
+page/stress column "Pairings that became barred", row "Anthropic's ties one step stronger" (both maps, prints 0)	WRONG	west_ and full_pairs_anth_up.tsv against the base files: Anthropic with Apple, IBM and Meta become barred (3 pairs). build_page.py counts only drawn seats	Head it "Drawn pairings that became barred", and say that 3 other pairs, all Anthropic's, do become barred. One step weaker frees 3: Microsoft, Nvidia, SpaceX
+page/lead paragraph: total 182.5; card "one of the ties for the top score"	CONFIRMED WITH A QUALIFICATION	Reproduced on the scores as they stand. check/c8 found Meituan holds about 0.5% of DeepSeek (helpers/n6/pages/ds_hx.txt: 2.8696% of the vehicle), scored 0. With c8's two corrected holdings leaders.py gives a best total of 182.0, and the drawn line-up scores 181.5	After those corrections the drawn full map is no longer a top line-up: solve again and reprint. The gaps (0.5, 0.5, 1) and "at least one Chinese tester" in every top line-up still hold
+card full: at the worst reading money rules out 17, 29 and 18	CONFIRMED WITH A QUALIFICATION	Own count on scores.tsv: 17, 29, 18. China Mobile took part in Moonshot's round, size undisclosed (helpers/n5/pages/moon-bg.txt), scored 0-0-0	With OWN 1-2-3 the last figure is 19
+page/tested: "Possible today?" for Tencent: "Yes, but its license limits large cloud sellers"	CONFIRMED WITH A QUALIFICATION	helpers/k4/pages/lic-hy4.txt, 10.1 to 10.3: any seller of model access with revenue above $50 million, all revenue counted, needs a written license unless use is internal and no output reaches others	It covers model sellers, not just cloud sellers, and probably the two testers named, Meta and SpaceX. Say: "Private tests yes; publishing outputs may need Tencent's license"
+page/tested: the 16 pairs as printed	CONFIRMED WITH A QUALIFICATION	tested_seats.tsv: all rows match; only 11 of 32 seats are fixed	The table does not say that 21 of its 32 seats could go to another lab; add it
+page/tested: "Nine of the sixteen publish the weights of their strongest model"	CONFIRMED	labs.tsv: DeepSeek, Moonshot, Z.ai, Tencent, Xiaomi, Baidu, Ant Group, Meituan, China Telecom	
+page/tested: "DeepSeek and Moonshot and Tencent and Baidu get two outsiders, because the open-weight testers are full"	CONFIRMED	Mistral, Thinking Machines, Reflection and IBM hold 3 seats each	Grammar only: use commas
+page/tested: substitutes, three per lab	CONFIRMED	tested_pairs.tsv by build_page.py: first three without a note	
+page/Limits: "Two scores ... were lowered on facts the blind scorers hadn't seen"	CONFIRMED WITH A QUALIFICATION	METHOD 1.10 to 1.12; scoring/b5, b6: OpenAI's need for Nvidia was also lowered by hand (3 to 2), and Reflection's raised (0 to 3)	Say these two are the ones that change the count, and that others were set by hand too. "3 of the 240, not 1" is right
+page/Limits: "Three more scored every pair with the nine labs added last, also blind, never more than one step apart"	CONFIRMED WITH A QUALIFICATION	b7, b8, b9 recomputed: none two apart. METHOD 2.3 (2): b9 had read the app-store rule before scoring	Add: one had read the app-store rule, which fixes Anthropic's and SpaceX's need for Apple
+page/Limits: app stores "marks them down as testers of those two"	CONFIRMED WITH A QUALIFICATION	n2-033, n8-001 to n9-005 found. Anthropic's prospectus: "we depend in part on operating systems ... Apple's App Store". The page's own table gives 3 to "a named key supplier"; METHOD 2.2, written during scoring, gives 2	Say that it counts 2, not 3. At 3 Anthropic, SpaceX, Meta, MiniMax and JD.com would all be barred from testing Apple. This spares Anthropic one bar, on a rule applied alike to all five
+page/Limits: "Mistral, Thinking Machines and Reflection carry 7 of the 16 jobs and only just qualify on skill"	CONFIRMED WITH A QUALIFICATION	assignment.tsv: 7 of 16, on the first map only; on the Western map the three hold 9 of 30. SKILL low values: 0, 0, 2	Name the map. It also clashes with "Reflection clears the bar beyond doubt" two items above
+page/Limits: "Moonshot and StepFun have no public prospectus"	CONFIRMED WITH A QUALIFICATION	h4-017, k3-013, k3-014	True, but DeepSeek, Ant Group and ByteDance are private as well; naming two suggests the others are open
+cards and page: "Moonshot says its Kimi K3 is no such copy"	CONFIRMED WITH A QUALIFICATION	k4-066, helpers/k4/pages/guandian.txt, July 23, 2026: K3 is "not a distilled copy of any existing model", answering doubts raised online	Give the date: it precedes Anthropic's report of Sept. 10. DeepSeek's denial about R1, on OpenAI (k4-067), is left out
+page/scoring: the bar for testers	CONFIRMED WITH A QUALIFICATION	METHOD 1 and 3: SKILL of at least 2 of 3	Neither the cards nor the page says what the bar is. Add "two of three points"
+page/scoring: rule text, limits of three and four, table of top marks	CONFIRMED	METHOD 2 to 4, 1.4, 1.7	The app-store exception is missing from the table (see above)
+Q4 motive, not permission	CONFIRMED WITH A QUALIFICATION	Full card foot; last Limits sentence on China	Told, but only in the small print. The paragraph under the first figure should say it too
+Q4 low bar of skill	CONFIRMED WITH A QUALIFICATION	The page says "The skill bar is low". The cards say only who "clears the skill bar beyond doubt"	Say on the cards that the bar is low
+Q4 ties drawn closest to the first proposal	CONFIRMED WITH A QUALIFICATION	Both cards say so. The page text on ties does not, and "our first proposal" is explained nowhere on the cards	Add one sentence to "What would change the map": the first proposal is the eight-signer map
+Q4 Claude scored and checked; Anthropic is a party	CONFIRMED WITH A QUALIFICATION	Both cards name Claude, by Anthropic; the page has both Limits items	The Western card never says that Anthropic is itself one of the labs scored. Add "a lab on this map"
+claims_all A1	CONFIRMED WITH A QUALIFICATION	Counts right: 1 of 240, 18 of 105, 5 of 120. s1-002 carries StepFun and Nvidia	h4-033 is about DeepSeek and does not bear on it. Neither StepFun nor Nvidia is fit to test, so this bar removes no possible tester
+claims_all A2	CONFIRMED WITH A QUALIFICATION	labs.tsv: 15 and 16. The facts named cover spending and rank only	They do not show the release test; check/c11 judges the entry test
+claims_all A4	CONFIRMED	ct_tr.txt: "8,192 Ascend 910C cards"; 29B model "trained entirely on Ascend NPUs"; SCMP agrees	"Known" is needed and is there
+claims_all A6	CONFIRMED WITH A QUALIFICATION	h5-107, n2-015 to n2-017, n2-013 found	The $20 billion is an estimate resting on 2022 (h2-076). Write "an estimated"; "will be based on" is of Jan. 2026
+claims_all A11	CONFIRMED WITH A QUALIFICATION	n4-080 to n4-088, n5-072 to n5-086 found	Tests of small or older models; "qualify" rests on SKILL 1 to 2 or 1 to 3
+claims_all A3	CONFIRMED	n5-005: 33% at Sept. 30, 2026	
+claims_all A5	CONFIRMED	n1-017 to n1-020	
+claims_all A7	CONFIRMED	n2-062, h5-152	
+claims_all A8	CONFIRMED	n3-035 to n3-041	
+claims_all A9	CONFIRMED	n2-033, n2-043, n8-001 to n8-006, n9-001 to n9-005	
+claims_all A10	CONFIRMED	n4-075, h4-054; no removal found	
+cards: 31 labs, 15 and 16; 12 of 31 not fit; four on the Western map	CONFIRMED	labs.tsv, SKILL	
+cards: 18 of 105, 1 of 240, 5 of 120; 29 at the worst reading (West)	CONFIRMED	own count	
+cards: 18 of 62 and 12 of 30 fixed; 6 and 11 of 16 kept	CONFIRMED	seats files, assignment.tsv; "fixed" read from the files, not solved again	
+cards: only five clear the bar beyond doubt; other fourteen, other six	CONFIRMED	SKILL low value of 2 or more	
+cards: two outsiders for Mistral, Thinking Machines, Reflection; four open labs full	CONFIRMED	west_seats.tsv	
+cards: IBM and Google both use Nvidia's chips	CONFIRMED	n3-035; NEEDS 2 and 1	
+cards: Anthropic bars companies owned from China; OpenAI does not list China	CONFIRMED	h4-061, k4-135, k4-134	
+cards: Anthropic publicly accused six of the sixteen	CONFIRMED	h5-158 to h5-166: DeepSeek, Moonshot, MiniMax, Alibaba, Xiaomi, Z.ai	
+page/lead: at least one Chinese tester in every top line-up and all eight tests; 0.5, 0.5, 1	CONFIRMED	leaders.json; eight seats files recounted (each test's drawn line-up)	
+page/Every pairing: 570 and 154 cells, brackets, wording	CONFIRMED	own script: 0 cells differ, 0 notes wrong	
+page/What would change: all other numbers in both tables; 4,000 and 3,975	CONFIRMED	own count of eight tests for each map	
+page/eight signers, first paragraph: 11 of 16 the same; no barred pair changed	CONFIRMED	ten barred pairs in both sets, the same ten	
+page/Limits: two blind scorers agreed closely	CONFIRMED	b1 against b2: NEEDS 128 of 132, RIVAL 61 of 66, FEUD 65 of 66, never two apart	
+page/Limits: field experiment in India, 80%	CONFIRMED	h7-001	
+page/Limits: 2025 exchange; pact reported in September; no signing found	CONFIRMED	h6-105, h6-107, h6-157, h6-158	
+page/Limits: rule changed after results	CONFIRMED	METHOD 1.3, 1.4	
+page/Limits: Nvidia's undisclosed stakes in Mistral, Cohere, Thinking Machines	CONFIRMED	s0-034, s0-036, s0-027; range 1 to 3	

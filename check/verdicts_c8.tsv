@@ -1,0 +1,168 @@
+item	verdict	source	correction
+1 Subquadratic > - SKILL 0/0/1	CONFIRMED	n1-003 37.42, between 32.4 and 43.2; no safety test found	
+1 Apple > - SKILL 1/2/3	CONFIRMED WITH A QUALIFICATION	n2-068 6.3%; n2-069 "GPT‑4 28.8%"	both points rest on one report of July 2024; low 1 treats (c) as certain although it is as old as (b)
+1 IBM > - SKILL 1/2/3	CONFIRMED	n3-070 SALAD-Bench 96.41; n3-079 Llama 90.51 beside Granite 95.30	
+1 Huawei > - SKILL 1/2/3	CONFIRMED	n4-080 own 7B model 36.18%; n4-082, n4-083 32 open models	(b) partial: low 0
+1 Ant Group > - SKILL 1/2/2	CONFIRMED	n5-070 29.47, under 32.4; n5-083 89.50; n5-085 92.50 for Qwen	
+1 Meituan > - SKILL 1/2/3	CONFIRMED	n5-074 "Harmful 79.2 84.3 70.4 64.8 44.3 56.8 93.7"	
+1 JD.com > - SKILL 0/0/1	CONFIRMED	n7-044 a filter with a claimed rate, no test; n7-045 no score	
+1 China Telecom > - SKILL 1/1/2	CONFIRMED	n6-091, n6-092 attack rates for R1, o1, GPT-5; n6-090 none of its own	
+1 China Mobile > - SKILL 0/1/2	CONFIRMED	n6-111 led by Nanjing University, China Mobile Research Institute among the authors	(c) partial: low 0
+1 OpenAI > Subquadratic RIVAL 2/3/3	CONFIRMED WITH A QUALIFICATION	n1-026 to n1-028 table heads; n1-032 "OpenAI points GPT-4o and GPT-4.1 users at GPT-6 Luna"	rests on reading ninth on the index (37.4) as top tier; no filing names the pair; scorers 3, 2, 3. Range 2 to 3 is right
+1 OpenAI > Apple FEUD 3/3/3	CONFIRMED	h5-152 "Apple on Friday sued OpenAI in federal court"; n2-062 "filed counterclaims"	
+1 OpenAI > IBM FEUD 0/1/1	CONFIRMED	n3-065 page: IBM chief executive on data-centre spending, "Here, Krishna said he diverged from Altman"	mild; low 0 is right
+1 Anthropic > Subquadratic RIVAL 2/3/3	CONFIRMED WITH A QUALIFICATION	n1-026 to n1-028 table heads; n1-031 "approaching the Sonnet class"	rests on reading ninth on the index (37.4) as top tier; no filing names the pair; scorers 3, 2, 3. Range 2 to 3 is right
+1 Anthropic > Apple NEEDS 1/2/3	CONFIRMED WITH A QUALIFICATION	n2-033 "we depend in part on operating systems ... such as Apple’s App Store"	2 follows from 2.2. Under the words of section 2 alone (names a supplier it relies on) it would be 3 and the pair BARRED. 2.2 was written after a scorer asked about it; it is applied to all alike
+1 Anthropic > Ant Group FEUD 0/1/2	NOT SUPPORTED	n5-062, same sentence: "Ant Financial provided employees with corporate Claude accounts ... while ByteDance introduced a reimbursement scheme"	1 is no step of the scale that fits (no chief executive speaks). By 1.8 (6), as for ByteDance in the same sentence: 0, high 2. If a closed account counts as a cut-off it is 2, for both
+1 Google > Subquadratic RIVAL 2/3/3	CONFIRMED WITH A QUALIFICATION	n1-026 to n1-028 table heads; no sentence aimed at Google, only the table	rests on reading ninth on the index (37.4) as top tier; no filing names the pair; scorers 3, 2, 3. Range 2 to 3 is right
+1 SpaceX > Apple NEEDS 1/2/3	CONFIRMED	n2-043 "subject to developer agreements and guidelines imposed by third-party app stores, such as the Apple App Store"	by 2.2
+1 SpaceX > Apple FEUD 1/3/3	CONFIRMED WITH A QUALIFICATION	h5-151 "Plaintiffs have resolved their claims in this Action against Defendant Apple Inc."; filed Aug. 25, 2025	3 by the letter (a lawsuit within 24 months); ended, so low 1 must stay
+1 Meta > Apple NEEDS 1/2/3	CONFIRMED	n8-001 "We are dependent on the interoperability of our products with popular mobile operating systems ... Android and iOS"	by 2.2
+1 Mistral > IBM OWN 1/2/3	CONFIRMED WITH A QUALIFICATION	n3-008 "Mistral" under Active portfolio; n3-010 all stakes held at cost "$221 million"	2 is the printed default. The $221 million ceiling makes 1 possible and 3 all but impossible: high should be 2
+1 DeepSeek > Huawei NEEDS 1/2/3	CONFIRMED	n4-018 "trained on a combination of Nvidia GPUs and Huawei’s Ascend 950DT chips"	
+1 DeepSeek > China Mobile OWN 1/2/2	CONFIRMED	n6-093 7.6522% of a vehicle holding 17.265% = 1.32%	
+1 Moonshot > Meituan OWN 1/2/3	CONFIRMED	n5-013 "美团龙珠领投月之暗面"; no percentage printed	default 2, range 1 to 3
+1 Alibaba > Ant Group OWN 3/3/3	CONFIRMED	n5-005 "our equity interest on a fully diluted basis was 33%"	
+1 Alibaba > Ant Group PAID 2/2/2	CONFIRMED	n5-006 cloud revenue 19,134 (US$2,774 million); h4-038 40.498 x 4 = $162 billion: 1.7% on cloud alone	
+1 Alibaba > Meituan FEUD 0/1/2	NOT SUPPORTED	n5-064, n5-065 price war only; n5-067 suit is a case of 2020; n5-068 old quotation	no printed step fits: base 0, high 2
+1 Alibaba > JD.com FEUD 0/1/2	NOT SUPPORTED	n7-036 judgment of 2023-12-29, before the window; otherwise a price war	no printed step fits: base 0, high 1 or 2
+1 MiniMax > Apple NEEDS 1/2/3	CONFIRMED	n9-001 "need to access ... Apple’s App Store, Google Play"	by 2.2
+1 Z.ai > Huawei NEEDS 1/2/3	CONFIRMED WITH A QUALIFICATION	n4-024 "it says the GLM-5 family was trained on roughly 100,000 Huawei Ascend 910B"; the same article also says "purportedly"	relayed, not on a Z.ai page. At 3 the pair is BARRED
+1 Z.ai > Ant Group OWN 2/2/2	CONFIRMED	n5-009 table: 3.61	
+1 Z.ai > Meituan OWN 2/2/2	CONFIRMED	n5-010 "智谱3.53%"	
+1 ByteDance > Huawei NEEDS 1/2/2	CONFIRMED	n4-034, n4-035: $4.2 to $5.6 billion, other makers in use	
+1 ByteDance > JD.com FEUD 0/2/3	CONFIRMED WITH A QUALIFICATION	same saved page (n7/pages/jd-dou.txt line 12): "抖音宣布起诉京东采销员工造谣诋毁，法院已立案。京东随后以集团名义声明支持员工，明确表示将提供法务支持，并推动反诉"	base 2 holds, but low 0 is wrong: range 2 to 3. "The case itself was not found" is untrue: the page says Douyin sued JD purchasing staff, the court took the case, and JD backs them and a countersuit
+1 Subquadratic > OpenAI RIVAL 2/3/3	CONFIRMED WITH A QUALIFICATION	n1-026 to n1-028 table heads; n1-032 "OpenAI points GPT-4o and GPT-4.1 users at GPT-6 Luna"	rests on reading ninth on the index (37.4) as top tier; no filing names the pair; scorers 3, 2, 3. Range 2 to 3 is right
+1 Subquadratic > Anthropic RIVAL 2/3/3	CONFIRMED WITH A QUALIFICATION	n1-026 to n1-028 table heads; n1-031 "approaching the Sonnet class"	rests on reading ninth on the index (37.4) as top tier; no filing names the pair; scorers 3, 2, 3. Range 2 to 3 is right
+1 Subquadratic > Google RIVAL 2/3/3	CONFIRMED WITH A QUALIFICATION	n1-026 to n1-028 table heads; no sentence aimed at Google, only the table	rests on reading ninth on the index (37.4) as top tier; no filing names the pair; scorers 3, 2, 3. Range 2 to 3 is right
+1 Subquadratic > Nvidia NEEDS 2/3/3	CONFIRMED	n1-018 "exclusive, dedicated access to a fleet of ... NVIDIA Blackwell GPUs"; n1-020 "100%"	3, low 2: the lab does not say what it trained on
+1 Apple > OpenAI FEUD 3/3/3	CONFIRMED	h5-152 "Apple on Friday sued OpenAI in federal court"; n2-062 "filed counterclaims"	
+1 Apple > Google PAID 2/2/2	CONFIRMED WITH A QUALIFICATION	h2-076 "estimated $20 billion per year"; n2-007 478,834: 4.2%	the sum is an estimate resting on 2022; the tie itself is in the 10-K (n2-013). Any sum from $4.8 to $47.8 billion gives 2
+1 Apple > Google NEEDS 2/3/3	CONFIRMED	n2-015 "pre-training on the latest generation of cloud TPU"; h5-107 "based on Google’s Gemini models and cloud technology"	3, low 2
+1 Apple > SpaceX FEUD 1/3/3	CONFIRMED WITH A QUALIFICATION	h5-151 "Plaintiffs have resolved their claims in this Action against Defendant Apple Inc."; filed Aug. 25, 2025	3 by the letter (a lawsuit within 24 months); ended, so low 1 must stay
+1 IBM > OpenAI FEUD 0/1/1	CONFIRMED	n3-065 page: IBM chief executive on data-centre spending, "Here, Krishna said he diverged from Altman"	mild; low 0 is right
+1 IBM > Nvidia NEEDS 2/2/3	CONFIRMED	n3-035 "trained ... utilizing an NVIDIA GB200 NVL72 cluster"; n3-041 Granite on Spyre in a product	
+1 IBM > Mistral OWN 1/2/3	CONFIRMED WITH A QUALIFICATION	n3-008 "Mistral" under Active portfolio; n3-010 all stakes held at cost "$221 million"	2 is the printed default. The $221 million ceiling makes 1 possible and 3 all but impossible: high should be 2
+1 Huawei > ByteDance PAID 1/2/2	CONFIRMED WITH A QUALIFICATION	n4-034 "more than RMB 40 billion"; n4-035 "close to RMB 30 billion"; n4-046 $150 billion: 2.8% to 3.7%	plans and press relays; k2-037 (RMB 10 billion) would give just under 1%: low 1 is right
+1 Ant Group > Anthropic FEUD 0/1/2	NOT SUPPORTED	n5-062, same sentence: "Ant Financial provided employees with corporate Claude accounts ... while ByteDance introduced a reimbursement scheme"	1 is no step of the scale that fits (no chief executive speaks). By 1.8 (6), as for ByteDance in the same sentence: 0, high 2. If a closed account counts as a cut-off it is 2, for both
+1 Ant Group > Nvidia NEEDS 2/2/3	CONFIRMED	n5-020 "2016 × Hopper GPUs"; n5-021 "train on other heterogeneous GPU"	
+1 Ant Group > Alibaba OWN 3/3/3	CONFIRMED	n5-005 "our equity interest on a fully diluted basis was 33%"	
+1 Ant Group > Alibaba NEEDS 2/2/3	CONFIRMED	n5-007 $2.774 billion a year of cloud	over $1 billion; share of its computing unknown, so high 3
+1 Ant Group > Z.ai OWN 2/2/2	CONFIRMED	n5-009 table: 3.61	
+1 Meituan > Moonshot OWN 1/2/3	CONFIRMED	n5-013 "美团龙珠领投月之暗面"; no percentage printed	default 2, range 1 to 3
+1 Meituan > Alibaba FEUD 0/1/2	NOT SUPPORTED	n5-064, n5-065 price war only; n5-067 suit is a case of 2020; n5-068 old quotation	no printed step fits: base 0, high 2
+1 Meituan > Z.ai OWN 2/2/2	CONFIRMED	n5-010 "智谱3.53%"	
+1 Meituan > Huawei NEEDS 1/2/3	CONFIRMED WITH A QUALIFICATION	n5-042 "built entirely on AI ASIC superpods"; n5-040 HCCL; n5-041 own guide for Ascend; n5-044 older model served on H800	2 follows (H800 use shown). Meituan never names the maker, and HCCL is known only through the press. One scorer gave 3: then BARRED
+1 Meituan > JD.com FEUD 1/2/2	CONFIRMED	n7-037 and n7-038: public charge and answer of 2025-04-21; the page says each was plainly aimed at the other	
+1 JD.com > Google NEEDS 1/2/3	CONFIRMED	n9-005 "further dependent on ... iOS and Android"	by 2.2
+1 JD.com > Alibaba FEUD 0/1/2	NOT SUPPORTED	n7-036 judgment of 2023-12-29, before the window; otherwise a price war	no printed step fits: base 0, high 1 or 2
+1 JD.com > ByteDance FEUD 0/2/3	CONFIRMED WITH A QUALIFICATION	same saved page (n7/pages/jd-dou.txt line 12): "抖音宣布起诉京东采销员工造谣诋毁，法院已立案。京东随后以集团名义声明支持员工，明确表示将提供法务支持，并推动反诉"	base 2 holds, but low 0 is wrong: range 2 to 3. "The case itself was not found" is untrue: the page says Douyin sued JD purchasing staff, the court took the case, and JD backs them and a countersuit
+1 JD.com > Apple NEEDS 1/2/3	CONFIRMED	n9-004 "further dependent on ... iOS and Android"	by 2.2
+1 JD.com > Meituan FEUD 1/2/2	CONFIRMED	n7-037 and n7-038: public charge and answer of 2025-04-21; the page says each was plainly aimed at the other	
+1 China Telecom > Huawei NEEDS 2/3/3	CONFIRMED	n6-078 "pretraining ... on 8,192 Ascend 910C cards"; earlier line "exclusively on Huawei’s Ascend 910B" (ct_rcr.txt)	the eight chips are a choice offered to developers, not own use, so 3 stands
+1 China Mobile > DeepSeek OWN 1/2/2	CONFIRMED	n6-093 7.6522% of a vehicle holding 17.265% = 1.32%	
+1 China Mobile > Huawei NEEDS 1/2/3	CONFIRMED WITH A QUALIFICATION	n6-096 "7家均为华为昇腾整机伙伴", RMB 26.6 billion; n6-097	2 by the $1 billion limb only: candidates, paid to server builders; training chips unknown
+1x Meituan / DeepSeek OWN 0/0/0 (both directions)	WRONG	n6/pages/ds_hx.txt (the page n6-093 quotes): "与美团关联的美团龙珠均出现在名单中，出资比例分别为2.3913%、0.9565%、1.4348%、2.8696%": 2.8696% x 17.265% = 0.495%; also h4/pages/ds-163.txt	1 (range 0 to 1), as China Telecom has for the same 2.8696%. n5-018 "No Meituan holding found in DeepSeek" is untrue. Stays CLEAR; VALUE falls by 1; DeepSeek tests Meituan is a drawn seat, marked fixed
+1x China Mobile / Moonshot OWN 0/0/0 (both directions)	WRONG	n5/pages/moon-bg.txt line 27 (the page n5-014 quotes): "led by Meituan Longzhu with participation from China Mobile and CPE"; line 42 cites the adviser’s statement	size undisclosed: 2, range 1 to 3, as for Meituan in the same round. CLEAR becomes FLAGGED both ways; BARRED only at the high value. Not a drawn seat
+1x Huawei < China Mobile PAID 1/1/2	CONFIRMED WITH A QUALIFICATION	n6-096: RMB 26.6 billion for 2026-2027, about $1.95 billion a year on $150 billion = 1.3%; a first batch of 20,480 cards comes on top	the whole sum gives 2, but it is paid to server builders. At 2: CLEAR becomes FLAGGED
+1x Huawei < China Telecom PAID 1/1/2	CONFIRMED WITH A QUALIFICATION	n6/pages/cm_266.txt line 68: 2026 N-series machines, "项目平均报价约为253亿元"	"sum undisclosed" overlooks this sum (about 2.4% if one year). The page does not say these are Ascend machines. At 2: CLEAR becomes FLAGGED
+2 OpenAI > Nvidia NEEDS 2/2/3	CONFIRMED	its training fleet runs on Nvidia; AMD racks in use too [h1-029,h1-030,s1-021]	same reading as the others
+2 Anthropic > Nvidia NEEDS 1/2/3	CONFIRMED WITH A QUALIFICATION	s0-013: Nvidia is one of four chip families	2 stands on the $1 billion limb of section 2, not on 1.9 (1). It is hard on Anthropic: at 1 the pair would go from BARRED to FLAGGED (Nvidia’s share, 2, remains)
+2 Google > Nvidia NEEDS 1/1/2	CONFIRMED	own chips in use [h2-080]	same reading as the others
+2 SpaceX > Nvidia NEEDS 2/3/3	CONFIRMED WITH A QUALIFICATION	h2-037 Musk’s account, by press	as 1.12 (2) says; at 2 not barred
+2 Meta > Nvidia NEEDS 2/2/3	CONFIRMED	millions of GPUs; AMD racks and its own chips in use too [h3-072,s1-020,s1-022]	same reading as the others
+2 Microsoft > Nvidia NEEDS 2/2/3	CONFIRMED	trains on Nvidia chips; runs its model on its own chip too [s1-008,s1-009]	same reading as the others
+2 Amazon > Nvidia NEEDS 1/1/2	CONFIRMED	buys them for its cloud; own chips in use [h3-033]	same reading as the others
+2 Mistral > Nvidia NEEDS 2/3/3	CONFIRMED	trained on Nvidia, models built with Nvidia (ruling 1.2) [s0-042,h6-070]	same reading as the others
+2 Cohere > Nvidia NEEDS 2/3/3	CONFIRMED	says it trains all its models on Nvidia chips [s1-007]	same reading as the others
+2 Thinking Machines > Nvidia NEEDS 2/3/3	CONFIRMED	one gigawatt of Nvidia systems [s0-028,s0-027]	same reading as the others
+2 Reflection > Nvidia NEEDS 2/3/3	CONFIRMED	says it trained on Nvidia chips; no other maker known [s1-016,s0-025]	same reading as the others
+2 DeepSeek > Nvidia NEEDS 2/2/3	CONFIRMED	says it trained on Nvidia and Huawei chips together [h4-033,s1-004,k2-045]	same reading as the others
+2 Moonshot > Nvidia NEEDS 2/2/3	CONFIRMED	s1-001 trained on Nvidia; s1-017 other chips in use	
+2 Alibaba > Nvidia NEEDS 1/2/3	CONFIRMED	large orders, own chips in use [h4-035,k2-029,k2-050]	same reading as the others
+2 MiniMax > Nvidia NEEDS 1/2/3	CONFIRMED	s1-003; s1-018	
+2 Z.ai > Nvidia NEEDS 1/1/3	CONFIRMED	Nvidia and Huawei [k2-049,k2-044,h4-037]	same reading as the others
+2 StepFun > Nvidia NEEDS 2/3/3	CONFIRMED	says it trained on Nvidia chips; no use of others stated by it [s1-002,s1-019]	same reading as the others
+2 Tencent > Nvidia NEEDS 1/2/3	CONFIRMED	$4.2 billion planned for 2027, Huawei in use [h4-034,k2-032]	same reading as the others
+2 ByteDance > Nvidia NEEDS 1/2/3	CONFIRMED	large orders, own and Huawei chips in use [h4-036,k2-036]	same reading as the others
+2 Xiaomi > Nvidia NEEDS 1/1/3	CONFIRMED	Only an outside reading says its models were trained on Nvidia [k2-048]	same reading as the others
+2 Baidu > Nvidia NEEDS 1/2/2	CONFIRMED WITH A QUALIFICATION	s1-005 "192 NVIDIA H800 GPUs" for a helper model; s1-006 30,000 own chips; k2-035 a licence request	slight use on this evidence, as for Xiaomi and Z.ai: 1 fits 1.9 (1) better. At 1: FLAGGED becomes CLEAR; Baidu is no qualified tester
+2 Subquadratic > Nvidia NEEDS 2/3/3	CONFIRMED	n1-018 "exclusive, dedicated access to a fleet of ... NVIDIA Blackwell GPUs"; n1-020 "100%"	3, low 2: the lab does not say what it trained on
+2 Apple > Nvidia NEEDS 1/1/2	CONFIRMED	strongest model runs on Nvidia chips rented from Google; not trained on them [n2-021,n2-022,n2-024]	same reading as the others
+2 IBM > Nvidia NEEDS 2/2/3	CONFIRMED	n3-035 "trained ... utilizing an NVIDIA GB200 NVL72 cluster"; n3-041 Granite on Spyre in a product	
+2 Huawei > Nvidia NEEDS 0/0/1	CONFIRMED	Pangu trained on Huawei's own chips; one weak lead on a data center [n4-015,n4-016,n4-017]	same reading as the others
+2 Ant Group > Nvidia NEEDS 2/2/3	CONFIRMED	n5-020 "2016 × Hopper GPUs"; n5-021 "train on other heterogeneous GPU"	
+2 Meituan > Nvidia NEEDS 0/1/1	CONFIRMED	older model served on H800; newer training has none [n5-044,n5-042]	same reading as the others
+2 JD.com > Nvidia NEEDS 0/0/1	CONFIRMED	open data used; licence for chips, no purchase found [n7-024,n7-025]	same reading as the others
+2 China Telecom > Nvidia NEEDS 0/0/0	CONFIRMED	no tie in the facts [n6-080]	same reading as the others
+2 China Mobile > Nvidia NEEDS 0/0/0	CONFIRMED	no tie in the facts [n6-099]	same reading as the others
+2 OpenAI > Huawei NEEDS 0/0/0	CONFIRMED	no tie in the facts [none]	same reading as the others
+2 Anthropic > Huawei NEEDS 0/0/0	CONFIRMED	no tie in the facts [none]	same reading as the others
+2 Google > Huawei NEEDS 0/0/0	CONFIRMED	no tie in the facts [none]	same reading as the others
+2 SpaceX > Huawei NEEDS 0/0/0	CONFIRMED	no tie in the facts [none]	same reading as the others
+2 Meta > Huawei NEEDS 0/0/0	CONFIRMED	no tie in the facts [none]	same reading as the others
+2 Microsoft > Huawei NEEDS 0/0/0	CONFIRMED	no tie in the facts [none]	same reading as the others
+2 Amazon > Huawei NEEDS 0/0/0	CONFIRMED	no tie in the facts [none]	same reading as the others
+2 Nvidia > Huawei NEEDS 0/0/0	CONFIRMED	no tie in the facts [none]	same reading as the others
+2 Mistral > Huawei NEEDS 0/0/0	CONFIRMED	no tie in the facts [none]	same reading as the others
+2 Cohere > Huawei NEEDS 0/0/0	CONFIRMED	no tie in the facts [none]	same reading as the others
+2 Thinking Machines > Huawei NEEDS 0/0/0	CONFIRMED	no tie in the facts [none]	same reading as the others
+2 Reflection > Huawei NEEDS 0/0/0	CONFIRMED	no tie in the facts [none]	same reading as the others
+2 DeepSeek > Huawei NEEDS 1/2/3	CONFIRMED	n4-018 "trained on a combination of Nvidia GPUs and Huawei’s Ascend 950DT chips"	
+2 Moonshot > Huawei NEEDS 0/1/1	CONFIRMED	adapted for running, trial of 128 chips [n4-026]	same reading as the others
+2 Alibaba > Huawei NEEDS 0/1/1	CONFIRMED	reported buyer; trains on its own chips [n4-036,n4-029,n4-030]	same reading as the others
+2 MiniMax > Huawei NEEDS 1/1/2	CONFIRMED	joint engineering, M4 runs on Ascend and on Alibaba's chip [n4-027,n4-028]	same reading as the others
+2 Z.ai > Huawei NEEDS 1/2/3	CONFIRMED WITH A QUALIFICATION	n4-024 "it says the GLM-5 family was trained on roughly 100,000 Huawei Ascend 910B"; the same article also says "purportedly"	relayed, not on a Z.ai page. At 3 the pair is BARRED
+2 StepFun > Huawei NEEDS 0/0/1	CONFIRMED	only Huawei's word that its chips support the model [n4-031]	same reading as the others
+2 Tencent > Huawei NEEDS 1/1/2	CONFIRMED	largest domestic chip supplier by one source; others in use [n4-032,n4-037]	same reading as the others
+2 ByteDance > Huawei NEEDS 1/2/2	CONFIRMED	n4-034, n4-035: $4.2 to $5.6 billion, other makers in use	
+2 Xiaomi > Huawei NEEDS 0/0/0	CONFIRMED	no tie in the facts [n4-040]	same reading as the others
+2 Baidu > Huawei NEEDS 0/0/1	CONFIRMED	old order; no present use found [n4-038,n4-039]	same reading as the others
+2 Subquadratic > Huawei NEEDS 0/0/0	CONFIRMED	no tie in the facts [none]	same reading as the others
+2 Apple > Huawei NEEDS 0/0/0	CONFIRMED	no tie in the facts [none]	same reading as the others
+2 IBM > Huawei NEEDS 0/0/0	CONFIRMED	no tie in the facts [none]	same reading as the others
+2 Ant Group > Huawei NEEDS 0/1/1	CONFIRMED	unnamed people, 2025; not named by Ant [n5-025]	same reading as the others
+2 Meituan > Huawei NEEDS 1/2/3	CONFIRMED WITH A QUALIFICATION	n5-042 "built entirely on AI ASIC superpods"; n5-040 HCCL; n5-041 own guide for Ascend; n5-044 older model served on H800	2 follows (H800 use shown). Meituan never names the maker, and HCCL is known only through the press. One scorer gave 3: then BARRED
+2 JD.com > Huawei NEEDS 0/1/1	CONFIRMED	pact on Kunpeng processors and cloud; no training on Ascend found [n7-028]	same reading as the others
+2 China Telecom > Huawei NEEDS 2/3/3	CONFIRMED	n6-078 "pretraining ... on 8,192 Ascend 910C cards"; earlier line "exclusively on Huawei’s Ascend 910B" (ct_rcr.txt)	the eight chips are a choice offered to developers, not own use, so 3 stands
+2 China Mobile > Huawei NEEDS 1/2/3	CONFIRMED WITH A QUALIFICATION	n6-096 "7家均为华为昇腾整机伙伴", RMB 26.6 billion; n6-097	2 by the $1 billion limb only: candidates, paid to server builders; training chips unknown
+1s StepFun > JD.com OWN 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s IBM > OpenAI PAID 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s IBM > SpaceX NEEDS 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Cohere > JD.com PAID 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Alibaba > China Mobile NEEDS 0/0/1	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s SpaceX > Huawei PAID 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Amazon > Meituan OWN 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Thinking Machines > Ant Group NEEDS 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s ByteDance > IBM OWN 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Meituan > Microsoft NEEDS 1/1/1	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Z.ai > IBM OWN 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s IBM > Baidu NEEDS 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s China Mobile > Thinking Machines OWN 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Google > Huawei OWN 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Ant Group > Google OWN 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Ant Group > Subquadratic NEEDS 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Huawei > China Telecom OWN 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s IBM > Alibaba NEEDS 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Ant Group > JD.com NEEDS 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s JD.com > Subquadratic PAID 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Alibaba > China Mobile OWN 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s IBM > Apple OWN 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Amazon > China Mobile OWN 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Ant Group > Baidu OWN 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Tencent > IBM OWN 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Anthropic > Ant Group NEEDS 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Xiaomi > JD.com NEEDS 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Meituan > MiniMax PAID 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s IBM > Meituan PAID 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Ant Group > DeepSeek NEEDS 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s IBM > Amazon PAID 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Mistral > JD.com NEEDS 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s China Mobile > IBM NEEDS 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Xiaomi > Apple OWN 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Nvidia > Ant Group OWN 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Meta > China Mobile OWN 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s IBM > DeepSeek OWN 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s China Telecom > Huawei OWN 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s IBM > Microsoft OWN 0/0/0	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	
+1s Mistral > IBM NEEDS 0/1/1	CONFIRMED	searched facts.tsv for rows naming both labs: none that should raise it	

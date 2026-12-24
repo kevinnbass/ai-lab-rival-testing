@@ -1,0 +1,87 @@
+{
+ "Subquadratic": {
+  "release": "closed",
+  "release_alt": "closed",
+  "home": "US",
+  "pledge": 0
+ },
+ "Apple": {
+  "release": "closed",
+  "release_alt": "closed",
+  "home": "US",
+  "pledge": 0,
+  "joint": {
+   "Apple|Google": [
+    1,
+    1,
+    1
+   ],
+   "Apple|Alibaba": [
+    0,
+    0,
+    1
+   ]
+  }
+ },
+ "IBM": {
+  "release": "open",
+  "release_alt": "open",
+  "home": "US",
+  "pledge": 0
+ },
+ "Huawei": {
+  "release": "closed",
+  "release_alt": "open",
+  "home": "China",
+  "pledge": 1,
+  "joint": {
+   "Huawei|Z.ai": [
+    0,
+    1,
+    1
+   ],
+   "Huawei|MiniMax": [
+    0,
+    0,
+    1
+   ]
+  }
+ },
+ "Ant Group": {
+  "release": "open",
+  "release_alt": "open",
+  "home": "China",
+  "pledge": 1
+ },
+ "Meituan": {
+  "release": "open",
+  "release_alt": "open",
+  "home": "China",
+  "pledge": 0.5
+ },
+ "JD.com": {
+  "release": "closed",
+  "release_alt": "open",
+  "home": "China",
+  "pledge": 0.5
+ },
+ "China Telecom": {
+  "release": "open",
+  "release_alt": "open",
+  "home": "China",
+  "pledge": 1
+ },
+ "China Mobile": {
+  "release": "closed",
+  "release_alt": "closed",
+  "home": "China",
+  "pledge": 1,
+  "joint": {
+   "China Mobile|Z.ai": [
+    0,
+    0,
+    1
+   ]
+  }
+ }
+}

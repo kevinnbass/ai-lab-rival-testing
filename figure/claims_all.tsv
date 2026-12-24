@@ -1,0 +1,14 @@
+claim_id	claim	facts_or_data
+A1	Money rules out 1 of the 270 pairings between a Western and a Chinese lab, StepFun testing Nvidia; 18 of the 105 among Western labs; 7 of the 153 among Chinese labs	s1-002, s1-019; data/all/scores.tsv
+A2	Fifteen Western and eighteen Chinese labs pass the entry test, by the readings printed in the method; the sources here give the figures for labs whose place rests on money	n1-003, n2-004, n2-005, n3-003, n4-009, n5-002, n5-003, n5-037, n6-048, n6-051, n6-062, n7-005, n12-020, n12-021, n12-038, n12-039; METHOD.md 2.0, 2.1, 2.5
+A3	Alibaba holds 33% of Ant Group	n5-005; data/all/scores.tsv
+A4	All of China Telecom’s known training was on Huawei’s chips	n6-078, n6-079, n6-080, n6-081; data/all/scores.tsv
+A5	Subquadratic’s only known computing is rented Nvidia chips	n1-017, n1-018, n1-019, n1-020; data/all/scores.tsv
+A6	Apple’s models are built on Google’s Gemini, its known training ran on Google’s chips, and Google pays it an estimated $20 billion a year	h5-107, n2-015, n2-016, n2-017, h2-076, n2-013; data/all/scores.tsv
+A7	Apple and OpenAI are suing each other	h5-152, h5-153, n2-062, n2-063; data/all/scores.tsv
+A8	IBM trains its Granite models on Nvidia’s chips and also runs them on its own	n3-035, n3-036, n3-037, n3-038, n3-040, n3-041; data/all/scores.tsv
+A9	Anthropic, SpaceX, Meta, MiniMax and JD.com name Apple’s and Google’s phone systems or stores as something they depend on; Xiaomi names Google’s	n11-001, n2-033, n2-043, n8-001, n8-003, n8-004, n8-006, n9-001, n9-002, n9-004, n9-005; METHOD.md 2.2, 2.4
+A10	The US has put Huawei, iFlytek, Z.ai and a unit of SenseTime on its Entity List	n4-075, n15-086, h4-054, n14-068; data/facts.tsv
+A11	Huawei, Ant Group and Meituan have published tests of rivals’ models, of small or older ones, and qualify as testers with two points of three	n4-080, n4-082, n4-088, n5-083, n5-084, n5-086, n5-072, n5-074, n5-075; data/all/scores.tsv; METHOD.md 1.8
+A12	Anthropic has publicly accused seven of the eighteen Chinese labs of copying its models	h5-158, h5-159, h5-160, h5-161, h5-162, h5-163, h5-164, h5-165, h5-166, n14-059; data/facts.tsv
+A13	Tencent’s license may be needed to publish tests of its model	k4-124, k4-125, k4-126, k4-127, k4-128, k4-129; METHOD.md

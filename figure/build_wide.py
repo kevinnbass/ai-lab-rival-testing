@@ -6,13 +6,15 @@ F=Path(__file__).resolve().parent; src=(F/'build.py').read_text().split("W,H=160
 T,TL,esc,defs,PAPER,INK,INK2,MUTE,LINE,SOFT,ACC,BLUE,FONT=(g[k] for k in 'T TL esc defs PAPER INK INK2 MUTE LINE SOFT ACC BLUE FONT'.split())
 mode=sys.argv[1]; D=Path(sys.argv[2]) if len(sys.argv)>2 else F.parent/'data/wide'; NAME=sys.argv[3] if len(sys.argv)>3 else f'wide_{mode}'
 rd=lambda p:list(csv.DictReader(open(p,newline=''),delimiter='\t')); labs={l['lab']:l for l in rd(D/'labs.tsv')}; P={(r['tester'],r['target']):r for r in rd(D/f'{mode}_pairs.tsv')}; ST=rd(D/f'{mode}_seats.tsv'); RUN=json.load(open(D/f'{mode}_run.json'))
+NEW=NAME.startswith('all')   # the comprehensive maps: clearer legend
+BIG=len({s['target'] for s in ST})>24   # more than 24 rows: smaller rows, China's labs in two groups
 def grp(l):
     h,c=labs[l]['home'],labs[l]['release']=='closed'
-    return 'China' if h=='China' else 'Europe and Canada' if h!='US' else 'US, closed models' if c else 'US, open models'
-ORDER=['US, closed models','US, open models','Europe and Canada','China']; seq=list(labs)
+    return ('China' if not BIG else 'China, closed models' if c else 'China, open models') if h=='China' else 'Europe and Canada' if h!='US' else 'US, closed models' if c else 'US, open models'
+ORDER=['US, closed models','US, open models','Europe and Canada','China','China, closed models','China, open models']; seq=list(labs)
 targets=[l for q in ORDER for l in seq if grp(l)==q and any(s['target']==l for s in ST)]; testers=[l for q in ORDER for l in seq if grp(l)==q and any(s['tester']==l for s in ST)]
 idle=[l for l in RUN['testers'] if l not in testers]
-W=1600; TOP=360; RH=60 if mode=="full" else 65; GG=42; BW=204; BH=46; XL=72; XR=596; XS=822; XB=1046; XM=1314
+W=1600; TOP=360; RH=56 if BIG else 60 if mode=="full" else 65; GG=42; BW=204; BH=44 if BIG else 46; XL=72; XR=596; XS=822; XB=1046; XM=1314
 def rows(L,rh,gap):
     y=TOP; pos={}; heads=[]; last=None
     for l in L:
@@ -60,10 +62,10 @@ for (t,y) in ph: heads+=T(XR,round(y,1),t,18,600,MUTE)
 boxes=''.join(box(XL,ty[l],l) for l in testers)+''.join(box(XR,py[l],l) for l in targets)
 def legend(y):
     s=''; x=XL
-    for c,m,d,o,l,w in((ACC,'ma','',1,'Rival: same kind of lab',330),(BLUE,'mb','',1,'Outsider: other kind',300),*([(BLUE,'mb',' stroke-dasharray="13 8"',1,'Money tie short of the bar',330)] if any(P[s['tester'],s['target']]['verdict']=='FLAGGED' for s in ST) else []),(BLUE,'mbp','',.5,'Pale, either color: seat could swap',0)):
+    for c,m,d,o,l,w in((ACC,'ma','',1,*(('Rival: same release style',368) if NEW else ('Rival: same kind of lab',330))),(BLUE,'mb','',1,*(('Outsider: the other style',368) if NEW else ('Outsider: other kind',300))),*([(BLUE,'mb',' stroke-dasharray="13 8"',1,'Money tie short of the bar',376 if NEW else 330)] if any(P[s['tester'],s['target']]['verdict']=='FLAGGED' for s in ST) else []),(BLUE,'mbp','',.5,'Pale: seat could swap' if NEW else 'Pale, either color: seat could swap',0)):
         s+=f'<path d="M{x} {y-7}H{x+48}" stroke="{c}" stroke-opacity="{o}" stroke-width="5"{d} marker-end="url(#{m})"/>'+T(x+62,y,l,21,fill=INK2); x+=w
     return s
-CFG=json.load(open(F/'wide_text.json')).get(NAME,{}) if (F/'wide_text.json').is_file() else {}
+CFG={k:v for f in('wide_text.json','all_text.json') if (F/f).is_file() for k,v in json.load(open(F/f)).items()}.get(NAME,{})
 title=CFG.get('title','DRAFT'); sub=CFG.get('sub',['draft']); foot=CFG.get('foot',['draft']); H=int(bot+66+len(foot)*26+34)
 svg=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{esc(title+". "+" ".join(s["tester"]+" tests "+s["target"]+"." for s in ST))}"><rect width="{W}" height="{H}" fill="{PAPER}"/>{defs()}'+T(72,112,title,56,650,INK,fam='Newsreader',ls=-1.1)+TL(72,164,sub,27,fill=INK2)+legend(266)+heads+E+boxes+side+TL(72,round(bot+58,1),foot,17,1.5,fill=MUTE)+'</svg>'
 css=''.join(f"@font-face{{font-family:{n};src:url(data:font/woff2;base64,{base64.b64encode((FONT/f).read_bytes()).decode()}) format('woff2');font-weight:100 900}}" for n,f in(('Newsreader','newsreader.woff2'),('Inter','inter.woff2')))

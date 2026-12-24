@@ -1,0 +1,444 @@
+tester	target	var	lo	base	hi	facts	reason
+Alibaba	iFlytek	PAID	0	0	1	n15-047	sells devices in its shop; fees likely but none stated, and under 1% in any case
+Alibaba	SenseTime	PAID	0	0	1	n14-043	small purchases from Alibaba Cloud up to 2021; no current contract found
+Amazon	iFlytek	PAID	0	0	0	none	no fact shows a tie
+Amazon	SenseTime	PAID	0	0	0	none	no fact shows a tie
+Ant Group	iFlytek	PAID	0	0	0	none	no fact shows a tie
+Ant Group	SenseTime	PAID	0	0	0	none	no fact shows a tie
+Anthropic	iFlytek	PAID	0	0	0	none	no fact shows a tie
+Anthropic	SenseTime	PAID	0	0	0	none	no fact shows a tie
+Apple	iFlytek	PAID	0	0	0	none	no fact shows a tie
+Apple	SenseTime	PAID	0	0	0	none	no fact shows a tie
+Baidu	iFlytek	PAID	0	0	0	none	no fact shows a tie
+Baidu	SenseTime	PAID	0	0	0	none	no fact shows a tie
+ByteDance	iFlytek	PAID	0	0	1	n15-048	sells devices in its shop; fees likely but none stated, and under 1% in any case
+ByteDance	SenseTime	PAID	0	0	0	none	no fact shows a tie
+China Mobile	iFlytek	PAID	1	1	1	n15-020	RMB 133m of services in 2025; far under 1% of a carrier's revenue
+China Mobile	SenseTime	PAID	0	0	0	none	no fact shows a tie
+China Telecom	iFlytek	PAID	0	0	0	none	no fact shows a tie
+China Telecom	SenseTime	PAID	0	0	0	none	no fact shows a tie
+Cohere	iFlytek	PAID	0	0	0	none	no fact shows a tie
+Cohere	SenseTime	PAID	0	0	0	none	no fact shows a tie
+DeepSeek	iFlytek	PAID	0	0	0	none	no fact shows a tie
+DeepSeek	SenseTime	PAID	0	0	0	none	no fact shows a tie
+Google	iFlytek	PAID	0	0	0	none	no fact shows a tie
+Google	SenseTime	PAID	0	0	0	none	no fact shows a tie
+Huawei	iFlytek	PAID	1	1	1	n15-024,n15-025,n15-034,n4-045	trains on Ascend; sum undisclosed, and iFlytek's size rules out 1% of Huawei's revenue
+Huawei	SenseTime	PAID	0	1	1	n14-025,n14-028,n14-005,n4-045	named chip supplier, purchase sum not printed; SenseTime's whole capital spending (about $0.5bn) is under 1% of Huawei's revenue
+IBM	iFlytek	PAID	0	0	0	none	no fact shows a tie
+IBM	SenseTime	PAID	0	0	0	none	no fact shows a tie
+iFlytek	Alibaba	PAID	0	0	0	none	no fact shows a tie
+iFlytek	Amazon	PAID	0	0	0	none	no fact shows a tie
+iFlytek	Ant Group	PAID	0	0	0	none	no fact shows a tie
+iFlytek	Anthropic	PAID	0	0	0	none	no fact shows a tie
+iFlytek	Apple	PAID	0	0	0	none	no fact shows a tie
+iFlytek	Baidu	PAID	0	0	0	none	no fact shows a tie
+iFlytek	ByteDance	PAID	0	0	0	none	no fact shows a tie
+iFlytek	China Mobile	PAID	2	2	2	n15-017,n15-018,n15-019,n15-021,n15-089	RMB 1.135bn of 27.105bn in 2025 = 4.2%; 3.2% in the first half of 2026
+iFlytek	China Telecom	PAID	1	1	2	n15-022	named among carriers served; sum undisclosed
+iFlytek	Cohere	PAID	0	0	0	none	no fact shows a tie
+iFlytek	DeepSeek	PAID	0	0	0	none	no fact shows a tie
+iFlytek	Google	PAID	0	0	0	none	no fact shows a tie
+iFlytek	Huawei	PAID	0	0	0	none	no fact shows a tie
+iFlytek	IBM	PAID	0	0	0	none	no fact shows a tie
+iFlytek	JD.com	PAID	0	0	0	none	no fact shows a tie
+iFlytek	Meituan	PAID	0	0	0	none	no fact shows a tie
+iFlytek	Meta	PAID	0	0	0	none	no fact shows a tie
+iFlytek	Microsoft	PAID	0	0	0	none	no fact shows a tie
+iFlytek	MiniMax	PAID	0	0	0	none	no fact shows a tie
+iFlytek	Mistral	PAID	0	0	0	none	no fact shows a tie
+iFlytek	Moonshot	PAID	0	0	0	none	no fact shows a tie
+iFlytek	Nvidia	PAID	0	0	0	none	no fact shows a tie
+iFlytek	OpenAI	PAID	0	0	0	none	no fact shows a tie
+iFlytek	Reflection	PAID	0	0	0	none	no fact shows a tie
+iFlytek	SenseTime	PAID	0	0	0	none	no fact shows a tie
+iFlytek	SpaceX	PAID	0	0	0	none	no fact shows a tie
+iFlytek	StepFun	PAID	0	0	0	none	no fact shows a tie
+iFlytek	Subquadratic	PAID	0	0	0	none	no fact shows a tie
+iFlytek	Tencent	PAID	0	0	0	none	no fact shows a tie
+iFlytek	Thinking Machines	PAID	0	0	0	none	no fact shows a tie
+iFlytek	Xiaomi	PAID	0	0	0	none	no fact shows a tie
+iFlytek	Z.ai	PAID	0	0	0	none	no fact shows a tie
+JD.com	iFlytek	PAID	0	0	1	n15-046	sells devices in its shop; fees likely but none stated, and under 1% in any case
+JD.com	SenseTime	PAID	0	0	0	none	no fact shows a tie
+Meituan	iFlytek	PAID	0	0	0	none	no fact shows a tie
+Meituan	SenseTime	PAID	0	0	0	none	no fact shows a tie
+Meta	iFlytek	PAID	0	0	0	none	no fact shows a tie
+Meta	SenseTime	PAID	0	0	0	none	no fact shows a tie
+Microsoft	iFlytek	PAID	0	0	0	none	no fact shows a tie
+Microsoft	SenseTime	PAID	0	0	0	none	no fact shows a tie
+MiniMax	iFlytek	PAID	0	0	0	none	no fact shows a tie
+MiniMax	SenseTime	PAID	0	0	1	n14-023	product on a MiniMax model under a community licence; fee, if any, not found
+Mistral	iFlytek	PAID	0	0	0	none	no fact shows a tie
+Mistral	SenseTime	PAID	0	0	0	none	no fact shows a tie
+Moonshot	iFlytek	PAID	0	0	0	none	no fact shows a tie
+Moonshot	SenseTime	PAID	0	0	0	none	no fact shows a tie
+Nvidia	iFlytek	PAID	0	0	0	none	no fact shows a tie
+Nvidia	SenseTime	PAID	0	0	1	n14-034,n14-035,s0-018	has access to H100/H200, no purchase shown; could not reach 1% of Nvidia's revenue
+OpenAI	iFlytek	PAID	0	0	0	none	no fact shows a tie
+OpenAI	SenseTime	PAID	0	0	0	none	no fact shows a tie
+Reflection	iFlytek	PAID	0	0	0	none	no fact shows a tie
+Reflection	SenseTime	PAID	0	0	0	none	no fact shows a tie
+SenseTime	Alibaba	PAID	0	0	1	n14-044	small sales to Alibaba Cloud up to 2021; nothing current found
+SenseTime	Amazon	PAID	0	0	0	none	no fact shows a tie
+SenseTime	Ant Group	PAID	0	0	0	none	no fact shows a tie
+SenseTime	Anthropic	PAID	0	0	0	none	no fact shows a tie
+SenseTime	Apple	PAID	0	0	0	none	no fact shows a tie
+SenseTime	Baidu	PAID	0	0	0	none	no fact shows a tie
+SenseTime	ByteDance	PAID	0	0	0	none	no fact shows a tie
+SenseTime	China Mobile	PAID	1	1	2	n14-041	one of the three operators named as customers; sum undisclosed
+SenseTime	China Telecom	PAID	1	1	2	n14-042	one of the three operators named as customers; sum undisclosed
+SenseTime	Cohere	PAID	0	0	0	none	no fact shows a tie
+SenseTime	DeepSeek	PAID	0	0	0	none	no fact shows a tie
+SenseTime	Google	PAID	0	0	0	none	no fact shows a tie
+SenseTime	Huawei	PAID	0	0	0	none	no fact shows a tie
+SenseTime	IBM	PAID	0	0	0	none	no fact shows a tie
+SenseTime	iFlytek	PAID	0	0	0	none	no fact shows a tie
+SenseTime	JD.com	PAID	1	1	2	n14-040	named customer of the office agent; sum undisclosed
+SenseTime	Meituan	PAID	0	0	0	none	no fact shows a tie
+SenseTime	Meta	PAID	0	0	0	none	no fact shows a tie
+SenseTime	Microsoft	PAID	0	0	0	none	no fact shows a tie
+SenseTime	MiniMax	PAID	0	0	0	none	no fact shows a tie
+SenseTime	Mistral	PAID	0	0	0	none	no fact shows a tie
+SenseTime	Moonshot	PAID	0	0	0	none	no fact shows a tie
+SenseTime	Nvidia	PAID	0	0	0	none	no fact shows a tie
+SenseTime	OpenAI	PAID	0	0	0	none	no fact shows a tie
+SenseTime	Reflection	PAID	0	0	0	none	no fact shows a tie
+SenseTime	SpaceX	PAID	0	0	0	none	no fact shows a tie
+SenseTime	StepFun	PAID	0	0	0	none	no fact shows a tie
+SenseTime	Subquadratic	PAID	0	0	0	none	no fact shows a tie
+SenseTime	Tencent	PAID	0	0	0	none	no fact shows a tie
+SenseTime	Thinking Machines	PAID	0	0	0	none	no fact shows a tie
+SenseTime	Xiaomi	PAID	1	1	2	n14-039	named customer for SenseNova in devices; sum undisclosed
+SenseTime	Z.ai	PAID	1	1	2	n14-036,n14-037	buys computing and token service for a model launch; sum undisclosed
+SpaceX	iFlytek	PAID	0	0	0	none	no fact shows a tie
+SpaceX	SenseTime	PAID	0	0	0	none	no fact shows a tie
+StepFun	iFlytek	PAID	0	0	0	none	no fact shows a tie
+StepFun	SenseTime	PAID	0	0	0	none	no fact shows a tie
+Subquadratic	iFlytek	PAID	0	0	0	none	no fact shows a tie
+Subquadratic	SenseTime	PAID	0	0	0	none	no fact shows a tie
+Tencent	iFlytek	PAID	0	0	0	none	no fact shows a tie
+Tencent	SenseTime	PAID	0	0	0	none	no fact shows a tie
+Thinking Machines	iFlytek	PAID	0	0	0	none	no fact shows a tie
+Thinking Machines	SenseTime	PAID	0	0	0	none	no fact shows a tie
+Xiaomi	iFlytek	PAID	0	0	0	none	no fact shows a tie
+Xiaomi	SenseTime	PAID	0	0	0	none	no fact shows a tie
+Z.ai	iFlytek	PAID	0	0	0	none	no fact shows a tie
+Z.ai	SenseTime	PAID	0	0	0	none	no fact shows a tie
+Alibaba	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+Alibaba	SenseTime	NEEDS	0	0	1	n14-045	recommends its free video inference tool
+Amazon	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+Amazon	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+Ant Group	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+Ant Group	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+Anthropic	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+Anthropic	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+Apple	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+Apple	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+Baidu	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+Baidu	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+ByteDance	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+ByteDance	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+China Mobile	iFlytek	NEEDS	1	1	1	n15-017,n15-023	buys carrier solutions and services; joint device runs on Spark
+China Mobile	SenseTime	NEEDS	0	1	1	n14-041	office agent customer, named only as one of three operators
+China Telecom	iFlytek	NEEDS	0	1	1	n15-022	served as a carrier customer; what it buys is not stated
+China Telecom	SenseTime	NEEDS	0	1	1	n14-042	office agent customer, named only as one of three operators
+Cohere	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+Cohere	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+DeepSeek	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+DeepSeek	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+Google	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+Google	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+Huawei	iFlytek	NEEDS	0	0	1	n15-035,n15-036	joint work on models for Ascend; no dependence of Huawei stated
+Huawei	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+IBM	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+IBM	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+iFlytek	Alibaba	NEEDS	0	1	1	n15-047,n15-039	one of three named shops for its AI devices, others in use; also lists free Qwen models
+iFlytek	Amazon	NEEDS	0	0	0	none	no fact shows a tie
+iFlytek	Ant Group	NEEDS	0	0	0	none	no fact shows a tie
+iFlytek	Anthropic	NEEDS	0	0	0	none	no fact shows a tie
+iFlytek	Apple	NEEDS	0	0	0	n15-043,n15-085	app in its store only, not named as a dependence; counts 0 by 2.2
+iFlytek	Baidu	NEEDS	0	0	0	none	no fact shows a tie
+iFlytek	ByteDance	NEEDS	0	1	1	n15-048	one of three named shops for its AI devices, others in use
+iFlytek	China Mobile	NEEDS	1	1	1	n15-020,n15-023	buys technical services (RMB 133m) and uses its cloud and 5G in a joint device
+iFlytek	China Telecom	NEEDS	0	0	0	none	no fact shows a tie
+iFlytek	Cohere	NEEDS	0	0	0	none	no fact shows a tie
+iFlytek	DeepSeek	NEEDS	0	0	1	n15-038	its model shop merely lists the lab's free models
+iFlytek	Google	NEEDS	0	0	0	none	no fact shows a tie
+iFlytek	Huawei	NEEDS	2	3	3	n15-024,n15-025,n15-026,n15-028,n15-034,n15-037,n15-030	own word: tightly bound, models trained on Ascend, flagship on the cluster built with Huawei; Hygon and Cambricon are partners but no model is shown trained on them
+iFlytek	IBM	NEEDS	0	0	0	none	no fact shows a tie
+iFlytek	JD.com	NEEDS	0	1	1	n15-046	one of three named shops for its AI devices, others in use
+iFlytek	Meituan	NEEDS	0	0	0	none	no fact shows a tie
+iFlytek	Meta	NEEDS	0	0	0	none	no fact shows a tie
+iFlytek	Microsoft	NEEDS	0	0	0	none	no fact shows a tie
+iFlytek	MiniMax	NEEDS	0	0	1	n15-042	its model shop merely lists the lab's free models
+iFlytek	Mistral	NEEDS	0	0	0	none	no fact shows a tie
+iFlytek	Moonshot	NEEDS	0	0	1	n15-041	its model shop merely lists the lab's free models
+iFlytek	Nvidia	NEEDS	0	0	0	n15-031,n15-032,n15-033	says it trains and runs on Chinese chips only; support for users' Nvidia hardware is not its own use
+iFlytek	OpenAI	NEEDS	0	0	0	none	no fact shows a tie
+iFlytek	Reflection	NEEDS	0	0	0	none	no fact shows a tie
+iFlytek	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+iFlytek	SpaceX	NEEDS	0	0	0	none	no fact shows a tie
+iFlytek	StepFun	NEEDS	0	0	0	none	no fact shows a tie
+iFlytek	Subquadratic	NEEDS	0	0	0	none	no fact shows a tie
+iFlytek	Tencent	NEEDS	0	0	0	none	no fact shows a tie
+iFlytek	Thinking Machines	NEEDS	0	0	0	none	no fact shows a tie
+iFlytek	Xiaomi	NEEDS	0	0	0	n15-045,n15-085	app in its store only, not named as a dependence; counts 0 by 2.2
+iFlytek	Z.ai	NEEDS	0	0	1	n15-040	its model shop merely lists the lab's free models
+JD.com	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+JD.com	SenseTime	NEEDS	0	1	1	n14-040	uses the Raccoon office agent in one business
+Meituan	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+Meituan	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+Meta	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+Meta	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+Microsoft	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+Microsoft	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+MiniMax	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+MiniMax	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+Mistral	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+Mistral	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+Moonshot	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+Moonshot	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+Nvidia	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+Nvidia	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+OpenAI	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+OpenAI	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+Reflection	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+Reflection	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	Alibaba	NEEDS	1	1	2	n14-021,n14-022	two product lines built on Qwen weights; the closed flagship is not shown to be
+SenseTime	Amazon	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	Ant Group	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	Anthropic	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	Apple	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	Baidu	NEEDS	0	0	1	n14-033	adaptation to Kunlunxin chips only; no use shown
+SenseTime	ByteDance	NEEDS	0	1	1	n14-024	one older small research model tuned from ByteDance weights
+SenseTime	China Mobile	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	China Telecom	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	Cohere	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	DeepSeek	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	Google	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	Huawei	NEEDS	1	1	2	n14-025,n14-026,n14-027,n14-028	named chip supplier among a dozen; no training on Ascend shown and the newest flagship is still to be adapted
+SenseTime	IBM	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	JD.com	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	Meituan	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	Meta	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	Microsoft	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	MiniMax	NEEDS	1	1	1	n14-023	one product runs on MiniMax-H3 under licence
+SenseTime	Mistral	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	Moonshot	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	Nvidia	NEEDS	1	1	2	n14-034,n14-035,n14-030	own card prints times on H100/H200; maker of the training GPUs is not named
+SenseTime	OpenAI	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	Reflection	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	SpaceX	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	StepFun	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	Subquadratic	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	Tencent	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	Thinking Machines	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	Xiaomi	NEEDS	0	0	0	none	no fact shows a tie
+SenseTime	Z.ai	NEEDS	0	0	0	none	no fact shows a tie
+SpaceX	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+SpaceX	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+StepFun	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+StepFun	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+Subquadratic	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+Subquadratic	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+Tencent	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+Tencent	SenseTime	NEEDS	0	0	1	n14-045	recommends its free video inference tool
+Thinking Machines	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+Thinking Machines	SenseTime	NEEDS	0	0	0	none	no fact shows a tie
+Xiaomi	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+Xiaomi	SenseTime	NEEDS	1	1	1	n14-039	customer for SenseNova models in devices
+Z.ai	iFlytek	NEEDS	0	0	0	none	no fact shows a tie
+Z.ai	SenseTime	NEEDS	1	1	1	n14-036,n14-037	computing for one model launch; size undisclosed
+Alibaba	iFlytek	OWN	0	0	0	none	no fact shows a tie
+Alibaba	SenseTime	OWN	0	0	0	n14-013,n14-014,n14-015	7.24% in 2021, all sold by July 2023; no repurchase found
+Amazon	iFlytek	OWN	0	0	0	none	no fact shows a tie
+Amazon	SenseTime	OWN	0	0	0	none	no fact shows a tie
+Ant Group	iFlytek	OWN	0	0	0	none	no fact shows a tie
+Ant Group	SenseTime	OWN	0	0	0	none	no fact shows a tie
+Anthropic	iFlytek	OWN	0	0	0	none	no fact shows a tie
+Anthropic	SenseTime	OWN	0	0	0	none	no fact shows a tie
+Apple	iFlytek	OWN	0	0	0	none	no fact shows a tie
+Apple	SenseTime	OWN	0	0	0	none	no fact shows a tie
+Baidu	iFlytek	OWN	0	0	0	none	no fact shows a tie
+Baidu	SenseTime	OWN	0	0	0	none	no fact shows a tie
+ByteDance	iFlytek	OWN	0	0	0	none	no fact shows a tie
+ByteDance	SenseTime	OWN	0	0	0	none	no fact shows a tie
+China Mobile	iFlytek	OWN	2	2	3	n6-058,n15-010,n15-011	9.65% on Sept. 30, 2026, just under 10%; 10.03% before the April 2026 sale, and iFlytek calls it significant influence
+China Mobile	SenseTime	OWN	0	0	0	none	no fact shows a tie
+China Telecom	iFlytek	OWN	0	0	0	none	no fact shows a tie
+China Telecom	SenseTime	OWN	0	0	0	none	no fact shows a tie
+Cohere	iFlytek	OWN	0	0	0	none	no fact shows a tie
+Cohere	SenseTime	OWN	0	0	0	none	no fact shows a tie
+DeepSeek	iFlytek	OWN	0	0	0	none	no fact shows a tie
+DeepSeek	SenseTime	OWN	0	0	0	none	no fact shows a tie
+Google	iFlytek	OWN	0	0	0	none	no fact shows a tie
+Google	SenseTime	OWN	0	0	0	none	no fact shows a tie
+Huawei	iFlytek	OWN	0	0	0	none	no fact shows a tie
+Huawei	SenseTime	OWN	0	0	0	none	no fact shows a tie
+IBM	iFlytek	OWN	0	0	0	none	no fact shows a tie
+IBM	SenseTime	OWN	0	0	0	none	no fact shows a tie
+iFlytek	JD.com	OWN	0	0	0	none	no fact shows a tie
+iFlytek	Meituan	OWN	0	0	0	none	no fact shows a tie
+iFlytek	Meta	OWN	0	0	0	none	no fact shows a tie
+iFlytek	Microsoft	OWN	0	0	0	none	no fact shows a tie
+iFlytek	MiniMax	OWN	0	0	0	none	no fact shows a tie
+iFlytek	Mistral	OWN	0	0	0	none	no fact shows a tie
+iFlytek	Moonshot	OWN	0	0	0	none	no fact shows a tie
+iFlytek	Nvidia	OWN	0	0	0	none	no fact shows a tie
+iFlytek	OpenAI	OWN	0	0	0	none	no fact shows a tie
+iFlytek	Reflection	OWN	0	0	0	none	no fact shows a tie
+iFlytek	SenseTime	OWN	0	0	0	none	no fact shows a tie
+iFlytek	SpaceX	OWN	0	0	0	none	no fact shows a tie
+iFlytek	StepFun	OWN	0	0	0	none	no fact shows a tie
+iFlytek	Subquadratic	OWN	0	0	0	none	no fact shows a tie
+iFlytek	Tencent	OWN	0	0	0	none	no fact shows a tie
+iFlytek	Thinking Machines	OWN	0	0	0	none	no fact shows a tie
+iFlytek	Xiaomi	OWN	0	0	0	none	no fact shows a tie
+iFlytek	Z.ai	OWN	0	0	0	none	no fact shows a tie
+JD.com	SenseTime	OWN	0	0	0	none	no fact shows a tie
+Meituan	SenseTime	OWN	0	0	0	none	no fact shows a tie
+Meta	SenseTime	OWN	0	0	0	none	no fact shows a tie
+Microsoft	SenseTime	OWN	0	0	0	none	no fact shows a tie
+MiniMax	SenseTime	OWN	0	0	0	none	no fact shows a tie
+Mistral	SenseTime	OWN	0	0	0	none	no fact shows a tie
+Moonshot	SenseTime	OWN	0	0	0	none	no fact shows a tie
+Nvidia	SenseTime	OWN	0	0	0	none	no fact shows a tie
+OpenAI	SenseTime	OWN	0	0	0	none	no fact shows a tie
+Reflection	SenseTime	OWN	0	0	0	none	no fact shows a tie
+SenseTime	SpaceX	OWN	0	0	0	none	no fact shows a tie
+SenseTime	StepFun	OWN	0	0	0	none	no fact shows a tie
+SenseTime	Subquadratic	OWN	0	0	0	none	no fact shows a tie
+SenseTime	Tencent	OWN	0	0	0	none	no fact shows a tie
+SenseTime	Thinking Machines	OWN	0	0	0	none	no fact shows a tie
+SenseTime	Xiaomi	OWN	0	0	0	none	no fact shows a tie
+SenseTime	Z.ai	OWN	0	0	0	none	no fact shows a tie
+Alibaba	iFlytek	RIVAL	2	2	3	n15-065,n15-069,n15-071	annual report claims to beat Qwen; same Chinese market
+Alibaba	SenseTime	RIVAL	2	2	3	n14-055,n14-056,n15-071	compares itself with Qwen; press reads both as sellers in the same market table
+Amazon	iFlytek	RIVAL	1	1	2	none	no fact names the pair; both make general models but mainly for different markets
+Amazon	SenseTime	RIVAL	1	1	2	none	no fact names the pair; both make general models but mainly for different markets
+Ant Group	iFlytek	RIVAL	1	2	2	none	no fact names the pair; both sell general models on the Chinese market
+Ant Group	SenseTime	RIVAL	1	2	2	none	no fact names the pair; both sell general models on the Chinese market
+Anthropic	iFlytek	RIVAL	1	1	2	none	no fact names the pair; both make general models but mainly for different markets
+Anthropic	SenseTime	RIVAL	1	2	2	n14-053	benchmarks itself against Claude; mostly different markets
+Apple	iFlytek	RIVAL	0	1	2	none	both sell devices with an assistant, on largely different terms
+Apple	SenseTime	RIVAL	0	1	1	none	neither names the other; Apple's assistant is in its own devices
+Baidu	iFlytek	RIVAL	2	2	3	n15-071	press reads both as sellers in the same table of the Chinese model market
+Baidu	SenseTime	RIVAL	2	2	3	n15-071	press reads both as sellers in the same table of the Chinese model market
+ByteDance	iFlytek	RIVAL	2	2	3	none	both sell general models and assistants in China
+ByteDance	SenseTime	RIVAL	2	2	3	n14-056,n14-057	compete in image and video generation and general models
+China Mobile	iFlytek	RIVAL	1	2	2	none	no fact names the pair; both sell general models on the Chinese market
+China Mobile	SenseTime	RIVAL	1	2	2	none	no fact names the pair; both sell general models on the Chinese market
+China Telecom	iFlytek	RIVAL	1	2	2	none	no fact names the pair; both sell general models on the Chinese market
+China Telecom	SenseTime	RIVAL	1	2	2	none	no fact names the pair; both sell general models on the Chinese market
+Cohere	iFlytek	RIVAL	1	1	2	none	no fact names the pair; both make general models but mainly for different markets
+Cohere	SenseTime	RIVAL	1	1	2	none	no fact names the pair; both make general models but mainly for different markets
+DeepSeek	iFlytek	RIVAL	2	2	3	n15-068	prospectus names DeepSeek-R1 as its mark; same Chinese market
+DeepSeek	SenseTime	RIVAL	2	2	3	n14-050	benchmarks itself against it in its interim report; both sell general models in China
+Google	iFlytek	RIVAL	1	2	2	n15-069	small models compared with Gemma; mostly different markets
+Google	SenseTime	RIVAL	1	2	2	n14-051,n14-054	benchmarks itself against Gemini and its image model; mostly different markets
+Huawei	iFlytek	RIVAL	1	2	2	none	no fact names the pair; both sell general models on the Chinese market
+Huawei	SenseTime	RIVAL	1	2	2	none	no fact names the pair; both sell general models on the Chinese market
+IBM	iFlytek	RIVAL	1	1	2	none	no fact names the pair; both make general models but mainly for different markets
+IBM	SenseTime	RIVAL	1	1	2	none	no fact names the pair; both make general models but mainly for different markets
+iFlytek	JD.com	RIVAL	1	1	2	none	no fact names the pair; JD.com has its own general models but is mainly a shop; neighbours
+iFlytek	Meituan	RIVAL	1	2	2	none	no fact names the pair; both sell general models on the Chinese market
+iFlytek	Meta	RIVAL	1	1	2	none	no fact names the pair; both make general models but mainly for different markets
+iFlytek	Microsoft	RIVAL	1	1	2	none	no fact names the pair; both make general models but mainly for different markets
+iFlytek	MiniMax	RIVAL	2	2	2	none	no fact names the pair; both sell general models on the Chinese market
+iFlytek	Mistral	RIVAL	1	1	2	none	no fact names the pair; both make general models but mainly for different markets
+iFlytek	Moonshot	RIVAL	2	2	2	none	no fact names the pair; both sell general models on the Chinese market
+iFlytek	Nvidia	RIVAL	1	1	2	none	no fact names the pair; both make general models but mainly for different markets
+iFlytek	OpenAI	RIVAL	1	2	2	n15-067,n15-068	measures itself against GPT-5 and o1; mostly different markets
+iFlytek	Reflection	RIVAL	1	1	2	none	no fact names the pair; both make general models but mainly for different markets
+iFlytek	SenseTime	RIVAL	2	2	3	n15-071	both sell general models to Chinese companies; press reads both as sellers in the same market table
+iFlytek	SpaceX	RIVAL	1	1	2	none	no fact names the pair; both make general models but mainly for different markets
+iFlytek	StepFun	RIVAL	2	2	2	none	no fact names the pair; both sell general models on the Chinese market
+iFlytek	Subquadratic	RIVAL	1	1	2	none	no fact names the pair; both make general models but mainly for different markets
+iFlytek	Tencent	RIVAL	2	2	2	none	no fact names the pair; both sell general models on the Chinese market
+iFlytek	Thinking Machines	RIVAL	1	1	2	none	no fact names the pair; both make general models but mainly for different markets
+iFlytek	Xiaomi	RIVAL	1	2	2	none	no fact names the pair; both sell general models on the Chinese market
+iFlytek	Z.ai	RIVAL	2	3	3	n15-070,n15-071,n15-066	Z.ai's prospectus ranks a company that fits iFlytek first in the market and itself second, name not printed
+JD.com	SenseTime	RIVAL	1	1	2	none	no fact names the pair; JD.com has its own general models but is mainly a shop; neighbours
+Meituan	SenseTime	RIVAL	1	2	2	n14-056,n5-034,n5-035	image models compared; LongCat sold by API and chat on the same market
+Meta	SenseTime	RIVAL	1	1	2	none	no fact names the pair; both make general models but mainly for different markets
+Microsoft	SenseTime	RIVAL	1	1	2	none	no fact names the pair; both make general models but mainly for different markets
+MiniMax	SenseTime	RIVAL	2	2	2	n14-058	both sell general models in China; prospectus does not name it as competitor
+Mistral	SenseTime	RIVAL	1	1	2	none	no fact names the pair; both make general models but mainly for different markets
+Moonshot	SenseTime	RIVAL	2	2	2	none	no fact names the pair; both sell general models on the Chinese market
+Nvidia	SenseTime	RIVAL	1	1	2	none	no fact names the pair; both make general models but mainly for different markets
+OpenAI	SenseTime	RIVAL	1	2	2	n14-052	benchmarks itself against GPT; mostly different markets
+Reflection	SenseTime	RIVAL	1	1	2	none	no fact names the pair; both make general models but mainly for different markets
+SenseTime	SpaceX	RIVAL	1	2	2	n14-054	image models compared; mostly different markets
+SenseTime	StepFun	RIVAL	2	2	2	none	no fact names the pair; both sell general models on the Chinese market
+SenseTime	Subquadratic	RIVAL	1	1	2	none	no fact names the pair; both make general models but mainly for different markets
+SenseTime	Tencent	RIVAL	2	2	2	n14-056	both sell general and image models in China
+SenseTime	Thinking Machines	RIVAL	1	1	2	none	no fact names the pair; both make general models but mainly for different markets
+SenseTime	Xiaomi	RIVAL	1	2	2	none	no fact names the pair; both sell general models on the Chinese market
+SenseTime	Z.ai	RIVAL	2	2	3	n15-071,n14-056,n14-058	press reads it as a company in Z.ai's market table; the prospectus does not name it
+Alibaba	iFlytek	FEUD	0	0	0	none	no fact shows a tie
+Alibaba	SenseTime	FEUD	0	0	0	none	no fact shows a tie
+Amazon	iFlytek	FEUD	0	0	0	none	no fact shows a tie
+Amazon	SenseTime	FEUD	0	0	0	none	no fact shows a tie
+Ant Group	iFlytek	FEUD	0	0	0	none	no fact shows a tie
+Ant Group	SenseTime	FEUD	0	0	0	none	no fact shows a tie
+Anthropic	iFlytek	FEUD	0	0	2	none	no named act; only the bar on companies owned from China (METHOD 1.8 (6), 2.5 (2))
+Anthropic	SenseTime	FEUD	2	2	2	n14-059,n14-060,n14-061	formal public accusation of distillation, Sept. 10, 2026
+Apple	iFlytek	FEUD	0	0	0	none	no fact shows a tie
+Apple	SenseTime	FEUD	0	0	0	none	no fact shows a tie
+Baidu	iFlytek	FEUD	0	0	0	none	no fact shows a tie
+Baidu	SenseTime	FEUD	0	0	0	none	no fact shows a tie
+ByteDance	iFlytek	FEUD	0	0	0	none	no fact shows a tie
+ByteDance	SenseTime	FEUD	0	0	0	none	no fact shows a tie
+China Mobile	iFlytek	FEUD	0	0	0	none	no fact shows a tie
+China Mobile	SenseTime	FEUD	0	0	0	none	no fact shows a tie
+China Telecom	iFlytek	FEUD	0	0	0	none	no fact shows a tie
+China Telecom	SenseTime	FEUD	0	0	0	none	no fact shows a tie
+Cohere	iFlytek	FEUD	0	0	0	none	no fact shows a tie
+Cohere	SenseTime	FEUD	0	0	0	none	no fact shows a tie
+DeepSeek	iFlytek	FEUD	0	1	1	n15-073,n15-074	iFlytek managers publicly criticised DeepSeek's claims on Chinese chips; not shown to be the chief executive
+DeepSeek	SenseTime	FEUD	0	0	0	none	no fact shows a tie
+Google	iFlytek	FEUD	0	0	0	none	no fact shows a tie
+Google	SenseTime	FEUD	0	0	0	n14-062	no accusation of SenseTime by it found
+Huawei	iFlytek	FEUD	0	0	0	none	no fact shows a tie
+Huawei	SenseTime	FEUD	0	0	0	none	no fact shows a tie
+IBM	iFlytek	FEUD	0	0	0	none	no fact shows a tie
+IBM	SenseTime	FEUD	0	0	0	none	no fact shows a tie
+iFlytek	JD.com	FEUD	0	0	0	none	no fact shows a tie
+iFlytek	Meituan	FEUD	0	0	0	none	no fact shows a tie
+iFlytek	Meta	FEUD	0	0	0	none	no fact shows a tie
+iFlytek	Microsoft	FEUD	0	0	0	none	no fact shows a tie
+iFlytek	MiniMax	FEUD	0	0	0	none	no fact shows a tie
+iFlytek	Mistral	FEUD	0	0	0	none	no fact shows a tie
+iFlytek	Moonshot	FEUD	0	0	0	none	no fact shows a tie
+iFlytek	Nvidia	FEUD	0	0	0	none	no fact shows a tie
+iFlytek	OpenAI	FEUD	0	0	0	none	no fact shows a tie
+iFlytek	Reflection	FEUD	0	0	0	none	no fact shows a tie
+iFlytek	SenseTime	FEUD	0	0	0	none	no fact shows a tie
+iFlytek	SpaceX	FEUD	0	0	0	none	no fact shows a tie
+iFlytek	StepFun	FEUD	0	0	0	none	no fact shows a tie
+iFlytek	Subquadratic	FEUD	0	0	0	none	no fact shows a tie
+iFlytek	Tencent	FEUD	0	0	0	none	no fact shows a tie
+iFlytek	Thinking Machines	FEUD	0	0	0	none	no fact shows a tie
+iFlytek	Xiaomi	FEUD	0	0	0	none	no fact shows a tie
+iFlytek	Z.ai	FEUD	0	0	0	none	no fact shows a tie
+JD.com	SenseTime	FEUD	0	0	0	none	no fact shows a tie
+Meituan	SenseTime	FEUD	0	0	0	none	no fact shows a tie
+Meta	SenseTime	FEUD	0	0	0	none	no fact shows a tie
+Microsoft	SenseTime	FEUD	0	0	0	none	no fact shows a tie
+MiniMax	SenseTime	FEUD	0	0	0	none	no fact shows a tie
+Mistral	SenseTime	FEUD	0	0	0	none	no fact shows a tie
+Moonshot	SenseTime	FEUD	0	0	0	none	no fact shows a tie
+Nvidia	SenseTime	FEUD	0	0	0	none	no fact shows a tie
+OpenAI	SenseTime	FEUD	0	0	0	n14-062	no accusation of SenseTime by it found
+Reflection	SenseTime	FEUD	0	0	0	none	no fact shows a tie
+SenseTime	SpaceX	FEUD	0	0	0	none	no fact shows a tie
+SenseTime	StepFun	FEUD	0	0	0	none	no fact shows a tie
+SenseTime	Subquadratic	FEUD	0	0	0	none	no fact shows a tie
+SenseTime	Tencent	FEUD	0	0	0	none	no fact shows a tie
+SenseTime	Thinking Machines	FEUD	0	0	0	none	no fact shows a tie
+SenseTime	Xiaomi	FEUD	0	0	0	none	no fact shows a tie
+SenseTime	Z.ai	FEUD	0	0	0	none	no fact shows a tie
+iFlytek	-	SKILL	0	0	2	n15-078,n15-079,n15-081,n15-082,n15-083,n15-084	(a) no index score: 0, high 1; (b) only outside tests and a certificate; (b)/(c) jailbreak paper exists, contents not found: high 1 more
+SenseTime	-	SKILL	0	0	1	n14-063,n14-064,n14-065,n14-066	(a) no index score: 0, high 1; (b) and (c) no printed results

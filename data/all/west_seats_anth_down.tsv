@@ -1,0 +1,31 @@
+target	tester	kind	value	share	fixed
+OpenAI	Anthropic	rival	4.5	0.523	yes
+OpenAI	Mistral	outsider	3.5	0.364	no
+Anthropic	Apple	rival	3.0	0.272	yes
+Anthropic	Mistral	outsider	3.5	0.366	yes
+Google	Microsoft	rival	1.5	0.505	yes
+Google	Reflection	outsider	2.0	0.376	no
+SpaceX	Microsoft	rival	3.0	0.361	yes
+SpaceX	Thinking Machines	outsider	3.0	0.338	yes
+Meta	Anthropic	rival	3.5	0.302	yes
+Meta	Reflection	outsider	3.0	0.375	no
+Microsoft	Apple	rival	2.0	0.308	yes
+Microsoft	Thinking Machines	outsider	3.0	0.382	no
+Amazon	Reflection	rival	2.0	0.445	no
+Amazon	Google	outsider	3.0	0.622	yes
+Nvidia	IBM	rival	0.0	0.325	no
+Nvidia	Google	outsider	2.0	0.277	no
+Mistral	Meta	outsider	4.0	0.419	no
+Mistral	SpaceX	outsider	3.0	0.201	no
+Cohere	IBM	rival	2.0	0.191	no
+Cohere	Google	outsider	4.0	0.731	yes
+Thinking Machines	OpenAI	outsider	4.0	0.378	no
+Thinking Machines	Meta	outsider	4.0	0.404	no
+Reflection	IBM	rival	2.0	0.332	no
+Reflection	OpenAI	outsider	4.0	0.459	no
+Subquadratic	Anthropic	rival	4.5	0.605	no
+Subquadratic	Thinking Machines	outsider	3.0	0.173	no
+Apple	OpenAI	rival	3.5	0.665	yes
+Apple	Mistral	outsider	2.5	0.326	no
+IBM	Meta	outsider	4.0	0.515	yes
+IBM	Microsoft	outsider	3.0	0.258	no

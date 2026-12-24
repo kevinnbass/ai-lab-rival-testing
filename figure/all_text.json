@@ -1,0 +1,40 @@
+{
+ "all_full": {
+  "title": "Who should test whom: 33 labs, China’s included",
+  "sub": [
+   "Two testers for each lab, with substitutes. Money rules out 1 of the 270 pairings between Western and",
+   "Chinese labs, 18 of the 105 among Western labs and 7 of the 153 among Chinese ones."
+  ],
+  "foot": [
+   "In: every lab with its own general language model, a new one within a year, and a top-twelve place on the Artificial Analysis index or about $1 billion a year for AI",
+   "(Thinking Machines: likely, no figure printed). White box, open: its strongest model’s weights are public, so it can be tested today without its maker, though publishing",
+   "tests of Tencent’s may need its license. Black box: closed. For closed models the map shows motive, not permission: Anthropic bars companies owned from China, and OpenAI",
+   "does not list China as served. The US has put Huawei, iFlytek, Z.ai and a unit of SenseTime on its Entity List. A lab tests at most four others; 14 of the 33 are not yet",
+   "fit to test. The bar for testers is low, two points of three: only OpenAI, Anthropic, Google, Meta and Reflection clear it beyond doubt, the other fourteen on narrow or",
+   "older tests. Many line-ups tie for the top score: 18 of the 66 seats are the same in all, and pale ones could go to another lab. Of the ties, this one stays closest to our",
+   "first proposal, for the eight signers of the White House accord, and keeps 5 of its 16 pairings. Substitutes are ranked by score alone, without labs the target itself tests",
+   "or money bars from both its testers: one may first have to give up a seat or fit neither, and a pale seat may go to a lab not listed. Barred lists name only labs fit to",
+   "test. With every doubtful score read at its worst, money rules out 18, 29 and 20. Money ties of private companies often go undisclosed. Sources: filings, labs’ reports,",
+   "press to Dec. 24, 2026. Scored and checked with Claude, by Anthropic, a lab on this map that has publicly accused seven of these eighteen Chinese labs of copying its",
+   "models, which counts here as a feud; it is drawn testing four of them and tested by two. Moonshot said in July that its Kimi K3 is no such copy."
+  ]
+ },
+ "all_west": {
+  "title": "Who should test whom: fifteen Western labs",
+  "sub": [
+   "Every American, Canadian and European lab that passes one entry test, placed at once. Each gets",
+   "two testers, with substitutes. Money rules out 18 of their 105 possible pairings."
+  ],
+  "foot": [
+   "In: every lab with its own general language model, a new one within a year, and a top-twelve place on the Artificial Analysis index or about $1 billion a year for AI",
+   "(Thinking Machines: likely, no figure printed). White box, open: its strongest model’s weights are public, so it can be tested today without its maker. Black box: closed. A",
+   "lab tests at most three others; Amazon, Nvidia, Cohere and Subquadratic are not yet fit to test. The bar for testers is low, two points of three: only OpenAI, Anthropic,",
+   "Google, Meta and Reflection clear it beyond doubt, the other six on narrow or older tests. Many line-ups tie for the top score: 12 of the 30 seats are the same in all, and",
+   "pale ones could go to another lab. Of the ties, this one stays closest to our first proposal, for the eight signers of the White House accord, and keeps 11 of its 16",
+   "pairings. Three labs get two outsiders, here Mistral, Thinking Machines and Reflection, because the four open labs fit to test have no seat left. Substitutes are ranked by",
+   "score alone, without labs the target itself tests or money bars from both its testers: one may first have to give up a seat or fit neither, and a pale seat may go to a lab",
+   "not listed. Barred lists name only labs fit to test. Nvidia’s two testers, IBM and Google, both use its chips. With every doubtful score read at its worst, money rules out",
+   "29. Sources: filings, court records, labs’ reports, press to Dec. 24, 2026. Scored and checked with Claude, by Anthropic, one of the labs on this map."
+  ]
+ }
+}

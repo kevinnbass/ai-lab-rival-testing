@@ -1,0 +1,1652 @@
+tester	target	var	lo	base	hi	facts	reason
+Alibaba	Ant Group	PAID	2	2	2	n5-006,h4-038	$2.8bn cloud and about $0.8bn software fees a year, about 2% of $162bn
+Alibaba	Apple	PAID	0	0	1	n2-047,n2-044	Qwen in Apple Intelligence; no payment found either way
+Alibaba	China Mobile	PAID	0	1	1	n6-103	its shop sells Qwen; no sum, under 1% by size
+Alibaba	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+Alibaba	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+Alibaba	IBM	PAID	0	0	0	none	no payment from target to tester in the facts
+Alibaba	JD.com	PAID	0	0	0	none	no payment from target to tester in the facts
+Alibaba	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+Alibaba	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+Alibaba	Z.ai	PAID	1	1	1	k3-018,n7-051,h4-038	reported tenant of Alibaba Cloud; all its cost of sales is far under 1% of Alibaba's revenue
+Amazon	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+Amazon	Apple	PAID	1	1	2	n2-025	AWS customer, sum undisclosed; statement of 2024
+Amazon	China Mobile	PAID	0	0	0	none	no payment from target to tester in the facts
+Amazon	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+Amazon	Huawei	PAID	0	0	1	n7-067	patent cross-licence; payer not said
+Amazon	IBM	PAID	0	1	1	n3-032,n3-026	IBM sells Granite through the AWS Marketplace; under 1% by size
+Amazon	JD.com	PAID	0	0	0	none	no payment from target to tester in the facts
+Amazon	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+Amazon	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	Alibaba	PAID	1	1	2	n5-008	Alibaba pays Alipay for payment services; sum not in the facts
+Ant Group	Amazon	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	Anthropic	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	Apple	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	Baidu	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	ByteDance	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	China Mobile	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	Cohere	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	DeepSeek	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	Google	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	IBM	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	JD.com	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	Meta	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	Microsoft	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	MiniMax	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	Mistral	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	Moonshot	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	Nvidia	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	OpenAI	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	Reflection	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	SpaceX	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	StepFun	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	Tencent	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	Thinking Machines	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	Xiaomi	PAID	0	0	0	none	no payment from target to tester in the facts
+Ant Group	Z.ai	PAID	0	0	0	none	no payment from target to tester in the facts
+Anthropic	Ant Group	PAID	0	1	1	n5-088,n5-062	staff Claude accounts, being closed
+Anthropic	Apple	PAID	1	1	2	n2-028,n2-030	Claude used inside Apple by press report; Mythos partner; no sum
+Anthropic	China Mobile	PAID	0	0	0	none	no payment from target to tester in the facts
+Anthropic	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+Anthropic	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+Anthropic	IBM	PAID	1	1	2	n3-013,n3-014,n3-018	IBM builds Claude into products; sum undisclosed
+Anthropic	JD.com	PAID	0	0	0	none	no payment from target to tester in the facts
+Anthropic	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+Anthropic	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+Apple	Alibaba	PAID	0	0	0	none	no payment from target to tester in the facts
+Apple	Amazon	PAID	0	0	1	n2-012	Amazon buys Apple's Globalstar stake: a one-off, closing 2027
+Apple	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+Apple	Anthropic	PAID	0	1	1	n2-033,n2-042	Claude app sold in the App Store; all AI apps together bring about 0.2%
+Apple	Baidu	PAID	0	0	0	none	no payment from target to tester in the facts
+Apple	ByteDance	PAID	0	0	0	none	no payment from target to tester in the facts
+Apple	China Mobile	PAID	0	1	2	n7-064,n7-062	iPhone seller since a 2013 contract; present terms not found
+Apple	China Telecom	PAID	0	0	1	n7-063	eSIM support only; no sales contract found
+Apple	Cohere	PAID	0	0	0	none	no payment from target to tester in the facts
+Apple	DeepSeek	PAID	0	0	0	none	no payment from target to tester in the facts
+Apple	Google	PAID	2	2	2	h2-076,h2-077,n2-013,n2-007	about $20bn a year for default search, about 4% of $479bn
+Apple	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+Apple	IBM	PAID	0	0	0	none	no payment from target to tester in the facts
+Apple	JD.com	PAID	1	1	2	n7-029	JD buys Apple goods for resale; sum not printed
+Apple	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+Apple	Meta	PAID	0	0	0	none	no payment from target to tester in the facts
+Apple	Microsoft	PAID	0	0	0	none	no payment from target to tester in the facts
+Apple	MiniMax	PAID	0	0	0	none	no payment from target to tester in the facts
+Apple	Mistral	PAID	0	0	0	none	no payment from target to tester in the facts
+Apple	Moonshot	PAID	0	0	0	none	no payment from target to tester in the facts
+Apple	Nvidia	PAID	0	0	0	none	no payment from target to tester in the facts
+Apple	OpenAI	PAID	1	1	1	n2-040,n2-007	App Store fees about $0.68bn, 0.14%
+Apple	Reflection	PAID	0	0	0	none	no payment from target to tester in the facts
+Apple	SpaceX	PAID	1	1	1	n2-041,n2-007	App Store fees for Grok about $0.045bn, 0.01%
+Apple	StepFun	PAID	0	0	0	none	no payment from target to tester in the facts
+Apple	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+Apple	Tencent	PAID	1	1	2	n2-052	15% commission on WeChat mini games; sum not printed
+Apple	Thinking Machines	PAID	0	0	0	none	no payment from target to tester in the facts
+Apple	Xiaomi	PAID	0	0	0	none	no payment from target to tester in the facts
+Apple	Z.ai	PAID	0	0	0	none	no payment from target to tester in the facts
+Baidu	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+Baidu	Apple	PAID	0	0	1	n2-049,n2-050	image search in China; no payment found
+Baidu	China Mobile	PAID	0	0	0	none	no payment from target to tester in the facts
+Baidu	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+Baidu	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+Baidu	IBM	PAID	0	0	0	none	no payment from target to tester in the facts
+Baidu	JD.com	PAID	0	0	0	none	no payment from target to tester in the facts
+Baidu	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+Baidu	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+ByteDance	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+ByteDance	Apple	PAID	0	0	0	none	no payment from target to tester in the facts
+ByteDance	China Mobile	PAID	0	1	1	n6-104	its shop sells the closed Doubao; no sum, under 1% by size
+ByteDance	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+ByteDance	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+ByteDance	IBM	PAID	0	0	0	none	no payment from target to tester in the facts
+ByteDance	JD.com	PAID	0	0	0	none	no payment from target to tester in the facts
+ByteDance	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+ByteDance	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	Alibaba	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	Amazon	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	Anthropic	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	Apple	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	Baidu	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	ByteDance	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	Cohere	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	DeepSeek	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	Google	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	IBM	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	JD.com	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	Meta	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	Microsoft	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	MiniMax	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	Mistral	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	Moonshot	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	Nvidia	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	OpenAI	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	Reflection	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	SpaceX	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	StepFun	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	Tencent	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	Thinking Machines	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	Xiaomi	PAID	0	0	0	none	no payment from target to tester in the facts
+China Mobile	Z.ai	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	Alibaba	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	Amazon	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	Anthropic	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	Apple	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	Baidu	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	ByteDance	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	China Mobile	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	Cohere	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	DeepSeek	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	Google	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	IBM	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	JD.com	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	Meta	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	Microsoft	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	MiniMax	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	Mistral	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	Moonshot	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	Nvidia	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	OpenAI	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	Reflection	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	SpaceX	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	StepFun	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	Tencent	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	Thinking Machines	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	Xiaomi	PAID	0	0	0	none	no payment from target to tester in the facts
+China Telecom	Z.ai	PAID	0	0	0	none	no payment from target to tester in the facts
+Cohere	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+Cohere	Apple	PAID	0	0	0	none	no payment from target to tester in the facts
+Cohere	China Mobile	PAID	0	0	0	none	no payment from target to tester in the facts
+Cohere	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+Cohere	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+Cohere	IBM	PAID	0	0	0	none	no payment from target to tester in the facts
+Cohere	JD.com	PAID	0	0	0	none	no payment from target to tester in the facts
+Cohere	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+Cohere	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+DeepSeek	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+DeepSeek	Apple	PAID	0	0	0	none	no payment from target to tester in the facts
+DeepSeek	China Mobile	PAID	0	0	1	n6-100	open model in its shop; no payment shown
+DeepSeek	China Telecom	PAID	0	0	1	n6-083	open model in token plans; no payment shown
+DeepSeek	Huawei	PAID	0	0	1	n4-042	Huawei Cloud sells access to open weights; no payment shown
+DeepSeek	IBM	PAID	0	0	0	none	no payment from target to tester in the facts
+DeepSeek	JD.com	PAID	0	0	1	n7-018	JD offers its open model; no payment shown
+DeepSeek	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+DeepSeek	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+Google	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+Google	Apple	PAID	1	1	1	h2-071,h2-044	about $1bn a year for Gemini, 0.2% of about $510bn
+Google	China Mobile	PAID	0	0	0	none	no payment from target to tester in the facts
+Google	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+Google	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+Google	IBM	PAID	0	1	1	n3-023,n3-024	Gemini in IBM's Orchestrate; 1% of Google's revenue would be $5bn
+Google	JD.com	PAID	0	0	0	none	no payment from target to tester in the facts
+Google	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+Google	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+Huawei	Alibaba	PAID	1	1	2	n4-036	buyer of Ascend chips, sum undisclosed
+Huawei	Amazon	PAID	0	0	1	n7-067	patent cross-licence; payer not said
+Huawei	Ant Group	PAID	0	1	1	n5-025,n5-002	unnamed people in 2025: Huawei chips among those used
+Huawei	Anthropic	PAID	0	0	0	none	no payment from target to tester in the facts
+Huawei	Apple	PAID	0	0	0	none	no payment from target to tester in the facts
+Huawei	Baidu	PAID	0	0	1	n4-038,n4-039	one order of $62m in 2023, none newer found
+Huawei	ByteDance	PAID	1	2	2	n4-034,n4-035,n4-046	$4.2bn to $5.6bn of Ascend chips planned in 2026, about 3% to 4%
+Huawei	China Mobile	PAID	1	1	2	n6-096,n4-046	about $3.9bn over two years goes to server builders using Huawei chips; Huawei's own part undisclosed, near 1%
+Huawei	China Telecom	PAID	1	1	2	n6-078,n6-048	trains on 8,192 Ascend cards; sum undisclosed
+Huawei	Cohere	PAID	0	0	0	none	no payment from target to tester in the facts
+Huawei	DeepSeek	PAID	1	1	2	n4-020,n4-021,n4-018	buyer of Ascend chips; plan of 160,000, a tenth delivered
+Huawei	Google	PAID	0	0	0	none	no payment from target to tester in the facts
+Huawei	IBM	PAID	0	0	0	none	no payment from target to tester in the facts
+Huawei	JD.com	PAID	0	1	2	n7-028	pact on Huawei Kunpeng processors; sum undisclosed
+Huawei	Meituan	PAID	1	1	1	n5-040,n5-041,n5-037	signs of Ascend use; its whole AI budget is about 1% of Huawei's revenue
+Huawei	Meta	PAID	0	0	0	none	no payment from target to tester in the facts
+Huawei	Microsoft	PAID	0	0	0	none	no payment from target to tester in the facts
+Huawei	MiniMax	PAID	0	0	1	n4-027,n4-028	runs M4 on Ascend; no purchase shown
+Huawei	Mistral	PAID	0	0	0	none	no payment from target to tester in the facts
+Huawei	Moonshot	PAID	0	0	1	n4-026	small trial on 128 chips; no purchase shown
+Huawei	Nvidia	PAID	0	0	0	none	no payment from target to tester in the facts
+Huawei	OpenAI	PAID	0	0	0	none	no payment from target to tester in the facts
+Huawei	Reflection	PAID	0	0	0	none	no payment from target to tester in the facts
+Huawei	SpaceX	PAID	0	0	0	none	no payment from target to tester in the facts
+Huawei	StepFun	PAID	0	0	0	none	no payment from target to tester in the facts
+Huawei	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+Huawei	Tencent	PAID	1	1	2	n4-037,n4-032	buyer of Ascend chips, sum undisclosed
+Huawei	Thinking Machines	PAID	0	0	0	none	no payment from target to tester in the facts
+Huawei	Xiaomi	PAID	0	0	0	none	no payment from target to tester in the facts
+Huawei	Z.ai	PAID	1	1	2	n4-023,n4-024,n7-054	trains on Ascend by own page or report; sum undisclosed
+IBM	Alibaba	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	Amazon	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	Anthropic	PAID	0	0	0	n3-018	searched: no payment from Anthropic to IBM found
+IBM	Apple	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	Baidu	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	ByteDance	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	China Mobile	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	Cohere	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	DeepSeek	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	Google	PAID	0	0	1	n3-024	a shared sales opportunity, not a payment
+IBM	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	JD.com	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	Meta	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	Microsoft	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	MiniMax	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	Mistral	PAID	0	0	1	n3-029	IBM is a shop for Mistral; a cut is not shown
+IBM	Moonshot	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	Nvidia	PAID	1	1	1	n3-045,n3-007	Nvidia uses 10PB of IBM storage; small against $68bn
+IBM	OpenAI	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	Reflection	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	SpaceX	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	StepFun	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	Tencent	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	Thinking Machines	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	Xiaomi	PAID	0	0	0	none	no payment from target to tester in the facts
+IBM	Z.ai	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	Alibaba	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	Amazon	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	Anthropic	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	Apple	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	Baidu	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	ByteDance	PAID	1	1	2	n7-042	TikTok's shop rents JD warehouses; sum not printed
+JD.com	China Mobile	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	Cohere	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	DeepSeek	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	Google	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	IBM	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	Meta	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	Microsoft	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	MiniMax	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	Mistral	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	Moonshot	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	Nvidia	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	OpenAI	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	Reflection	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	SpaceX	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	StepFun	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	Tencent	PAID	0	0	1	n7-015	JD's agent in Tencent's assistant; no payment shown
+JD.com	Thinking Machines	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	Xiaomi	PAID	0	0	0	none	no payment from target to tester in the facts
+JD.com	Z.ai	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	Alibaba	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	Amazon	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	Anthropic	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	Apple	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	Baidu	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	ByteDance	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	China Mobile	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	Cohere	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	DeepSeek	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	Google	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	IBM	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	JD.com	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	Meta	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	Microsoft	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	MiniMax	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	Mistral	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	Moonshot	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	Nvidia	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	OpenAI	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	Reflection	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	SpaceX	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	StepFun	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	Tencent	PAID	0	0	1	n5-046	Tencent's assistant uses Meituan's service; no payment shown
+Meituan	Thinking Machines	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	Xiaomi	PAID	0	0	0	none	no payment from target to tester in the facts
+Meituan	Z.ai	PAID	0	0	0	none	no payment from target to tester in the facts
+Meta	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+Meta	Apple	PAID	0	0	0	none	no payment from target to tester in the facts
+Meta	China Mobile	PAID	0	0	0	none	no payment from target to tester in the facts
+Meta	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+Meta	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+Meta	IBM	PAID	0	0	0	none	no payment from target to tester in the facts
+Meta	JD.com	PAID	0	0	0	none	no payment from target to tester in the facts
+Meta	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+Meta	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+Microsoft	Ant Group	PAID	1	1	1	n5-027,h1-049	buys AI models through Azure; 1% would be $3.7bn
+Microsoft	Apple	PAID	0	0	0	none	no payment from target to tester in the facts
+Microsoft	China Mobile	PAID	0	0	0	none	no payment from target to tester in the facts
+Microsoft	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+Microsoft	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+Microsoft	IBM	PAID	0	0	1	n3-025	consulting practice on Microsoft products; no sum
+Microsoft	JD.com	PAID	0	0	0	none	no payment from target to tester in the facts
+Microsoft	Meituan	PAID	1	1	1	n5-028,n5-037,h1-049	buys AI models through Azure; its whole AI budget is under 1% of Microsoft's revenue
+Microsoft	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+MiniMax	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+MiniMax	Apple	PAID	0	0	0	none	no payment from target to tester in the facts
+MiniMax	China Mobile	PAID	0	0	0	none	no payment from target to tester in the facts
+MiniMax	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+MiniMax	Huawei	PAID	0	1	2	n4-043	Huawei Cloud sells a MiniMax video model; sum not printed
+MiniMax	IBM	PAID	0	0	0	none	no payment from target to tester in the facts
+MiniMax	JD.com	PAID	0	0	2	n7-019	JD's office product offers it; no payment shown
+MiniMax	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+MiniMax	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+Mistral	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+Mistral	Apple	PAID	0	0	0	none	no payment from target to tester in the facts
+Mistral	China Mobile	PAID	0	0	0	none	no payment from target to tester in the facts
+Mistral	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+Mistral	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+Mistral	IBM	PAID	1	1	2	n3-014,n3-028,s0-045	Mistral models in IBM Bob and watsonx; sum undisclosed
+Mistral	JD.com	PAID	0	0	0	none	no payment from target to tester in the facts
+Mistral	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+Mistral	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+Moonshot	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+Moonshot	Apple	PAID	0	0	0	none	no payment from target to tester in the facts
+Moonshot	China Mobile	PAID	0	0	1	n6-101	open model in its shop; no payment shown
+Moonshot	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+Moonshot	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+Moonshot	IBM	PAID	0	0	0	none	no payment from target to tester in the facts
+Moonshot	JD.com	PAID	0	0	1	n7-020	JD's office product offers it; no payment shown
+Moonshot	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+Moonshot	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+Nvidia	Ant Group	PAID	1	1	1	n5-020,s0-018	trains on Nvidia chips; 1% would be about its whole research budget
+Nvidia	Apple	PAID	0	1	1	n2-023,s0-018	one analyst's $1bn once, about 0.2% at most
+Nvidia	China Mobile	PAID	0	0	0	none	no payment from target to tester in the facts
+Nvidia	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+Nvidia	Huawei	PAID	0	0	0	n4-016,n4-017	no purchase found; one weak lead
+Nvidia	IBM	PAID	1	1	1	n3-044,n3-038,s0-018	IBM buys Nvidia chips for its cloud and cluster; 1% would be over $4bn
+Nvidia	JD.com	PAID	0	0	1	n7-025	licence to buy H200; no purchase found
+Nvidia	Meituan	PAID	0	1	1	n5-044,n5-037,s0-018	older model served on Nvidia H800; under 1% by size
+Nvidia	Subquadratic	PAID	0	0	1	n1-018,n1-019	Nvidia chips rented from a landlord for about $9.8m a year, not paid to Nvidia
+OpenAI	Ant Group	PAID	0	0	1	n5-029	buys through Microsoft, chiefly GPT by inference
+OpenAI	Apple	PAID	0	0	1	n2-036	reported: Apple does not pay
+OpenAI	China Mobile	PAID	0	0	0	none	no payment from target to tester in the facts
+OpenAI	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+OpenAI	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+OpenAI	IBM	PAID	1	1	2	n3-019,n3-020	OpenAI models in IBM Consulting; terms undisclosed
+OpenAI	JD.com	PAID	0	0	0	none	no payment from target to tester in the facts
+OpenAI	Meituan	PAID	0	0	1	n5-030	buys through Microsoft, chiefly GPT by inference
+OpenAI	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+Reflection	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+Reflection	Apple	PAID	0	0	0	none	no payment from target to tester in the facts
+Reflection	China Mobile	PAID	0	0	0	none	no payment from target to tester in the facts
+Reflection	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+Reflection	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+Reflection	IBM	PAID	0	0	0	none	no payment from target to tester in the facts
+Reflection	JD.com	PAID	0	0	0	none	no payment from target to tester in the facts
+Reflection	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+Reflection	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+SpaceX	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+SpaceX	Apple	PAID	0	0	0	none	no payment from target to tester in the facts
+SpaceX	China Mobile	PAID	0	0	0	none	no payment from target to tester in the facts
+SpaceX	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+SpaceX	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+SpaceX	IBM	PAID	0	0	0	none	no payment from target to tester in the facts
+SpaceX	JD.com	PAID	0	0	0	none	no payment from target to tester in the facts
+SpaceX	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+SpaceX	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+StepFun	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+StepFun	Apple	PAID	0	0	0	none	no payment from target to tester in the facts
+StepFun	China Mobile	PAID	0	0	0	none	no payment from target to tester in the facts
+StepFun	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+StepFun	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+StepFun	IBM	PAID	0	0	0	none	no payment from target to tester in the facts
+StepFun	JD.com	PAID	0	0	0	none	no payment from target to tester in the facts
+StepFun	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+StepFun	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	Alibaba	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	Amazon	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	Anthropic	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	Apple	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	Baidu	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	ByteDance	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	China Mobile	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	Cohere	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	DeepSeek	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	Google	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	IBM	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	JD.com	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	Meta	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	Microsoft	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	MiniMax	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	Mistral	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	Moonshot	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	Nvidia	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	OpenAI	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	Reflection	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	SpaceX	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	StepFun	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	Tencent	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	Thinking Machines	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	Xiaomi	PAID	0	0	0	none	no payment from target to tester in the facts
+Subquadratic	Z.ai	PAID	0	0	0	none	no payment from target to tester in the facts
+Tencent	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+Tencent	Apple	PAID	0	0	0	none	no payment from target to tester in the facts
+Tencent	China Mobile	PAID	0	0	0	none	no payment from target to tester in the facts
+Tencent	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+Tencent	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+Tencent	IBM	PAID	0	0	0	none	no payment from target to tester in the facts
+Tencent	JD.com	PAID	1	1	2	n7-013,n7-014	five-year pact renewed 2025, paid by JD; new sum not printed
+Tencent	Meituan	PAID	0	0	1	n5-046	work inside WeChat; no payment shown
+Tencent	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+Tencent	Z.ai	PAID	0	0	1	n7-046,n7-048,n7-049,n7-051	Supplier E may be Tencent Cloud, not settled; Z.ai's costs are far under 1% of Tencent's revenue
+Thinking Machines	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+Thinking Machines	Apple	PAID	0	0	0	none	no payment from target to tester in the facts
+Thinking Machines	China Mobile	PAID	0	0	0	none	no payment from target to tester in the facts
+Thinking Machines	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+Thinking Machines	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+Thinking Machines	IBM	PAID	0	0	0	none	no payment from target to tester in the facts
+Thinking Machines	JD.com	PAID	0	0	0	none	no payment from target to tester in the facts
+Thinking Machines	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+Thinking Machines	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+Xiaomi	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+Xiaomi	Apple	PAID	0	0	0	none	no payment from target to tester in the facts
+Xiaomi	China Mobile	PAID	0	0	0	none	no payment from target to tester in the facts
+Xiaomi	China Telecom	PAID	0	0	0	none	no payment from target to tester in the facts
+Xiaomi	Huawei	PAID	0	0	0	none	no payment from target to tester in the facts
+Xiaomi	IBM	PAID	0	0	0	none	no payment from target to tester in the facts
+Xiaomi	JD.com	PAID	0	0	0	none	no payment from target to tester in the facts
+Xiaomi	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+Xiaomi	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+Z.ai	Ant Group	PAID	0	0	0	none	no payment from target to tester in the facts
+Z.ai	Apple	PAID	0	0	0	none	no payment from target to tester in the facts
+Z.ai	China Mobile	PAID	1	1	2	n7-058,n6-102	signed agreement on model services; no sum
+Z.ai	China Telecom	PAID	0	0	2	n6-082	GLM in China Telecom's token plans; no payment shown
+Z.ai	Huawei	PAID	0	0	2	n7-057,n4-041	Huawei Cloud sells GLM; revenue split intended, not signed
+Z.ai	IBM	PAID	0	0	0	none	no payment from target to tester in the facts
+Z.ai	JD.com	PAID	0	0	2	n7-016,n7-017,n7-055	JD Cloud sells GLM; no payment shown
+Z.ai	Meituan	PAID	0	0	0	none	no payment from target to tester in the facts
+Z.ai	Subquadratic	PAID	0	0	0	none	no payment from target to tester in the facts
+Alibaba	Ant Group	NEEDS	0	0	1	n5-008	payment service, outside the definition
+Alibaba	Apple	NEEDS	0	1	1	n2-044,n2-047	Apple Intelligence as a channel for Qwen in China
+Alibaba	China Mobile	NEEDS	0	0	1	n6-103	one more shop
+Alibaba	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Alibaba	Huawei	NEEDS	0	1	1	n4-036,n4-029,n4-030	reported buyer; trains on its own chips
+Alibaba	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Alibaba	JD.com	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Alibaba	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Alibaba	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Amazon	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Amazon	Apple	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Amazon	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Amazon	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Amazon	Huawei	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Amazon	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Amazon	JD.com	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Amazon	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Amazon	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Ant Group	Alibaba	NEEDS	2	2	3	n5-006,n5-007,n5-024,n5-031	cloud tenant at $2.8bn a year; share of its computing not known
+Ant Group	Amazon	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Ant Group	Anthropic	NEEDS	0	1	1	n5-088,n5-062	staff Claude accounts, being closed
+Ant Group	Apple	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Ant Group	Baidu	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Ant Group	ByteDance	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Ant Group	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Ant Group	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Ant Group	Cohere	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Ant Group	DeepSeek	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Ant Group	Google	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Ant Group	Huawei	NEEDS	0	1	1	n5-025	unnamed people, 2025; not named by Ant
+Ant Group	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Ant Group	JD.com	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Ant Group	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Ant Group	Meta	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Ant Group	Microsoft	NEEDS	1	1	1	n5-027	buys AI models through Azure
+Ant Group	MiniMax	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Ant Group	Mistral	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Ant Group	Moonshot	NEEDS	0	0	1	n5-032	uses a published design; no supply
+Ant Group	Nvidia	NEEDS	2	2	3	n5-020,n5-021,n5-022,n5-087	trained on Nvidia Hopper by own word; other makers' chips also used
+Ant Group	OpenAI	NEEDS	0	1	1	n5-029	GPT through Azure, by inference
+Ant Group	Reflection	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Ant Group	SpaceX	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Ant Group	StepFun	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Ant Group	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Ant Group	Tencent	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Ant Group	Thinking Machines	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Ant Group	Xiaomi	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Ant Group	Z.ai	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Anthropic	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Anthropic	Apple	NEEDS	1	2	3	n2-033	its filing says it depends in part on Apple's App Store; Google's store and the web also in use
+Anthropic	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Anthropic	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Anthropic	Huawei	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Anthropic	IBM	NEEDS	0	1	1	n3-013	IBM products carry Claude
+Anthropic	JD.com	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Anthropic	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Anthropic	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Apple	Alibaba	NEEDS	1	1	2	n2-044,n2-045,n2-048	Qwen handles part of Apple Intelligence in China
+Apple	Amazon	NEEDS	1	1	1	n2-025,n2-026	Amazon chips for search and similar services, statement of 2024
+Apple	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Apple	Anthropic	NEEDS	1	1	2	n2-028,n2-030,n2-032	Claude for internal tools by press report, Mythos partner, Xcode; alternatives in use
+Apple	Baidu	NEEDS	0	1	1	n2-049,n2-050	image search in China
+Apple	ByteDance	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Apple	China Mobile	NEEDS	0	0	1	n7-062	eSIM service, outside the definition
+Apple	China Telecom	NEEDS	0	0	1	n7-063	eSIM service, outside the definition
+Apple	Cohere	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Apple	DeepSeek	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Apple	Google	NEEDS	2	3	3	h5-107,n2-015,n2-016,n2-017,n2-018,h2-072	models built on Gemini, all known training on Google TPUs, top model run in Google's cloud; Apple and Nvidia chips also run models
+Apple	Huawei	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Apple	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Apple	JD.com	NEEDS	0	0	1	n7-029	JD sells Apple's goods; not a model shop
+Apple	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Apple	Meta	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Apple	Microsoft	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Apple	MiniMax	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Apple	Mistral	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Apple	Moonshot	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Apple	Nvidia	NEEDS	1	1	2	n2-021,n2-022,n2-024	strongest model runs on Nvidia chips rented from Google; not trained on them
+Apple	OpenAI	NEEDS	1	1	1	n2-034,n2-035,n2-032	ChatGPT optional in Siri and Xcode
+Apple	Reflection	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Apple	SpaceX	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Apple	StepFun	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Apple	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Apple	Tencent	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Apple	Thinking Machines	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Apple	Xiaomi	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Apple	Z.ai	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Baidu	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Baidu	Apple	NEEDS	0	0	1	n2-049,n2-050	channel for image search, not a model
+Baidu	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Baidu	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Baidu	Huawei	NEEDS	0	0	1	n4-038,n4-039	old order; no present use found
+Baidu	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Baidu	JD.com	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Baidu	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Baidu	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+ByteDance	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+ByteDance	Apple	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+ByteDance	China Mobile	NEEDS	0	0	1	n6-104	one more shop
+ByteDance	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+ByteDance	Huawei	NEEDS	1	2	2	n4-033,n4-034,n4-035	orders above $1bn, other makers in use
+ByteDance	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+ByteDance	JD.com	NEEDS	0	0	1	n7-041,n7-042	phone agent may shop on JD; not a supply of models
+ByteDance	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+ByteDance	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	Alibaba	NEEDS	0	1	1	n6-103	sells it in its model shop
+China Mobile	Amazon	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	Anthropic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	Apple	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	Baidu	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	ByteDance	NEEDS	0	1	1	n6-104	sells it in its model shop
+China Mobile	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	Cohere	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	DeepSeek	NEEDS	0	1	1	n6-100	sells it in its model shop
+China Mobile	Google	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	Huawei	NEEDS	1	2	3	n6-096,n6-097,n6-098	over $1bn of Ascend servers and runs its model on them; training chips unknown, second maker shown
+China Mobile	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	JD.com	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	Meta	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	Microsoft	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	MiniMax	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	Mistral	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	Moonshot	NEEDS	0	1	1	n6-101	sells it in its model shop
+China Mobile	Nvidia	NEEDS	0	0	0	n6-099	searched: none found
+China Mobile	OpenAI	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	Reflection	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	SpaceX	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	StepFun	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	Tencent	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	Thinking Machines	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	Xiaomi	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Mobile	Z.ai	NEEDS	1	1	1	n7-058,n6-102	signed cooperation and sale of GLM
+China Telecom	Alibaba	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	Amazon	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	Anthropic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	Apple	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	Baidu	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	ByteDance	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	Cohere	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	DeepSeek	NEEDS	0	1	1	n6-083	resells DeepSeek in its token plans
+China Telecom	Google	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	Huawei	NEEDS	2	3	3	n6-078,n6-079,n6-080,n6-081	all known training on Ascend by own report; model adapted to eight makers for running
+China Telecom	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	JD.com	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	Meta	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	Microsoft	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	MiniMax	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	Mistral	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	Moonshot	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	Nvidia	NEEDS	0	0	0	n6-080	searched: none found
+China Telecom	OpenAI	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	Reflection	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	SpaceX	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	StepFun	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	Tencent	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	Thinking Machines	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	Xiaomi	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+China Telecom	Z.ai	NEEDS	0	1	1	n6-082	resells GLM in its token plans
+Cohere	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Cohere	Apple	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Cohere	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Cohere	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Cohere	Huawei	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Cohere	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Cohere	JD.com	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Cohere	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Cohere	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+DeepSeek	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+DeepSeek	Apple	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+DeepSeek	China Mobile	NEEDS	0	0	1	n6-100	one more shop for open weights
+DeepSeek	China Telecom	NEEDS	0	0	1	n6-083	one more shop for open weights
+DeepSeek	Huawei	NEEDS	1	2	2	n4-018,n4-019,n4-020,n4-021	trains and runs on Ascend, with Nvidia also in use
+DeepSeek	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+DeepSeek	JD.com	NEEDS	0	0	1	n7-018	one more shop for open weights
+DeepSeek	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+DeepSeek	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Google	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Google	Apple	NEEDS	1	1	2	n2-014,n2-013,h2-076	pays about $20bn a year for reach on Apple devices; search rather than models
+Google	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Google	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Google	Huawei	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Google	IBM	NEEDS	0	1	1	n3-024	IBM Consulting as a sales channel for Gemini
+Google	JD.com	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Google	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Google	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	Alibaba	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	Amazon	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	Anthropic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	Apple	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	Baidu	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	ByteDance	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	Cohere	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	DeepSeek	NEEDS	0	1	1	n4-042,n4-050,n4-051	sells it and builds derived models; open weights
+Huawei	Google	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	JD.com	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	Meta	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	Microsoft	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	MiniMax	NEEDS	0	1	1	n4-043	sells a MiniMax video model
+Huawei	Mistral	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	Moonshot	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	Nvidia	NEEDS	0	0	1	n4-015,n4-016,n4-017	Pangu trained on Huawei's own chips; one weak lead on a data center
+Huawei	OpenAI	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	Reflection	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	SpaceX	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	StepFun	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	Tencent	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	Thinking Machines	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	Xiaomi	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Huawei	Z.ai	NEEDS	0	1	1	n4-041,n4-049,n7-057	sells GLM beside Pangu; joint image model
+IBM	Alibaba	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+IBM	Amazon	NEEDS	1	1	1	n3-032,n3-026	AWS Marketplace sells Granite
+IBM	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+IBM	Anthropic	NEEDS	1	1	2	n3-013,n3-014,n3-016,n3-043	Claude in IBM Bob beside Mistral and Granite
+IBM	Apple	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+IBM	Baidu	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+IBM	ByteDance	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+IBM	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+IBM	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+IBM	Cohere	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+IBM	DeepSeek	NEEDS	0	0	1	n3-031	lists two small distilled models
+IBM	Google	NEEDS	1	1	1	n3-023,n3-021	Gemini in watsonx Orchestrate; alternatives in use
+IBM	Huawei	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+IBM	JD.com	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+IBM	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+IBM	Meta	NEEDS	0	1	1	n3-027	sells Llama on watsonx; free weights
+IBM	Microsoft	NEEDS	0	1	1	n3-025,n3-026,n3-033	consulting partner; Foundry lists Granite
+IBM	MiniMax	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+IBM	Mistral	NEEDS	1	1	1	n3-015,n3-028	Mistral models in IBM Bob and watsonx; alternatives in use
+IBM	Moonshot	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+IBM	Nvidia	NEEDS	2	2	3	n3-035,n3-036,n3-037,n3-038,n3-040,n3-041	all Granite training on Nvidia; IBM's own Spyre also runs Granite
+IBM	OpenAI	NEEDS	1	1	2	n3-019,n3-021,n3-022	OpenAI models in IBM Consulting and watsonx
+IBM	Reflection	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+IBM	SpaceX	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+IBM	StepFun	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+IBM	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+IBM	Tencent	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+IBM	Thinking Machines	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+IBM	Xiaomi	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+IBM	Z.ai	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+JD.com	Alibaba	NEEDS	0	0	1	n7-022	training answers from open Qwen
+JD.com	Amazon	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+JD.com	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+JD.com	Anthropic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+JD.com	Apple	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+JD.com	Baidu	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+JD.com	ByteDance	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+JD.com	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+JD.com	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+JD.com	Cohere	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+JD.com	DeepSeek	NEEDS	1	1	1	n7-018,n7-021	offers it and trained partly on its answers; open weights
+JD.com	Google	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+JD.com	Huawei	NEEDS	0	1	1	n7-028	pact on Kunpeng processors and cloud; no training on Ascend found
+JD.com	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+JD.com	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+JD.com	Meta	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+JD.com	Microsoft	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+JD.com	MiniMax	NEEDS	0	1	1	n7-019	offered in its office product
+JD.com	Mistral	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+JD.com	Moonshot	NEEDS	0	1	1	n7-020	offered in its office product
+JD.com	Nvidia	NEEDS	0	0	1	n7-024,n7-025	open data used; licence for chips, no purchase found
+JD.com	OpenAI	NEEDS	0	0	1	n7-023	training answers from the open GPT-OSS
+JD.com	Reflection	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+JD.com	SpaceX	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+JD.com	StepFun	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+JD.com	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+JD.com	Tencent	NEEDS	1	1	2	n7-013	its filing: five-year pact with cloud services and WeChat access; no sum
+JD.com	Thinking Machines	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+JD.com	Xiaomi	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+JD.com	Z.ai	NEEDS	0	1	1	n7-016,n7-017	sells GLM and offers it in its office product
+Meituan	Alibaba	NEEDS	0	0	1	n5-090	free listing on ModelScope
+Meituan	Amazon	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meituan	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meituan	Anthropic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meituan	Apple	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meituan	Baidu	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meituan	ByteDance	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meituan	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meituan	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meituan	Cohere	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meituan	DeepSeek	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meituan	Google	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meituan	Huawei	NEEDS	1	2	3	n5-040,n5-041,n5-042,n5-043,n5-044	trained wholly on chips that point to Ascend, maker unnamed; an older model ran on Nvidia
+Meituan	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meituan	JD.com	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meituan	Meta	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meituan	Microsoft	NEEDS	1	1	1	n5-028	buys AI models through Azure
+Meituan	MiniMax	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meituan	Mistral	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meituan	Moonshot	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meituan	Nvidia	NEEDS	0	1	1	n5-044,n5-042	older model served on H800; newer training has none
+Meituan	OpenAI	NEEDS	0	1	1	n5-030	GPT through Azure, by inference
+Meituan	Reflection	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meituan	SpaceX	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meituan	StepFun	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meituan	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meituan	Tencent	NEEDS	0	0	1	n5-046	WeChat as a channel for deliveries, not models
+Meituan	Thinking Machines	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meituan	Xiaomi	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meituan	Z.ai	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meta	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meta	Apple	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meta	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meta	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meta	Huawei	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meta	IBM	NEEDS	0	0	1	n3-027	IBM is a shop for a free model
+Meta	JD.com	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meta	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Meta	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Microsoft	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Microsoft	Apple	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Microsoft	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Microsoft	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Microsoft	Huawei	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Microsoft	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Microsoft	JD.com	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Microsoft	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Microsoft	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+MiniMax	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+MiniMax	Apple	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+MiniMax	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+MiniMax	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+MiniMax	Huawei	NEEDS	1	1	2	n4-027,n4-028	joint engineering, M4 runs on Ascend and on Alibaba's chip
+MiniMax	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+MiniMax	JD.com	NEEDS	0	0	1	n7-019	one more shop
+MiniMax	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+MiniMax	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Mistral	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Mistral	Apple	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Mistral	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Mistral	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Mistral	Huawei	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Mistral	IBM	NEEDS	0	1	1	n3-029,n3-028	IBM is a shop for Mistral
+Mistral	JD.com	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Mistral	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Mistral	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Moonshot	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Moonshot	Apple	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Moonshot	China Mobile	NEEDS	0	0	1	n6-101	one more shop for open weights
+Moonshot	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Moonshot	Huawei	NEEDS	1	1	1	n4-026	adapted for running, trial of 128 chips
+Moonshot	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Moonshot	JD.com	NEEDS	0	0	1	n7-020	one more shop
+Moonshot	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Moonshot	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Nvidia	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Nvidia	Apple	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Nvidia	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Nvidia	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Nvidia	Huawei	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Nvidia	IBM	NEEDS	0	1	1	n3-045	uses IBM storage; small
+Nvidia	JD.com	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Nvidia	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Nvidia	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+OpenAI	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+OpenAI	Apple	NEEDS	1	1	2	n2-040,n2-034,n2-037	App Store sales and place in Siri; the latter disappointed
+OpenAI	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+OpenAI	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+OpenAI	Huawei	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+OpenAI	IBM	NEEDS	0	1	1	n3-019	IBM Consulting as a sales channel
+OpenAI	JD.com	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+OpenAI	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+OpenAI	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Reflection	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Reflection	Apple	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Reflection	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Reflection	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Reflection	Huawei	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Reflection	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Reflection	JD.com	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Reflection	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Reflection	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+SpaceX	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+SpaceX	Apple	NEEDS	1	1	2	n2-043	its filing names removal from the App Store as a risk
+SpaceX	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+SpaceX	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+SpaceX	Huawei	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+SpaceX	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+SpaceX	JD.com	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+SpaceX	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+SpaceX	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+StepFun	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+StepFun	Apple	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+StepFun	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+StepFun	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+StepFun	Huawei	NEEDS	0	0	1	n4-031	only Huawei's word that its chips support the model
+StepFun	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+StepFun	JD.com	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+StepFun	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+StepFun	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	Alibaba	NEEDS	0	1	2	n1-014,n1-015,n1-016	press: first SubQ started from Qwen weights; unconfirmed for Savant
+Subquadratic	Amazon	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	Anthropic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	Apple	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	Baidu	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	ByteDance	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	Cohere	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	DeepSeek	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	Google	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	Huawei	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	JD.com	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	Meta	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	Microsoft	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	MiniMax	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	Mistral	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	Moonshot	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	Nvidia	NEEDS	2	3	3	n1-018,n1-019,n1-020,n1-017	only known computing contract is all Nvidia; no other maker found
+Subquadratic	OpenAI	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	Reflection	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	SpaceX	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	StepFun	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	Tencent	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	Thinking Machines	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	Xiaomi	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Subquadratic	Z.ai	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Tencent	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Tencent	Apple	NEEDS	0	0	1	n2-052	mini games sold on iPhones; not a model shop
+Tencent	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Tencent	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Tencent	Huawei	NEEDS	1	1	2	n4-032,n4-037	largest domestic chip supplier by one source; others in use
+Tencent	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Tencent	JD.com	NEEDS	0	0	1	n7-015	JD's shopping agent in Yuanbao; not a supply of models
+Tencent	Meituan	NEEDS	0	0	1	n5-046,n5-047	service link between assistants
+Tencent	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Thinking Machines	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Thinking Machines	Apple	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Thinking Machines	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Thinking Machines	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Thinking Machines	Huawei	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Thinking Machines	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Thinking Machines	JD.com	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Thinking Machines	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Thinking Machines	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Xiaomi	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Xiaomi	Apple	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Xiaomi	China Mobile	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Xiaomi	China Telecom	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Xiaomi	Huawei	NEEDS	0	0	0	n4-040	searched: none found
+Xiaomi	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Xiaomi	JD.com	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Xiaomi	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Xiaomi	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Z.ai	Alibaba	NEEDS	1	1	2	k3-018,n7-056,n7-050,n7-052	reported heavy user of Alibaba Cloud, which also sells GLM; suppliers are spread and unnamed
+Z.ai	Ant Group	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Z.ai	Apple	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Z.ai	China Mobile	NEEDS	0	1	1	n7-058,n6-102	sales channel under a signed agreement
+Z.ai	China Telecom	NEEDS	0	0	1	n6-082	one more shop for open weights
+Z.ai	Huawei	NEEDS	1	2	3	n4-023,n4-024,n4-025	report: GLM-5 trained only on Ascend; own page confirms it for an image model only; seven makers for running
+Z.ai	IBM	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Z.ai	JD.com	NEEDS	0	0	1	n7-016	one more shop for open weights
+Z.ai	Meituan	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Z.ai	Subquadratic	NEEDS	0	0	0	none	no supply, cloud, model or shop tie in the facts
+Z.ai	Tencent	NEEDS	0	0	1	n7-046,n7-048,n7-049	Supplier E may be Tencent Cloud, not settled; it was 8.2% of purchases
+Alibaba	Ant Group	OWN	3	3	3	n5-005	Alibaba holds 33% of Ant
+Alibaba	Apple	OWN	0	0	0	none	no share either way in the facts
+Alibaba	China Mobile	OWN	0	0	0	none	no share either way in the facts
+Alibaba	China Telecom	OWN	0	0	0	none	no share either way in the facts
+Alibaba	Huawei	OWN	0	0	0	none	no share either way in the facts
+Alibaba	IBM	OWN	0	0	0	none	no share either way in the facts
+Alibaba	JD.com	OWN	0	0	0	none	no share either way in the facts
+Alibaba	Meituan	OWN	0	0	1	n5-091	1.48% is an old blog figure; no present holding found
+Alibaba	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+Amazon	Ant Group	OWN	0	0	0	none	no share either way in the facts
+Amazon	Apple	OWN	0	0	0	none	no share either way in the facts
+Amazon	China Mobile	OWN	0	0	0	none	no share either way in the facts
+Amazon	China Telecom	OWN	0	0	0	none	no share either way in the facts
+Amazon	Huawei	OWN	0	0	0	none	no share either way in the facts
+Amazon	IBM	OWN	0	0	0	none	no share either way in the facts
+Amazon	JD.com	OWN	0	0	0	none	no share either way in the facts
+Amazon	Meituan	OWN	0	0	0	none	no share either way in the facts
+Amazon	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+Ant Group	Anthropic	OWN	0	0	0	none	no share either way in the facts
+Ant Group	Apple	OWN	0	0	0	none	no share either way in the facts
+Ant Group	Baidu	OWN	0	0	0	none	no share either way in the facts
+Ant Group	ByteDance	OWN	0	0	0	none	no share either way in the facts
+Ant Group	China Mobile	OWN	0	0	0	none	no share either way in the facts
+Ant Group	China Telecom	OWN	0	0	0	none	no share either way in the facts
+Ant Group	Cohere	OWN	0	0	0	none	no share either way in the facts
+Ant Group	DeepSeek	OWN	0	0	0	n5-016	searched: none found
+Ant Group	Google	OWN	0	0	0	none	no share either way in the facts
+Ant Group	Huawei	OWN	0	0	0	none	no share either way in the facts
+Ant Group	IBM	OWN	0	0	0	none	no share either way in the facts
+Ant Group	JD.com	OWN	0	0	0	none	no share either way in the facts
+Ant Group	Meituan	OWN	0	0	0	none	no share either way in the facts
+Ant Group	Meta	OWN	0	0	0	none	no share either way in the facts
+Ant Group	Microsoft	OWN	0	0	0	none	no share either way in the facts
+Ant Group	MiniMax	OWN	0	0	0	n5-017	not in the MiniMax prospectus
+Ant Group	Mistral	OWN	0	0	0	none	no share either way in the facts
+Ant Group	Moonshot	OWN	0	0	0	n5-016	searched: none found
+Ant Group	Nvidia	OWN	0	0	0	none	no share either way in the facts
+Ant Group	OpenAI	OWN	0	0	0	none	no share either way in the facts
+Ant Group	Reflection	OWN	0	0	0	none	no share either way in the facts
+Ant Group	SpaceX	OWN	0	0	0	none	no share either way in the facts
+Ant Group	StepFun	OWN	0	0	0	n5-016	searched: none found
+Ant Group	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+Ant Group	Tencent	OWN	0	0	0	none	no share either way in the facts
+Ant Group	Thinking Machines	OWN	0	0	0	none	no share either way in the facts
+Ant Group	Xiaomi	OWN	0	0	0	none	no share either way in the facts
+Ant Group	Z.ai	OWN	2	2	2	n5-009,k3-003	Ant holds 3.61% of Z.ai
+Anthropic	Apple	OWN	0	0	0	none	no share either way in the facts
+Anthropic	China Mobile	OWN	0	0	0	none	no share either way in the facts
+Anthropic	China Telecom	OWN	0	0	0	none	no share either way in the facts
+Anthropic	Huawei	OWN	0	0	0	none	no share either way in the facts
+Anthropic	IBM	OWN	0	0	0	none	no share either way in the facts
+Anthropic	JD.com	OWN	0	0	0	none	no share either way in the facts
+Anthropic	Meituan	OWN	0	0	0	none	no share either way in the facts
+Anthropic	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+Apple	Baidu	OWN	0	0	0	none	no share either way in the facts
+Apple	ByteDance	OWN	0	0	0	none	no share either way in the facts
+Apple	China Mobile	OWN	0	0	0	none	no share either way in the facts
+Apple	China Telecom	OWN	0	0	0	none	no share either way in the facts
+Apple	Cohere	OWN	0	0	0	none	no share either way in the facts
+Apple	DeepSeek	OWN	0	0	0	none	no share either way in the facts
+Apple	Google	OWN	0	0	0	none	no share either way in the facts
+Apple	Huawei	OWN	0	0	0	none	no share either way in the facts
+Apple	IBM	OWN	0	0	0	none	no share either way in the facts
+Apple	JD.com	OWN	0	0	0	none	no share either way in the facts
+Apple	Meituan	OWN	0	0	0	none	no share either way in the facts
+Apple	Meta	OWN	0	0	0	none	no share either way in the facts
+Apple	Microsoft	OWN	0	0	0	none	no share either way in the facts
+Apple	MiniMax	OWN	0	0	0	none	no share either way in the facts
+Apple	Mistral	OWN	0	0	0	none	no share either way in the facts
+Apple	Moonshot	OWN	0	0	0	none	no share either way in the facts
+Apple	Nvidia	OWN	0	0	0	none	no share either way in the facts
+Apple	OpenAI	OWN	0	0	0	none	no share either way in the facts
+Apple	Reflection	OWN	0	0	0	none	no share either way in the facts
+Apple	SpaceX	OWN	0	0	0	none	no share either way in the facts
+Apple	StepFun	OWN	0	0	0	none	no share either way in the facts
+Apple	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+Apple	Tencent	OWN	0	0	0	none	no share either way in the facts
+Apple	Thinking Machines	OWN	0	0	0	none	no share either way in the facts
+Apple	Xiaomi	OWN	0	0	0	none	no share either way in the facts
+Apple	Z.ai	OWN	0	0	0	none	no share either way in the facts
+Baidu	China Mobile	OWN	0	0	0	none	no share either way in the facts
+Baidu	China Telecom	OWN	0	0	0	none	no share either way in the facts
+Baidu	Huawei	OWN	0	0	0	none	no share either way in the facts
+Baidu	IBM	OWN	0	0	0	none	no share either way in the facts
+Baidu	JD.com	OWN	0	0	0	none	no share either way in the facts
+Baidu	Meituan	OWN	0	0	0	none	no share either way in the facts
+Baidu	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+ByteDance	China Mobile	OWN	0	0	0	none	no share either way in the facts
+ByteDance	China Telecom	OWN	0	0	0	none	no share either way in the facts
+ByteDance	Huawei	OWN	0	0	0	none	no share either way in the facts
+ByteDance	IBM	OWN	0	0	0	none	no share either way in the facts
+ByteDance	JD.com	OWN	0	0	0	none	no share either way in the facts
+ByteDance	Meituan	OWN	0	0	0	none	no share either way in the facts
+ByteDance	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+China Mobile	China Telecom	OWN	0	0	0	none	no share either way in the facts
+China Mobile	Cohere	OWN	0	0	0	none	no share either way in the facts
+China Mobile	DeepSeek	OWN	1	2	2	n6-093,n6-094	1.32%, computed through its investment arm and a vehicle
+China Mobile	Google	OWN	0	0	0	none	no share either way in the facts
+China Mobile	Huawei	OWN	0	0	0	none	no share either way in the facts
+China Mobile	IBM	OWN	0	0	0	none	no share either way in the facts
+China Mobile	JD.com	OWN	0	0	0	none	no share either way in the facts
+China Mobile	Meituan	OWN	0	0	0	none	no share either way in the facts
+China Mobile	Meta	OWN	0	0	0	none	no share either way in the facts
+China Mobile	Microsoft	OWN	0	0	0	none	no share either way in the facts
+China Mobile	MiniMax	OWN	0	0	0	none	no share either way in the facts
+China Mobile	Mistral	OWN	0	0	0	none	no share either way in the facts
+China Mobile	Moonshot	OWN	0	0	0	none	no share either way in the facts
+China Mobile	Nvidia	OWN	0	0	0	none	no share either way in the facts
+China Mobile	OpenAI	OWN	0	0	0	none	no share either way in the facts
+China Mobile	Reflection	OWN	0	0	0	none	no share either way in the facts
+China Mobile	SpaceX	OWN	0	0	0	none	no share either way in the facts
+China Mobile	StepFun	OWN	0	0	0	none	no share either way in the facts
+China Mobile	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+China Mobile	Tencent	OWN	0	0	0	none	no share either way in the facts
+China Mobile	Thinking Machines	OWN	0	0	0	none	no share either way in the facts
+China Mobile	Xiaomi	OWN	0	0	0	none	no share either way in the facts
+China Mobile	Z.ai	OWN	0	0	0	none	no share either way in the facts
+China Telecom	Cohere	OWN	0	0	0	none	no share either way in the facts
+China Telecom	DeepSeek	OWN	0	1	1	n6-076	0.50%, computed through the investment vehicle, no vote
+China Telecom	Google	OWN	0	0	0	none	no share either way in the facts
+China Telecom	Huawei	OWN	0	0	0	none	no share either way in the facts
+China Telecom	IBM	OWN	0	0	0	none	no share either way in the facts
+China Telecom	JD.com	OWN	0	0	0	none	no share either way in the facts
+China Telecom	Meituan	OWN	0	0	0	none	no share either way in the facts
+China Telecom	Meta	OWN	0	0	0	none	no share either way in the facts
+China Telecom	Microsoft	OWN	0	0	0	none	no share either way in the facts
+China Telecom	MiniMax	OWN	0	0	0	none	no share either way in the facts
+China Telecom	Mistral	OWN	0	0	0	none	no share either way in the facts
+China Telecom	Moonshot	OWN	0	0	0	none	no share either way in the facts
+China Telecom	Nvidia	OWN	0	0	0	none	no share either way in the facts
+China Telecom	OpenAI	OWN	0	0	0	none	no share either way in the facts
+China Telecom	Reflection	OWN	0	0	0	none	no share either way in the facts
+China Telecom	SpaceX	OWN	0	0	0	none	no share either way in the facts
+China Telecom	StepFun	OWN	0	0	0	none	no share either way in the facts
+China Telecom	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+China Telecom	Tencent	OWN	0	0	0	none	no share either way in the facts
+China Telecom	Thinking Machines	OWN	0	0	0	none	no share either way in the facts
+China Telecom	Xiaomi	OWN	0	0	0	none	no share either way in the facts
+China Telecom	Z.ai	OWN	0	0	0	none	no share either way in the facts
+Cohere	Huawei	OWN	0	0	0	none	no share either way in the facts
+Cohere	IBM	OWN	0	0	0	none	no share either way in the facts
+Cohere	JD.com	OWN	0	0	0	none	no share either way in the facts
+Cohere	Meituan	OWN	0	0	0	none	no share either way in the facts
+Cohere	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+DeepSeek	Huawei	OWN	0	0	0	n4-013,n4-014	not among the investors named
+DeepSeek	IBM	OWN	0	0	0	none	no share either way in the facts
+DeepSeek	JD.com	OWN	1	1	1	n7-010,n7-011	about 0.75%, derived from sum and valuation
+DeepSeek	Meituan	OWN	0	0	0	n5-018	searched: none found
+DeepSeek	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+Google	Huawei	OWN	0	0	0	none	no share either way in the facts
+Google	IBM	OWN	0	0	0	none	no share either way in the facts
+Google	JD.com	OWN	0	0	0	none	no share either way in the facts
+Google	Meituan	OWN	0	0	0	none	no share either way in the facts
+Google	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+Huawei	IBM	OWN	0	0	0	none	no share either way in the facts
+Huawei	JD.com	OWN	0	0	0	none	no share either way in the facts
+Huawei	Meituan	OWN	0	0	0	none	no share either way in the facts
+Huawei	Meta	OWN	0	0	0	none	no share either way in the facts
+Huawei	Microsoft	OWN	0	0	0	none	no share either way in the facts
+Huawei	MiniMax	OWN	0	0	0	none	no share either way in the facts
+Huawei	Mistral	OWN	0	0	0	none	no share either way in the facts
+Huawei	Moonshot	OWN	0	0	0	none	no share either way in the facts
+Huawei	Nvidia	OWN	0	0	0	none	no share either way in the facts
+Huawei	OpenAI	OWN	0	0	0	none	no share either way in the facts
+Huawei	Reflection	OWN	0	0	0	none	no share either way in the facts
+Huawei	SpaceX	OWN	0	0	0	none	no share either way in the facts
+Huawei	StepFun	OWN	0	0	0	none	no share either way in the facts
+Huawei	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+Huawei	Tencent	OWN	0	0	0	none	no share either way in the facts
+Huawei	Thinking Machines	OWN	0	0	0	none	no share either way in the facts
+Huawei	Xiaomi	OWN	0	0	0	none	no share either way in the facts
+Huawei	Z.ai	OWN	0	0	0	none	no share either way in the facts
+IBM	JD.com	OWN	0	0	0	none	no share either way in the facts
+IBM	Meituan	OWN	0	0	0	none	no share either way in the facts
+IBM	Meta	OWN	0	0	0	none	no share either way in the facts
+IBM	Microsoft	OWN	0	0	0	none	no share either way in the facts
+IBM	MiniMax	OWN	0	0	0	none	no share either way in the facts
+IBM	Mistral	OWN	1	2	3	n3-008,n3-009,n3-010	active IBM Ventures holding, size undisclosed, default; cost ceiling makes 3 unlikely
+IBM	Moonshot	OWN	0	0	0	none	no share either way in the facts
+IBM	Nvidia	OWN	0	0	0	n3-012	searched Nvidia's holdings table: none
+IBM	OpenAI	OWN	0	0	0	none	no share either way in the facts
+IBM	Reflection	OWN	0	0	0	none	no share either way in the facts
+IBM	SpaceX	OWN	0	0	0	none	no share either way in the facts
+IBM	StepFun	OWN	0	0	0	none	no share either way in the facts
+IBM	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+IBM	Tencent	OWN	0	0	0	none	no share either way in the facts
+IBM	Thinking Machines	OWN	0	0	0	none	no share either way in the facts
+IBM	Xiaomi	OWN	0	0	0	none	no share either way in the facts
+IBM	Z.ai	OWN	0	0	0	none	no share either way in the facts
+JD.com	Meituan	OWN	0	0	0	none	no share either way in the facts
+JD.com	Meta	OWN	0	0	0	none	no share either way in the facts
+JD.com	Microsoft	OWN	0	0	0	none	no share either way in the facts
+JD.com	MiniMax	OWN	0	0	0	n7-012	searched: none found
+JD.com	Mistral	OWN	0	0	0	none	no share either way in the facts
+JD.com	Moonshot	OWN	0	0	0	n7-012	searched: none found
+JD.com	Nvidia	OWN	0	0	0	none	no share either way in the facts
+JD.com	OpenAI	OWN	0	0	0	none	no share either way in the facts
+JD.com	Reflection	OWN	0	0	0	none	no share either way in the facts
+JD.com	SpaceX	OWN	0	0	0	none	no share either way in the facts
+JD.com	StepFun	OWN	0	0	0	n7-012	searched: none found
+JD.com	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+JD.com	Tencent	OWN	0	0	1	n7-009,n5-019	below 5% in 2022; chairman says it has exited
+JD.com	Thinking Machines	OWN	0	0	0	none	no share either way in the facts
+JD.com	Xiaomi	OWN	0	0	0	none	no share either way in the facts
+JD.com	Z.ai	OWN	0	0	0	n7-012	searched: none found
+Meituan	Meta	OWN	0	0	0	none	no share either way in the facts
+Meituan	Microsoft	OWN	0	0	0	none	no share either way in the facts
+Meituan	MiniMax	OWN	0	0	0	n5-018,n5-017	searched: none found
+Meituan	Mistral	OWN	0	0	0	none	no share either way in the facts
+Meituan	Moonshot	OWN	1	2	3	n5-013,n5-014,n5-015	lead investor through its own fund Long-Z; size undisclosed, default
+Meituan	Nvidia	OWN	0	0	0	none	no share either way in the facts
+Meituan	OpenAI	OWN	0	0	0	none	no share either way in the facts
+Meituan	Reflection	OWN	0	0	0	none	no share either way in the facts
+Meituan	SpaceX	OWN	0	0	0	none	no share either way in the facts
+Meituan	StepFun	OWN	0	0	0	n5-018	searched: none found
+Meituan	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+Meituan	Tencent	OWN	0	0	1	n5-019	Tencent's chairman says it has exited
+Meituan	Thinking Machines	OWN	0	0	0	none	no share either way in the facts
+Meituan	Xiaomi	OWN	0	0	0	none	no share either way in the facts
+Meituan	Z.ai	OWN	2	2	2	n5-010,n5-011,n5-012	Meituan holds 3.53% of Z.ai; may sell after lock-up
+Meta	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+Microsoft	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+MiniMax	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+Mistral	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+Moonshot	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+Nvidia	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+OpenAI	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+Reflection	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+SpaceX	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+StepFun	Subquadratic	OWN	0	0	0	none	no share either way in the facts
+Subquadratic	Tencent	OWN	0	0	0	none	no share either way in the facts
+Subquadratic	Thinking Machines	OWN	0	0	0	none	no share either way in the facts
+Subquadratic	Xiaomi	OWN	0	0	0	none	no share either way in the facts
+Subquadratic	Z.ai	OWN	0	0	0	none	no share either way in the facts
+Alibaba	Ant Group	RIVAL	2	2	3	n5-054	assistants overlap closely by press account
+Alibaba	Apple	RIVAL	1	2	2	n2-061,n2-045	compared in Apple's report, assistants in China, yet partners
+Alibaba	China Mobile	RIVAL	2	2	2	none	both sell general models or assistants on the same market
+Alibaba	China Telecom	RIVAL	2	2	2	none	both sell general models or assistants on the same market
+Alibaba	Huawei	RIVAL	2	2	3	n4-064,n4-067	rival AI clouds in China, both selling their own models, compared in Huawei's report
+Alibaba	IBM	RIVAL	1	2	2	n3-056	Qwen named as comparison for Granite
+Alibaba	JD.com	RIVAL	2	2	3	n7-032,n7-033	named in the filing for shopping only, compared in JD's model table
+Alibaba	Meituan	RIVAL	2	2	3	none	both sell general models or assistants on the same market
+Alibaba	Subquadratic	RIVAL	2	2	3	none	both sell general models or assistants on the same market
+Amazon	Ant Group	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Amazon	Apple	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Amazon	China Mobile	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Amazon	China Telecom	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Amazon	Huawei	RIVAL	1	1	2	none	neighbouring markets: both make general models, customers mostly differ
+Amazon	IBM	RIVAL	2	2	3	n3-053	named as principal competitor in software in IBM's filing, not in AI models
+Amazon	JD.com	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Amazon	Meituan	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Amazon	Subquadratic	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Ant Group	Anthropic	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Ant Group	Apple	RIVAL	1	1	2	none	neighbouring markets: both make general models, customers mostly differ
+Ant Group	Baidu	RIVAL	2	2	2	none	both sell general models or assistants on the same market
+Ant Group	ByteDance	RIVAL	2	2	2	none	both sell general models or assistants on the same market
+Ant Group	China Mobile	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Ant Group	China Telecom	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Ant Group	Cohere	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Ant Group	DeepSeek	RIVAL	2	2	2	none	both sell general models or assistants on the same market
+Ant Group	Google	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Ant Group	Huawei	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Ant Group	IBM	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Ant Group	JD.com	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Ant Group	Meituan	RIVAL	2	2	2	none	both sell general models or assistants on the same market
+Ant Group	Meta	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Ant Group	Microsoft	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Ant Group	MiniMax	RIVAL	2	2	2	none	both sell general models or assistants on the same market
+Ant Group	Mistral	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Ant Group	Moonshot	RIVAL	2	2	2	none	both sell general models or assistants on the same market
+Ant Group	Nvidia	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Ant Group	OpenAI	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Ant Group	Reflection	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Ant Group	SpaceX	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Ant Group	StepFun	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Ant Group	Subquadratic	RIVAL	1	1	2	none	neighbouring markets: both make general models, customers mostly differ
+Ant Group	Tencent	RIVAL	2	2	2	none	both sell general models or assistants on the same market
+Ant Group	Thinking Machines	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Ant Group	Xiaomi	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Ant Group	Z.ai	RIVAL	2	2	3	n5-055	head-to-head on Ant's launch card
+Anthropic	Apple	RIVAL	1	2	2	n2-057	both offer assistants on the same devices, not named as rivals in the filing
+Anthropic	China Mobile	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Anthropic	China Telecom	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Anthropic	Huawei	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Anthropic	IBM	RIVAL	1	2	2	n3-063,n3-057,n3-061	clash over code modernisation, yet partners
+Anthropic	JD.com	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Anthropic	Meituan	RIVAL	1	2	2	n5-057	named in Meituan's launch table, markets mostly apart
+Anthropic	Subquadratic	RIVAL	2	3	3	n1-026,n1-031	named in its launch table, both sell strong general models by API
+Apple	Baidu	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Apple	ByteDance	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Apple	China Mobile	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Apple	China Telecom	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Apple	Cohere	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Apple	DeepSeek	RIVAL	1	1	2	none	neighbouring markets: both make general models, customers mostly differ
+Apple	Google	RIVAL	2	2	3	n2-058,h2-072	rival assistants and phones, yet Apple builds on Gemini
+Apple	Huawei	RIVAL	2	2	3	none	rival phones with their own assistants
+Apple	IBM	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Apple	JD.com	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Apple	Meituan	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Apple	Meta	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Apple	Microsoft	RIVAL	1	2	2	n2-059	assistants and computers, not named in the newest filing
+Apple	MiniMax	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Apple	Mistral	RIVAL	1	1	2	none	neighbouring markets: both make general models, customers mostly differ
+Apple	Moonshot	RIVAL	1	1	2	none	neighbouring markets: both make general models, customers mostly differ
+Apple	Nvidia	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Apple	OpenAI	RIVAL	2	2	3	n2-060,n2-034	rival assistants on the same phones, yet ChatGPT sits inside Siri
+Apple	Reflection	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Apple	SpaceX	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Apple	StepFun	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Apple	Subquadratic	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Apple	Tencent	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Apple	Thinking Machines	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Apple	Xiaomi	RIVAL	2	2	3	none	rival phones with their own assistants
+Apple	Z.ai	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Baidu	China Mobile	RIVAL	2	2	2	none	both sell general models or assistants on the same market
+Baidu	China Telecom	RIVAL	2	2	2	none	both sell general models or assistants on the same market
+Baidu	Huawei	RIVAL	2	2	3	n4-067	rival AI clouds in China, both selling their own models
+Baidu	IBM	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Baidu	JD.com	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Baidu	Meituan	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Baidu	Subquadratic	RIVAL	1	1	2	none	neighbouring markets: both make general models, customers mostly differ
+ByteDance	China Mobile	RIVAL	2	2	2	none	both sell general models or assistants on the same market
+ByteDance	China Telecom	RIVAL	2	2	2	none	both sell general models or assistants on the same market
+ByteDance	Huawei	RIVAL	2	2	3	n4-067	rival AI clouds in China, both selling their own models
+ByteDance	IBM	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+ByteDance	JD.com	RIVAL	2	2	2	n7-035	press sets their assistants against each other
+ByteDance	Meituan	RIVAL	2	2	2	none	both sell general models or assistants on the same market
+ByteDance	Subquadratic	RIVAL	1	1	2	none	neighbouring markets: both make general models, customers mostly differ
+China Mobile	China Telecom	RIVAL	2	2	3	none	both sell general models or assistants on the same market
+China Mobile	Cohere	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Mobile	DeepSeek	RIVAL	2	2	2	n6-107	a newsletter sets them against each other, same market
+China Mobile	Google	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Mobile	Huawei	RIVAL	2	2	2	none	both sell general models or assistants on the same market
+China Mobile	IBM	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Mobile	JD.com	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+China Mobile	Meituan	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+China Mobile	Meta	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Mobile	Microsoft	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Mobile	MiniMax	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+China Mobile	Mistral	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Mobile	Moonshot	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+China Mobile	Nvidia	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Mobile	OpenAI	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Mobile	Reflection	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Mobile	SpaceX	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Mobile	StepFun	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+China Mobile	Subquadratic	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Mobile	Tencent	RIVAL	2	2	2	none	both sell general models or assistants on the same market
+China Mobile	Thinking Machines	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Mobile	Xiaomi	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+China Mobile	Z.ai	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+China Telecom	Cohere	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Telecom	DeepSeek	RIVAL	2	2	3	n6-086	compared in its model card, same market
+China Telecom	Google	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Telecom	Huawei	RIVAL	2	2	2	none	both sell general models or assistants on the same market
+China Telecom	IBM	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Telecom	JD.com	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+China Telecom	Meituan	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+China Telecom	Meta	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Telecom	Microsoft	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Telecom	MiniMax	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+China Telecom	Mistral	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Telecom	Moonshot	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+China Telecom	Nvidia	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Telecom	OpenAI	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Telecom	Reflection	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Telecom	SpaceX	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Telecom	StepFun	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+China Telecom	Subquadratic	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Telecom	Tencent	RIVAL	2	2	2	none	both sell general models or assistants on the same market
+China Telecom	Thinking Machines	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+China Telecom	Xiaomi	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+China Telecom	Z.ai	RIVAL	2	2	3	n6-087	compared in its model card, same market
+Cohere	Huawei	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Cohere	IBM	RIVAL	2	2	3	none	both sell general models or assistants on the same market
+Cohere	JD.com	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Cohere	Meituan	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Cohere	Subquadratic	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+DeepSeek	Huawei	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+DeepSeek	IBM	RIVAL	1	1	2	none	neighbouring markets: both make general models, customers mostly differ
+DeepSeek	JD.com	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+DeepSeek	Meituan	RIVAL	2	2	3	n5-060	named in Meituan's launch table, same market
+DeepSeek	Subquadratic	RIVAL	2	3	3	n1-029	named in its launch table, both sell strong general models by API
+Google	Huawei	RIVAL	1	1	2	n4-066	Gemma in an old benchmark, markets mostly apart
+Google	IBM	RIVAL	2	2	3	n3-052,n3-055	named as principal competitor in software in IBM's filing, not in AI models
+Google	JD.com	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Google	Meituan	RIVAL	1	2	2	n5-061	named in Meituan's launch table, markets mostly apart
+Google	Subquadratic	RIVAL	2	3	3	n1-028	named in its launch table, both sell strong general models by API
+Huawei	IBM	RIVAL	1	1	2	none	neighbouring markets: both make general models, customers mostly differ
+Huawei	JD.com	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Huawei	Meituan	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Huawei	Meta	RIVAL	1	1	1	n4-066	Llama in an old benchmark, markets mostly apart
+Huawei	Microsoft	RIVAL	1	1	2	none	neighbouring markets: both make general models, customers mostly differ
+Huawei	MiniMax	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Huawei	Mistral	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Huawei	Moonshot	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Huawei	Nvidia	RIVAL	2	2	3	n4-062,n4-063	named competitor in AI chips in Nvidia's filing, not in models
+Huawei	OpenAI	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Huawei	Reflection	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Huawei	SpaceX	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Huawei	StepFun	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Huawei	Subquadratic	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Huawei	Tencent	RIVAL	2	2	3	n4-067	rival AI clouds in China, both selling their own models
+Huawei	Thinking Machines	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Huawei	Xiaomi	RIVAL	2	2	3	none	rival phones, cars and assistants
+Huawei	Z.ai	RIVAL	2	2	3	n4-065	compared in Huawei's report, both sell models in China
+IBM	JD.com	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+IBM	Meituan	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+IBM	Meta	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+IBM	Microsoft	RIVAL	2	2	3	n3-054,n3-058	named as principal competitor in software in IBM's filing, not in AI models
+IBM	MiniMax	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+IBM	Mistral	RIVAL	2	2	3	none	both sell general models or assistants on the same market
+IBM	Moonshot	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+IBM	Nvidia	RIVAL	1	2	2	n3-060,n3-082	both offer open models to companies, not named in the filing
+IBM	OpenAI	RIVAL	1	2	2	n3-061,n3-062	both sell AI to companies, yet partners
+IBM	Reflection	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+IBM	SpaceX	RIVAL	1	1	2	n3-059	IBM not in its prospectus, customers mostly differ
+IBM	StepFun	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+IBM	Subquadratic	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+IBM	Tencent	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+IBM	Thinking Machines	RIVAL	1	1	2	none	neighbouring markets: both make general models, customers mostly differ
+IBM	Xiaomi	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+IBM	Z.ai	RIVAL	1	1	2	none	neighbouring markets: both make general models, customers mostly differ
+JD.com	Meituan	RIVAL	2	2	2	n7-035	press sets their assistants against each other
+JD.com	Meta	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+JD.com	Microsoft	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+JD.com	MiniMax	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+JD.com	Mistral	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+JD.com	Moonshot	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+JD.com	Nvidia	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+JD.com	OpenAI	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+JD.com	Reflection	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+JD.com	SpaceX	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+JD.com	StepFun	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+JD.com	Subquadratic	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+JD.com	Tencent	RIVAL	2	2	2	n7-035	press sets their assistants against each other
+JD.com	Thinking Machines	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+JD.com	Xiaomi	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+JD.com	Z.ai	RIVAL	2	2	2	n7-034	compared in JD's model table
+Meituan	Meta	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Meituan	Microsoft	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Meituan	MiniMax	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Meituan	Mistral	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Meituan	Moonshot	RIVAL	2	2	3	n5-059	named in Meituan's launch table, same market
+Meituan	Nvidia	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Meituan	OpenAI	RIVAL	1	2	2	n5-056	named in Meituan's launch table, markets mostly apart
+Meituan	Reflection	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Meituan	SpaceX	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Meituan	StepFun	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Meituan	Subquadratic	RIVAL	1	1	2	none	neighbouring markets: both make general models, customers mostly differ
+Meituan	Tencent	RIVAL	2	2	2	none	both sell general models or assistants on the same market
+Meituan	Thinking Machines	RIVAL	0	1	1	none	neighbouring markets: both make general models, customers mostly differ
+Meituan	Xiaomi	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Meituan	Z.ai	RIVAL	2	2	3	n5-058	named in Meituan's launch table, same market
+Meta	Subquadratic	RIVAL	2	2	3	none	both sell general models or assistants on the same market
+Microsoft	Subquadratic	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+MiniMax	Subquadratic	RIVAL	2	2	3	none	both sell general models or assistants on the same market
+Mistral	Subquadratic	RIVAL	2	2	3	none	both sell general models or assistants on the same market
+Moonshot	Subquadratic	RIVAL	2	3	3	n1-030	named in its launch table, both sell strong general models by API
+Nvidia	Subquadratic	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+OpenAI	Subquadratic	RIVAL	2	3	3	n1-027,n1-032	named in its launch table, both sell strong general models by API
+Reflection	Subquadratic	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+SpaceX	Subquadratic	RIVAL	2	2	3	none	both sell general models or assistants on the same market
+StepFun	Subquadratic	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Subquadratic	Tencent	RIVAL	1	1	2	none	neighbouring markets: both make general models, customers mostly differ
+Subquadratic	Thinking Machines	RIVAL	1	2	2	none	both sell general models or assistants on the same market
+Subquadratic	Xiaomi	RIVAL	1	1	2	none	neighbouring markets: both make general models, customers mostly differ
+Subquadratic	Z.ai	RIVAL	2	2	3	none	both sell general models or assistants on the same market
+Alibaba	Ant Group	FEUD	0	0	0	none	no quarrel in the facts
+Alibaba	Apple	FEUD	0	0	0	none	no quarrel in the facts
+Alibaba	China Mobile	FEUD	0	0	0	none	no quarrel in the facts
+Alibaba	China Telecom	FEUD	0	0	0	none	no quarrel in the facts
+Alibaba	Huawei	FEUD	0	0	1	n4-070,n4-071,n4-072	copying claim came from anonymous people, not Alibaba
+Alibaba	IBM	FEUD	0	0	0	none	no quarrel in the facts
+Alibaba	JD.com	FEUD	0	1	2	n7-036,n5-064,n5-065,n7-039	delivery price war; the lawsuit was decided in 2023, before the window
+Alibaba	Meituan	FEUD	0	1	2	n5-064,n5-065,n5-067,n5-068	long delivery price war, now easing; no accusation or new lawsuit found
+Alibaba	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+Amazon	Ant Group	FEUD	0	0	0	none	no quarrel in the facts
+Amazon	Apple	FEUD	0	0	0	none	no quarrel in the facts
+Amazon	China Mobile	FEUD	0	0	0	none	no quarrel in the facts
+Amazon	China Telecom	FEUD	0	0	0	none	no quarrel in the facts
+Amazon	Huawei	FEUD	0	0	0	n7-067	lawsuits ended in March 2024, before the window
+Amazon	IBM	FEUD	0	0	1	n3-066	chief doubts the sector's spending; the name is the reporter's
+Amazon	JD.com	FEUD	0	0	0	none	no quarrel in the facts
+Amazon	Meituan	FEUD	0	0	0	none	no quarrel in the facts
+Amazon	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	Anthropic	FEUD	0	0	2	n5-062,n5-088,n5-063	general closing of access for China-based users hit Ant's accounts; no accusation
+Ant Group	Apple	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	Baidu	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	ByteDance	FEUD	0	0	2	n5-069	Alipay refuses ByteDance's phone agent, as 151 apps do
+Ant Group	China Mobile	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	China Telecom	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	Cohere	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	DeepSeek	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	Google	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	Huawei	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	IBM	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	JD.com	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	Meituan	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	Meta	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	Microsoft	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	MiniMax	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	Mistral	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	Moonshot	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	Nvidia	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	OpenAI	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	Reflection	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	SpaceX	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	StepFun	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	Tencent	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	Thinking Machines	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	Xiaomi	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	Z.ai	FEUD	0	0	0	none	no quarrel in the facts
+Anthropic	Apple	FEUD	0	0	0	none	no quarrel in the facts
+Anthropic	China Mobile	FEUD	0	0	2	n5-062,n6-108	general bar on China-based users names no lab
+Anthropic	China Telecom	FEUD	0	0	2	n5-062,n6-088	general bar on China-based users names no lab
+Anthropic	Huawei	FEUD	0	0	2	n5-062,n4-074	general bar on China-based users names no lab
+Anthropic	IBM	FEUD	0	0	1	n3-063,n3-064	IBM blog answer on COBOL without the name
+Anthropic	JD.com	FEUD	0	0	2	n5-062	general bar on China-based users names no lab
+Anthropic	Meituan	FEUD	0	0	2	n5-063,n5-062	general bar on China-based users names no lab
+Anthropic	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+Apple	Baidu	FEUD	0	0	0	none	no quarrel in the facts
+Apple	ByteDance	FEUD	0	0	0	none	no quarrel in the facts
+Apple	China Mobile	FEUD	0	0	0	none	no quarrel in the facts
+Apple	China Telecom	FEUD	0	0	0	none	no quarrel in the facts
+Apple	Cohere	FEUD	0	0	0	none	no quarrel in the facts
+Apple	DeepSeek	FEUD	0	0	0	none	no quarrel in the facts
+Apple	Google	FEUD	0	0	0	none	no quarrel in the facts
+Apple	Huawei	FEUD	0	0	0	none	no quarrel in the facts
+Apple	IBM	FEUD	0	0	0	none	no quarrel in the facts
+Apple	JD.com	FEUD	0	0	0	none	no quarrel in the facts
+Apple	Meituan	FEUD	0	0	0	none	no quarrel in the facts
+Apple	Meta	FEUD	0	0	0	none	no quarrel in the facts
+Apple	Microsoft	FEUD	0	0	0	none	no quarrel in the facts
+Apple	MiniMax	FEUD	0	0	0	none	no quarrel in the facts
+Apple	Mistral	FEUD	0	0	0	none	no quarrel in the facts
+Apple	Moonshot	FEUD	0	0	0	none	no quarrel in the facts
+Apple	Nvidia	FEUD	0	0	0	none	no quarrel in the facts
+Apple	OpenAI	FEUD	3	3	3	h5-152,h5-153,h5-154,n2-062,n2-063	open lawsuit and counterclaims
+Apple	Reflection	FEUD	0	0	0	none	no quarrel in the facts
+Apple	SpaceX	FEUD	1	3	3	h2-091,h5-151,n2-065,n2-066	lawsuit of Aug. 2025, settled Sept. 2026; Apple also threatened to remove Grok
+Apple	StepFun	FEUD	0	0	0	none	no quarrel in the facts
+Apple	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+Apple	Tencent	FEUD	0	0	0	none	no quarrel in the facts
+Apple	Thinking Machines	FEUD	0	0	0	none	no quarrel in the facts
+Apple	Xiaomi	FEUD	0	0	0	none	no quarrel in the facts
+Apple	Z.ai	FEUD	0	0	0	none	no quarrel in the facts
+Baidu	China Mobile	FEUD	0	0	0	none	no quarrel in the facts
+Baidu	China Telecom	FEUD	0	0	0	none	no quarrel in the facts
+Baidu	Huawei	FEUD	0	0	0	none	no quarrel in the facts
+Baidu	IBM	FEUD	0	0	0	none	no quarrel in the facts
+Baidu	JD.com	FEUD	0	0	0	none	no quarrel in the facts
+Baidu	Meituan	FEUD	0	0	0	none	no quarrel in the facts
+Baidu	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+ByteDance	China Mobile	FEUD	0	0	0	none	no quarrel in the facts
+ByteDance	China Telecom	FEUD	0	0	0	none	no quarrel in the facts
+ByteDance	Huawei	FEUD	0	0	0	none	no quarrel in the facts
+ByteDance	IBM	FEUD	0	0	0	none	no quarrel in the facts
+ByteDance	JD.com	FEUD	1	3	3	n7-042,n7-041	a page reports a lawsuit over purchasing staff; the case itself was not found
+ByteDance	Meituan	FEUD	0	0	2	n5-069,n7-041	refuses ByteDance's phone agent, as 151 apps do
+ByteDance	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+China Mobile	China Telecom	FEUD	0	0	0	none	no quarrel in the facts
+China Mobile	Cohere	FEUD	0	0	0	none	no quarrel in the facts
+China Mobile	DeepSeek	FEUD	0	0	0	none	no quarrel in the facts
+China Mobile	Google	FEUD	0	0	0	none	no quarrel in the facts
+China Mobile	Huawei	FEUD	0	0	0	none	no quarrel in the facts
+China Mobile	IBM	FEUD	0	0	0	none	no quarrel in the facts
+China Mobile	JD.com	FEUD	0	0	0	none	no quarrel in the facts
+China Mobile	Meituan	FEUD	0	0	0	none	no quarrel in the facts
+China Mobile	Meta	FEUD	0	0	0	none	no quarrel in the facts
+China Mobile	Microsoft	FEUD	0	0	0	none	no quarrel in the facts
+China Mobile	MiniMax	FEUD	0	0	0	none	no quarrel in the facts
+China Mobile	Mistral	FEUD	0	0	0	none	no quarrel in the facts
+China Mobile	Moonshot	FEUD	0	0	0	none	no quarrel in the facts
+China Mobile	Nvidia	FEUD	0	0	0	none	no quarrel in the facts
+China Mobile	OpenAI	FEUD	0	0	0	none	no quarrel in the facts
+China Mobile	Reflection	FEUD	0	0	0	none	no quarrel in the facts
+China Mobile	SpaceX	FEUD	0	0	0	none	no quarrel in the facts
+China Mobile	StepFun	FEUD	0	0	0	none	no quarrel in the facts
+China Mobile	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+China Mobile	Tencent	FEUD	0	0	0	none	no quarrel in the facts
+China Mobile	Thinking Machines	FEUD	0	0	0	none	no quarrel in the facts
+China Mobile	Xiaomi	FEUD	0	0	0	none	no quarrel in the facts
+China Mobile	Z.ai	FEUD	0	0	0	none	no quarrel in the facts
+China Telecom	Cohere	FEUD	0	0	0	none	no quarrel in the facts
+China Telecom	DeepSeek	FEUD	0	0	0	none	no quarrel in the facts
+China Telecom	Google	FEUD	0	0	0	none	no quarrel in the facts
+China Telecom	Huawei	FEUD	0	0	0	none	no quarrel in the facts
+China Telecom	IBM	FEUD	0	0	0	none	no quarrel in the facts
+China Telecom	JD.com	FEUD	0	0	0	none	no quarrel in the facts
+China Telecom	Meituan	FEUD	0	0	0	none	no quarrel in the facts
+China Telecom	Meta	FEUD	0	0	0	none	no quarrel in the facts
+China Telecom	Microsoft	FEUD	0	0	0	none	no quarrel in the facts
+China Telecom	MiniMax	FEUD	0	0	0	none	no quarrel in the facts
+China Telecom	Mistral	FEUD	0	0	0	none	no quarrel in the facts
+China Telecom	Moonshot	FEUD	0	0	0	none	no quarrel in the facts
+China Telecom	Nvidia	FEUD	0	0	0	none	no quarrel in the facts
+China Telecom	OpenAI	FEUD	0	0	0	none	no quarrel in the facts
+China Telecom	Reflection	FEUD	0	0	0	none	no quarrel in the facts
+China Telecom	SpaceX	FEUD	0	0	0	none	no quarrel in the facts
+China Telecom	StepFun	FEUD	0	0	0	none	no quarrel in the facts
+China Telecom	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+China Telecom	Tencent	FEUD	0	0	0	none	no quarrel in the facts
+China Telecom	Thinking Machines	FEUD	0	0	0	none	no quarrel in the facts
+China Telecom	Xiaomi	FEUD	0	0	0	none	no quarrel in the facts
+China Telecom	Z.ai	FEUD	0	0	0	none	no quarrel in the facts
+Cohere	Huawei	FEUD	0	0	0	none	no quarrel in the facts
+Cohere	IBM	FEUD	0	0	0	none	no quarrel in the facts
+Cohere	JD.com	FEUD	0	0	0	none	no quarrel in the facts
+Cohere	Meituan	FEUD	0	0	0	none	no quarrel in the facts
+Cohere	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+DeepSeek	Huawei	FEUD	0	0	0	none	no quarrel in the facts
+DeepSeek	IBM	FEUD	0	0	0	none	no quarrel in the facts
+DeepSeek	JD.com	FEUD	0	0	0	none	no quarrel in the facts
+DeepSeek	Meituan	FEUD	0	0	0	none	no quarrel in the facts
+DeepSeek	Subquadratic	FEUD	0	0	1	n1-035	technical criticism of a design, not by the chief executive
+Google	Huawei	FEUD	0	0	0	none	no quarrel in the facts
+Google	IBM	FEUD	0	0	1	n3-066	chief doubts the sector's spending; the name is the reporter's
+Google	JD.com	FEUD	0	0	0	none	no quarrel in the facts
+Google	Meituan	FEUD	0	0	0	none	no quarrel in the facts
+Google	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+Huawei	IBM	FEUD	0	0	0	none	no quarrel in the facts
+Huawei	JD.com	FEUD	0	0	0	none	no quarrel in the facts
+Huawei	Meituan	FEUD	0	0	0	none	no quarrel in the facts
+Huawei	Meta	FEUD	0	0	0	none	no quarrel in the facts
+Huawei	Microsoft	FEUD	0	0	0	none	no quarrel in the facts
+Huawei	MiniMax	FEUD	0	0	0	none	no quarrel in the facts
+Huawei	Mistral	FEUD	0	0	0	none	no quarrel in the facts
+Huawei	Moonshot	FEUD	0	0	0	none	no quarrel in the facts
+Huawei	Nvidia	FEUD	0	0	1	n4-063,n4-062	market boasts, no accusation
+Huawei	OpenAI	FEUD	0	0	0	none	no quarrel in the facts
+Huawei	Reflection	FEUD	0	0	0	none	no quarrel in the facts
+Huawei	SpaceX	FEUD	0	0	0	none	no quarrel in the facts
+Huawei	StepFun	FEUD	0	0	0	none	no quarrel in the facts
+Huawei	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+Huawei	Tencent	FEUD	0	0	0	n4-073	searched: none; WeChat opens to Huawei's assistant
+Huawei	Thinking Machines	FEUD	0	0	0	none	no quarrel in the facts
+Huawei	Xiaomi	FEUD	0	0	0	none	no quarrel in the facts
+Huawei	Z.ai	FEUD	0	0	0	none	no quarrel in the facts
+IBM	JD.com	FEUD	0	0	0	none	no quarrel in the facts
+IBM	Meituan	FEUD	0	0	0	none	no quarrel in the facts
+IBM	Meta	FEUD	0	0	0	none	no quarrel in the facts
+IBM	Microsoft	FEUD	0	0	0	none	no quarrel in the facts
+IBM	MiniMax	FEUD	0	0	0	none	no quarrel in the facts
+IBM	Mistral	FEUD	0	0	0	none	no quarrel in the facts
+IBM	Moonshot	FEUD	0	0	0	none	no quarrel in the facts
+IBM	Nvidia	FEUD	0	0	0	none	no quarrel in the facts
+IBM	OpenAI	FEUD	0	1	1	n3-065,n3-019	IBM's chief publicly doubted OpenAI's spending; partners since
+IBM	Reflection	FEUD	0	0	0	none	no quarrel in the facts
+IBM	SpaceX	FEUD	0	0	0	none	no quarrel in the facts
+IBM	StepFun	FEUD	0	0	0	none	no quarrel in the facts
+IBM	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+IBM	Tencent	FEUD	0	0	0	none	no quarrel in the facts
+IBM	Thinking Machines	FEUD	0	0	0	none	no quarrel in the facts
+IBM	Xiaomi	FEUD	0	0	0	none	no quarrel in the facts
+IBM	Z.ai	FEUD	0	0	0	none	no quarrel in the facts
+JD.com	Meituan	FEUD	1	2	2	n7-037,n7-038,n5-064,n7-039	public accusation and answer in April 2025, neither naming the other; price war easing
+JD.com	Meta	FEUD	0	0	0	none	no quarrel in the facts
+JD.com	Microsoft	FEUD	0	0	0	none	no quarrel in the facts
+JD.com	MiniMax	FEUD	0	0	0	none	no quarrel in the facts
+JD.com	Mistral	FEUD	0	0	0	none	no quarrel in the facts
+JD.com	Moonshot	FEUD	0	0	0	none	no quarrel in the facts
+JD.com	Nvidia	FEUD	0	0	0	none	no quarrel in the facts
+JD.com	OpenAI	FEUD	0	0	0	none	no quarrel in the facts
+JD.com	Reflection	FEUD	0	0	0	none	no quarrel in the facts
+JD.com	SpaceX	FEUD	0	0	0	none	no quarrel in the facts
+JD.com	StepFun	FEUD	0	0	0	none	no quarrel in the facts
+JD.com	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+JD.com	Tencent	FEUD	0	0	0	none	no quarrel in the facts
+JD.com	Thinking Machines	FEUD	0	0	0	none	no quarrel in the facts
+JD.com	Xiaomi	FEUD	0	0	0	none	no quarrel in the facts
+JD.com	Z.ai	FEUD	0	0	0	none	no quarrel in the facts
+Meituan	Meta	FEUD	0	0	0	none	no quarrel in the facts
+Meituan	Microsoft	FEUD	0	0	0	none	no quarrel in the facts
+Meituan	MiniMax	FEUD	0	0	0	none	no quarrel in the facts
+Meituan	Mistral	FEUD	0	0	0	none	no quarrel in the facts
+Meituan	Moonshot	FEUD	0	0	0	none	no quarrel in the facts
+Meituan	Nvidia	FEUD	0	0	0	none	no quarrel in the facts
+Meituan	OpenAI	FEUD	0	0	0	none	no quarrel in the facts
+Meituan	Reflection	FEUD	0	0	0	none	no quarrel in the facts
+Meituan	SpaceX	FEUD	0	0	0	none	no quarrel in the facts
+Meituan	StepFun	FEUD	0	0	0	none	no quarrel in the facts
+Meituan	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+Meituan	Tencent	FEUD	0	0	0	none	no quarrel in the facts
+Meituan	Thinking Machines	FEUD	0	0	0	none	no quarrel in the facts
+Meituan	Xiaomi	FEUD	0	0	0	none	no quarrel in the facts
+Meituan	Z.ai	FEUD	0	0	0	none	no quarrel in the facts
+Meta	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+Microsoft	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+MiniMax	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+Mistral	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+Moonshot	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+Nvidia	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+OpenAI	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+Reflection	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+SpaceX	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+StepFun	Subquadratic	FEUD	0	0	0	none	no quarrel in the facts
+Subquadratic	Tencent	FEUD	0	0	0	none	no quarrel in the facts
+Subquadratic	Thinking Machines	FEUD	0	0	0	none	no quarrel in the facts
+Subquadratic	Xiaomi	FEUD	0	0	0	none	no quarrel in the facts
+Subquadratic	Z.ai	FEUD	0	0	0	none	no quarrel in the facts
+Ant Group	-	SKILL	1	2	2	n5-070,n5-077,n5-083,n5-084,n5-085,n5-086	(a) 29.5, under half: 0; (b) older flagship: 1, low 0; (c) named rivals' results printed: 1
+Apple	-	SKILL	1	2	3	n2-068,n2-069,n2-070,n2-071,n2-072,n2-074,h6-049	(a) no score: 0, high 1; (b) older flagship: 1, low 0; (c) named rivals' results printed: 1
+China Mobile	-	SKILL	0	1	2	n6-109,n6-110,n6-111	(a) no score on the present index: 0, high 1; (b) no result printed; (c) partner in a joint study: 1, low 0
+China Telecom	-	SKILL	1	1	2	n6-089,n6-090,n6-091,n6-092	(a) no score: 0, high 1; (b) none; (c) named rivals' results printed: 1
+Huawei	-	SKILL	1	2	3	n4-077,n4-079,n4-080,n4-082,n4-083,n4-088	(a) no score: 0, high 1; (b) small model only: 1, low 0; (c) named rivals' results printed: 1
+IBM	-	SKILL	1	2	3	h6-050,n3-070,n3-071,n3-079,n3-080,n3-074,n3-075	(a) no score: 0, high 1; (b) flagship before the newest: 1, low 0; (c) named rivals' results printed: 1
+JD.com	-	SKILL	0	0	1	n7-043,n7-044,n7-045	(a) no score: 0, high 1; (b) none; (c) none
+Meituan	-	SKILL	1	2	3	n5-071,n5-072,n5-073,n5-074,n5-075,n5-076	(a) no score: 0, high 1; (b) older flagship: 1, low 0; (c) named rivals' results printed: 1
+Subquadratic	-	SKILL	0	0	1	n1-003,n1-038,n1-039	(a) 37.4, between half and two thirds: 0, high 1; (b) none; (c) none

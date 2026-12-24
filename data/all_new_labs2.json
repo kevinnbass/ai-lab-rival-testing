@@ -1,0 +1,26 @@
+{
+ "SenseTime": {
+  "release": "closed",
+  "release_alt": "closed",
+  "home": "China",
+  "pledge": 1
+ },
+ "iFlytek": {
+  "release": "closed",
+  "release_alt": "open",
+  "home": "China",
+  "pledge": 1,
+  "joint": {
+   "Huawei|iFlytek": [
+    0,
+    1,
+    1
+   ],
+   "China Mobile|iFlytek": [
+    0,
+    0,
+    1
+   ]
+  }
+ }
+}
