@@ -12,7 +12,7 @@ One of 42 line-ups that tie for the top score. `figure/build_proposal.py` draws 
 
 ![Two testers for each of twelve labs, with substitutes and the labs money rules out](figure/wide_west.png)
 
-The eight labs that signed the White House Accord and four smaller ones, all placed at once. Each gets two testers, up to three substitutes, and a list of the labs money keeps away. Of the 16 seats in the first proposal, 14 are the same here; the other two move because the four smaller labs now need testers too.
+The eight labs that signed the White House Accord and four smaller ones, all placed at once. Each gets two testers, up to three substitutes, and a list of the labs money keeps away. Of the 16 seats in the first proposal, 14 are the same here; the other two are ties. In line-ups that score just as high, Mistral still tests Anthropic, and OpenAI still tests Meta.
 
 ## The same map with the Chinese labs
 
