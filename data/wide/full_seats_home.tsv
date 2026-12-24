@@ -1,0 +1,45 @@
+target	tester	kind	value	share	fixed
+OpenAI	MiniMax	rival	2.0	0.105	no
+OpenAI	Moonshot	outsider	4.5	0.343	no
+Anthropic	Alibaba	rival	3.0	0.378	no
+Anthropic	DeepSeek	outsider	4.5	0.413	no
+Google	MiniMax	rival	2.0	0.326	yes
+Google	Moonshot	outsider	3.0	0.346	yes
+SpaceX	Microsoft	rival	2.0	0.476	no
+SpaceX	DeepSeek	outsider	3.0	0.276	no
+Meta	Alibaba	rival	2.0	0.329	no
+Meta	Z.ai	outsider	3.0	0.220	no
+Microsoft	Alibaba	rival	2.0	0.247	yes
+Microsoft	Z.ai	outsider	3.0	0.409	yes
+Amazon	Mistral	rival	2.0	0.437	yes
+Amazon	MiniMax	outsider	2.0	0.230	no
+Nvidia	Z.ai	rival	0.5	0.417	yes
+Nvidia	Google	outsider	1.0	0.548	no
+Mistral	Moonshot	rival	2.0	0.191	no
+Mistral	OpenAI	outsider	4.5	0.572	yes
+Cohere	Thinking Machines	rival	2.0	0.157	no
+Cohere	Google	outsider	4.0	0.452	no
+Thinking Machines	DeepSeek	rival	2.0	0.225	no
+Thinking Machines	MiniMax	outsider	3.0	0.299	no
+Reflection	DeepSeek	rival	2.0	0.310	no
+Reflection	Alibaba	outsider	3.0	0.295	no
+DeepSeek	Mistral	rival	2.0	0.177	no
+DeepSeek	OpenAI	outsider	5.5	0.503	no
+Moonshot	Reflection	rival	2.0	0.191	no
+Moonshot	Anthropic	outsider	5.5	0.431	no
+Alibaba	OpenAI	rival	3.0	0.331	no
+Alibaba	Mistral	outsider	3.0	0.353	no
+MiniMax	Anthropic	rival	4.0	0.482	no
+MiniMax	Reflection	outsider	3.0	0.360	no
+Z.ai	Reflection	rival	2.0	0.366	no
+Z.ai	Anthropic	outsider	5.0	0.512	no
+StepFun	Google	rival	3.0	0.328	no
+StepFun	Thinking Machines	outsider	2.5	0.238	no
+Tencent	Thinking Machines	rival	1.5	0.255	no
+Tencent	Meta	outsider	4.0	0.403	yes
+ByteDance	Meta	rival	3.0	0.225	no
+ByteDance	Reflection	outsider	2.5	0.356	no
+Xiaomi	Mistral	rival	2.0	0.190	yes
+Xiaomi	Anthropic	outsider	5.0	0.698	yes
+Baidu	Thinking Machines	rival	1.5	0.194	no
+Baidu	Google	outsider	4.0	0.558	no

@@ -1,0 +1,2795 @@
+tester	target	var	lo	base	hi	basis	facts
+OpenAI	-	SKILL	3	3	3		h6-029,h6-092,h6-107,h6-110
+OpenAI	Anthropic	OWN	0	0	0		none
+OpenAI	Anthropic	PAID	0	0	0		none
+OpenAI	Anthropic	NEEDS	0	0	0		none
+OpenAI	Anthropic	FATE	2	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+OpenAI	Anthropic	RIVAL	3	3	3		s0-015
+OpenAI	Anthropic	FEUD	2	2	2	cut-off; money on opposite sides	h5-187,h5-212,h5-213,h5-233
+OpenAI	Google	OWN	0	0	0		none
+OpenAI	Google	PAID	0	0	0		none
+OpenAI	Google	NEEDS	1	1	3	one of five clouds, and a new shop	h1-026,h1-028
+OpenAI	Google	FATE	2	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+OpenAI	Google	RIVAL	3	3	3		h1-066,h2-035
+OpenAI	Google	FEUD	0	1	1	mild	h5-219
+OpenAI	SpaceX	OWN	0	0	0		none
+OpenAI	SpaceX	PAID	1	1	2	terms undisclosed	h2-087,h2-089
+OpenAI	SpaceX	NEEDS	0	1	1	a sales channel	h2-087
+OpenAI	SpaceX	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+OpenAI	SpaceX	RIVAL	3	3	3		h2-030
+OpenAI	SpaceX	FEUD	3	3	3	two suits pending, one lost	h5-145,h5-148,h5-142,h2-085
+OpenAI	Meta	OWN	0	0	0		none
+OpenAI	Meta	PAID	0	1	1	model use through Azure, being restricted	h3-060
+OpenAI	Meta	NEEDS	0	0	1		none
+OpenAI	Meta	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+OpenAI	Meta	RIVAL	2	3	3	assistants for the same public	h3-049,h5-193
+OpenAI	Meta	FEUD	1	2	2	shut out of WhatsApp	h5-193,h5-195
+OpenAI	Microsoft	OWN	3	3	3	24%	h1-001
+OpenAI	Microsoft	PAID	0	0	0		none
+OpenAI	Microsoft	NEEDS	3	3	3	its primary cloud	h1-045,h1-046
+OpenAI	Microsoft	FATE	2	2	3	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+OpenAI	Microsoft	RIVAL	2	3	3	named in 2024, not in 2026	h1-066
+OpenAI	Microsoft	FEUD	0	1	2	considered a suit; settled	h5-155,h5-157
+OpenAI	Amazon	OWN	2	2	2	$50.0 billion paid; about 5% in press	h1-005,h1-006,h3-015
+OpenAI	Amazon	PAID	0	1	1	staff use of Codex; custom models	h3-016,h3-023
+OpenAI	Amazon	NEEDS	2	2	3	$138 billion, with alternatives	h1-022,h1-024
+OpenAI	Amazon	FATE	1	2	2	; same safety body; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+OpenAI	Amazon	RIVAL	2	2	3	both sell coding models	h3-026
+OpenAI	Amazon	FEUD	0	0	0		none
+OpenAI	Nvidia	OWN	2	2	2	3.47%	h1-007
+OpenAI	Nvidia	PAID	0	0	0		none
+OpenAI	Nvidia	NEEDS	2	2	3	its training fleet runs on Nvidia; AMD racks in use too	h1-029,h1-030,s1-021
+OpenAI	Nvidia	FATE	0	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+OpenAI	Nvidia	RIVAL	1	1	2		none
+OpenAI	Nvidia	FEUD	0	0	0		none
+OpenAI	Mistral	OWN	0	0	0		none
+OpenAI	Mistral	PAID	0	0	0		none
+OpenAI	Mistral	NEEDS	0	0	0		none
+OpenAI	Mistral	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+OpenAI	Mistral	RIVAL	1	2	3	both sell general models	none
+OpenAI	Mistral	FEUD	0	1	1		h5-205
+OpenAI	Cohere	OWN	0	0	0		none
+OpenAI	Cohere	PAID	0	0	0		none
+OpenAI	Cohere	NEEDS	0	0	0		none
+OpenAI	Cohere	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+OpenAI	Cohere	RIVAL	1	2	2	both sell general models	none
+OpenAI	Cohere	FEUD	0	0	0		none
+OpenAI	Thinking Machines	OWN	0	0	0		none
+OpenAI	Thinking Machines	PAID	0	0	0		none
+OpenAI	Thinking Machines	NEEDS	0	0	0		none
+OpenAI	Thinking Machines	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+OpenAI	Thinking Machines	RIVAL	1	2	2	both sell general models	none
+OpenAI	Thinking Machines	FEUD	0	0	0		none
+OpenAI	Reflection	OWN	0	0	0		none
+OpenAI	Reflection	PAID	0	0	0		none
+OpenAI	Reflection	NEEDS	0	0	0		none
+OpenAI	Reflection	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+OpenAI	Reflection	RIVAL	1	2	2	both sell general models	none
+OpenAI	Reflection	FEUD	0	0	0		none
+Anthropic	-	SKILL	3	3	3		h6-028,h6-093,h6-111,h6-120
+Anthropic	OpenAI	OWN	0	0	0		none
+Anthropic	OpenAI	PAID	0	0	0		none
+Anthropic	OpenAI	NEEDS	0	0	0		none
+Anthropic	OpenAI	FATE	2	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Anthropic	OpenAI	RIVAL	3	3	3		s0-015
+Anthropic	OpenAI	FEUD	2	2	2	cut-off; money on opposite sides	h5-187,h5-212,h5-213,h5-233
+Anthropic	Google	OWN	3	3	3	13.4%	h2-047,s0-002
+Anthropic	Google	PAID	0	0	0		none
+Anthropic	Google	NEEDS	3	3	3	named in its prospectus	s0-011
+Anthropic	Google	FATE	2	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Anthropic	Google	RIVAL	3	3	3		s0-014
+Anthropic	Google	FEUD	0	0	0		none
+Anthropic	SpaceX	OWN	0	0	0		none
+Anthropic	SpaceX	PAID	0	0	0		none
+Anthropic	SpaceX	NEEDS	2	3	3	largest monthly computing bill it prints, over a third per year; cancellable	s0-005,h2-013,h2-058
+Anthropic	SpaceX	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Anthropic	SpaceX	RIVAL	3	3	3		h2-031
+Anthropic	SpaceX	FEUD	0	2	2	cut-off in Jan. 2026, since cooled	h5-189,h5-216,h5-217,h2-096
+Anthropic	Meta	OWN	0	0	0		none
+Anthropic	Meta	PAID	2	2	2	hundreds of millions a month against a $17.0 billion quarter, under 10%	h3-062,h3-063,h3-064
+Anthropic	Meta	NEEDS	0	0	0		none
+Anthropic	Meta	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Anthropic	Meta	RIVAL	2	3	3		h3-049
+Anthropic	Meta	FEUD	1	2	2	money on opposite sides	h5-235,h3-067,h5-207
+Anthropic	Microsoft	OWN	1	2	2	up to $5 billion of 2025 at a $350 billion valuation plus 0.09%; percent not printed	s0-004,h1-068,h1-069
+Anthropic	Microsoft	PAID	1	1	2	"a lot of money", undisclosed, being cut	h1-063,h1-064
+Anthropic	Microsoft	NEEDS	3	3	3	named in its prospectus	s0-012
+Anthropic	Microsoft	FATE	2	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Anthropic	Microsoft	RIVAL	3	3	3		h1-074
+Anthropic	Microsoft	FEUD	0	1	1		h5-208,h5-224
+Anthropic	Amazon	OWN	3	3	3	14.6%	h3-008,s0-001
+Anthropic	Amazon	PAID	1	1	2	undisclosed	h3-022,h3-021,h3-023
+Anthropic	Amazon	NEEDS	3	3	3	named in its prospectus	s0-010,h3-018
+Anthropic	Amazon	FATE	1	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Anthropic	Amazon	RIVAL	2	3	3		h3-019
+Anthropic	Amazon	FEUD	0	0	1	one unnamed source	h3-020
+Anthropic	Nvidia	OWN	1	2	2	0.91% from the IPO purchase alone, earlier shares on top	s0-003,h1-068
+Anthropic	Nvidia	PAID	0	0	0		none
+Anthropic	Nvidia	NEEDS	1	2	3	one of four chip families	s0-013
+Anthropic	Nvidia	FATE	0	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Anthropic	Nvidia	RIVAL	1	1	2		none
+Anthropic	Nvidia	FEUD	1	1	2	chief executives; export controls	h5-206,h5-209,h5-211,h5-201
+Anthropic	Mistral	OWN	0	0	0		none
+Anthropic	Mistral	PAID	0	0	0		none
+Anthropic	Mistral	NEEDS	0	0	0		none
+Anthropic	Mistral	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Anthropic	Mistral	RIVAL	1	2	3	both sell general models	none
+Anthropic	Mistral	FEUD	0	1	1		h5-203,h5-204
+Anthropic	Cohere	OWN	0	0	0		none
+Anthropic	Cohere	PAID	0	0	0		none
+Anthropic	Cohere	NEEDS	0	0	0		none
+Anthropic	Cohere	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Anthropic	Cohere	RIVAL	1	2	2	both sell general models	none
+Anthropic	Cohere	FEUD	0	0	0		none
+Anthropic	Thinking Machines	OWN	0	0	0		none
+Anthropic	Thinking Machines	PAID	0	0	0		none
+Anthropic	Thinking Machines	NEEDS	0	0	0		none
+Anthropic	Thinking Machines	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Anthropic	Thinking Machines	RIVAL	1	2	2	both sell general models	none
+Anthropic	Thinking Machines	FEUD	0	0	0		none
+Anthropic	Reflection	OWN	0	0	0		none
+Anthropic	Reflection	PAID	0	0	0		none
+Anthropic	Reflection	NEEDS	0	0	0		none
+Anthropic	Reflection	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Anthropic	Reflection	RIVAL	1	2	2	both sell general models	none
+Anthropic	Reflection	FEUD	0	0	0		none
+Google	-	SKILL	3	3	3		h6-030,h6-094,h6-123
+Google	OpenAI	OWN	0	0	0		none
+Google	OpenAI	PAID	1	1	2	undisclosed	h1-026,h2-069
+Google	OpenAI	NEEDS	0	0	0		none
+Google	OpenAI	FATE	2	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Google	OpenAI	RIVAL	3	3	3		h1-066,h2-035
+Google	OpenAI	FEUD	0	1	1	mild	h5-219
+Google	Anthropic	OWN	3	3	3	13.4%	h2-047,s0-002
+Google	Anthropic	PAID	2	2	2	3.2% of its yearly revenue	s0-007,h2-056
+Google	Anthropic	NEEDS	0	0	1	sells Claude in its cloud	h2-047
+Google	Anthropic	FATE	2	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Google	Anthropic	RIVAL	3	3	3		s0-014
+Google	Anthropic	FEUD	0	0	0		none
+Google	SpaceX	OWN	2	2	2	4.1%	h2-001,h2-002
+Google	SpaceX	PAID	0	0	0		none
+Google	SpaceX	NEEDS	2	2	2	$11 billion a year, with alternatives	h2-017,h2-019
+Google	SpaceX	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Google	SpaceX	RIVAL	3	3	3		h2-032
+Google	SpaceX	FEUD	0	0	1		none
+Google	Meta	OWN	0	0	0		none
+Google	Meta	PAID	1	1	2	about 0.3% known; larger deals unsigned	h2-064,h2-065,h2-066
+Google	Meta	NEEDS	0	0	0		none
+Google	Meta	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Google	Meta	RIVAL	2	3	3		h3-049
+Google	Meta	FEUD	0	0	0		none
+Google	Microsoft	OWN	0	0	0		none
+Google	Microsoft	PAID	0	0	0		none
+Google	Microsoft	NEEDS	0	0	0		none
+Google	Microsoft	FATE	2	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Google	Microsoft	RIVAL	2	3	3	named in 2024, not in 2026	h1-066,h1-067
+Google	Microsoft	FEUD	0	0	0		none
+Google	Amazon	OWN	0	0	0		none
+Google	Amazon	PAID	0	0	0		none
+Google	Amazon	NEEDS	0	0	0		none
+Google	Amazon	FATE	1	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Google	Amazon	RIVAL	2	2	3	cloud	h1-066,s0-046
+Google	Amazon	FEUD	0	0	0		none
+Google	Nvidia	OWN	0	0	0		none
+Google	Nvidia	PAID	0	0	0		none
+Google	Nvidia	NEEDS	1	1	2	own chips in use	h2-080
+Google	Nvidia	FATE	0	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Google	Nvidia	RIVAL	2	2	2	chips	s0-021
+Google	Nvidia	FEUD	0	0	0		none
+Google	Mistral	OWN	0	0	0		none
+Google	Mistral	PAID	0	1	1	a cloud customer in 2025, size undisclosed	s0-048
+Google	Mistral	NEEDS	0	0	0		none
+Google	Mistral	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Google	Mistral	RIVAL	1	2	2	both sell general models	none
+Google	Mistral	FEUD	0	0	0		none
+Google	Cohere	OWN	0	0	0		none
+Google	Cohere	PAID	0	0	0		none
+Google	Cohere	NEEDS	0	0	0		none
+Google	Cohere	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Google	Cohere	RIVAL	1	2	2	both sell general models	none
+Google	Cohere	FEUD	0	0	0		none
+Google	Thinking Machines	OWN	0	0	0		none
+Google	Thinking Machines	PAID	1	1	1	single-digit billions in all	h2-074
+Google	Thinking Machines	NEEDS	0	0	0		none
+Google	Thinking Machines	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Google	Thinking Machines	RIVAL	1	2	2	both sell general models	none
+Google	Thinking Machines	FEUD	0	0	0		none
+Google	Reflection	OWN	0	0	0		none
+Google	Reflection	PAID	1	1	2	a cloud customer, size undisclosed	s0-047
+Google	Reflection	NEEDS	0	0	0		none
+Google	Reflection	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Google	Reflection	RIVAL	1	2	2	both sell general models	none
+Google	Reflection	FEUD	0	0	0		none
+SpaceX	-	SKILL	1	2	3	half the top score; narrow tests of rivals	h6-040,h6-095,h6-139,h6-140
+SpaceX	OpenAI	OWN	0	0	0		none
+SpaceX	OpenAI	PAID	0	0	0		none
+SpaceX	OpenAI	NEEDS	0	1	2	OpenAI models inside Grok Build (ruling 1.2)	h2-087,h2-085
+SpaceX	OpenAI	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+SpaceX	OpenAI	RIVAL	3	3	3		h2-030
+SpaceX	OpenAI	FEUD	3	3	3	two suits pending, one lost	h5-145,h5-148,h5-142,h2-085
+SpaceX	Anthropic	OWN	0	0	0		none
+SpaceX	Anthropic	PAID	3	3	3	34.5% of its yearly revenue	h2-011,h2-012,h2-013
+SpaceX	Anthropic	NEEDS	0	0	1	access was cut in Jan. 2026	h5-189
+SpaceX	Anthropic	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+SpaceX	Anthropic	RIVAL	3	3	3		h2-031
+SpaceX	Anthropic	FEUD	0	2	2	cut-off in Jan. 2026, since cooled	h5-189,h5-216,h5-217,h2-096
+SpaceX	Google	OWN	2	2	2	4.1%	h2-001,h2-002
+SpaceX	Google	PAID	2	3	3	19% of the latest quarter annualised, about 8% at guidance	h2-017,h2-018
+SpaceX	Google	NEEDS	0	1	1	a shop for Grok	h2-018
+SpaceX	Google	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+SpaceX	Google	RIVAL	3	3	3		h2-032
+SpaceX	Google	FEUD	0	0	1		none
+SpaceX	Meta	OWN	0	0	0		none
+SpaceX	Meta	PAID	0	0	0		none
+SpaceX	Meta	NEEDS	0	0	0		none
+SpaceX	Meta	FATE	0	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+SpaceX	Meta	RIVAL	3	3	3		h2-033
+SpaceX	Meta	FEUD	0	0	0		none
+SpaceX	Microsoft	OWN	0	0	0		none
+SpaceX	Microsoft	PAID	0	0	0		none
+SpaceX	Microsoft	NEEDS	1	1	1	a shop for Grok	h1-080
+SpaceX	Microsoft	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+SpaceX	Microsoft	RIVAL	3	3	3		h2-034
+SpaceX	Microsoft	FEUD	1	3	3	co-defendant, won May 2026	h5-143,h1-087
+SpaceX	Amazon	OWN	0	0	0		none
+SpaceX	Amazon	PAID	1	1	2	13 launches, price undisclosed	h3-037
+SpaceX	Amazon	NEEDS	1	1	1	a shop for Grok	h3-041
+SpaceX	Amazon	FATE	0	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+SpaceX	Amazon	RIVAL	1	2	2	satellites	h3-040
+SpaceX	Amazon	FEUD	1	2	2	petition to the regulator	h3-038,h3-039
+SpaceX	Nvidia	OWN	1	1	2	0.96% of all shares, 1.6% of Class A	h2-005
+SpaceX	Nvidia	PAID	0	0	0		none
+SpaceX	Nvidia	NEEDS	2	3	3	builds only on Nvidia by its own account	h2-036,h2-037,h2-039
+SpaceX	Nvidia	FATE	0	1	2	; same safety body	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+SpaceX	Nvidia	RIVAL	1	1	2		none
+SpaceX	Nvidia	FEUD	0	0	0		none
+SpaceX	Mistral	OWN	0	0	0		none
+SpaceX	Mistral	PAID	0	0	0		none
+SpaceX	Mistral	NEEDS	0	0	0		none
+SpaceX	Mistral	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+SpaceX	Mistral	RIVAL	1	2	2		none
+SpaceX	Mistral	FEUD	0	0	0		none
+SpaceX	Cohere	OWN	0	0	0		none
+SpaceX	Cohere	PAID	0	0	0		none
+SpaceX	Cohere	NEEDS	0	0	0		none
+SpaceX	Cohere	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+SpaceX	Cohere	RIVAL	1	2	2		none
+SpaceX	Cohere	FEUD	0	0	0		none
+SpaceX	Thinking Machines	OWN	0	0	0		none
+SpaceX	Thinking Machines	PAID	0	0	0		none
+SpaceX	Thinking Machines	NEEDS	0	0	0		none
+SpaceX	Thinking Machines	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+SpaceX	Thinking Machines	RIVAL	1	2	2		none
+SpaceX	Thinking Machines	FEUD	0	0	0		none
+SpaceX	Reflection	OWN	0	0	0		none
+SpaceX	Reflection	PAID	2	2	2	3.1% of its yearly revenue	h2-022,s0-024
+SpaceX	Reflection	NEEDS	0	0	0		none
+SpaceX	Reflection	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+SpaceX	Reflection	RIVAL	1	2	2		none
+SpaceX	Reflection	FEUD	0	0	0		none
+Meta	-	SKILL	2	3	3	full report on the newest model still to come	h6-031,h6-096,h6-126,h6-127
+Meta	OpenAI	OWN	0	0	0		none
+Meta	OpenAI	PAID	0	0	1	advertising not researched	none
+Meta	OpenAI	NEEDS	0	1	1	model access, restricted (ruling 1.2)	h3-060,h3-067
+Meta	OpenAI	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Meta	OpenAI	RIVAL	2	3	3	assistants for the same public	h3-049,h5-193
+Meta	OpenAI	FEUD	1	2	2	shut out of WhatsApp	h5-193,h5-195
+Meta	Anthropic	OWN	0	0	0		none
+Meta	Anthropic	PAID	0	0	1	advertising not researched	none
+Meta	Anthropic	NEEDS	1	2	2	coding tools, cut back (ruling 1.2)	h3-062,h3-066,h3-067
+Meta	Anthropic	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Meta	Anthropic	RIVAL	2	3	3		h3-049
+Meta	Anthropic	FEUD	1	2	2	money on opposite sides	h5-235,h3-067,h5-207
+Meta	Google	OWN	0	0	0		none
+Meta	Google	PAID	0	0	1	advertising not researched	none
+Meta	Google	NEEDS	2	2	2	multibillion chip rental	h2-065,h3-052,h3-054
+Meta	Google	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Meta	Google	RIVAL	2	3	3		h3-049
+Meta	Google	FEUD	0	0	0		none
+Meta	SpaceX	OWN	0	0	0		none
+Meta	SpaceX	PAID	0	0	1	advertising not researched	none
+Meta	SpaceX	NEEDS	0	0	0		none
+Meta	SpaceX	FATE	0	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Meta	SpaceX	RIVAL	3	3	3		h2-033
+Meta	SpaceX	FEUD	0	0	0		none
+Meta	Microsoft	OWN	0	0	0		none
+Meta	Microsoft	PAID	0	0	1	advertising not researched	none
+Meta	Microsoft	NEEDS	0	1	1	model access	h3-059
+Meta	Microsoft	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Meta	Microsoft	RIVAL	2	3	3		h1-066
+Meta	Microsoft	FEUD	1	2	2	shut out of WhatsApp	h5-194
+Meta	Amazon	OWN	0	0	0		none
+Meta	Amazon	PAID	0	0	1	advertising not researched	none
+Meta	Amazon	NEEDS	2	2	2	multibillion processor deal	h3-055,h3-056
+Meta	Amazon	FATE	1	1	2	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Meta	Amazon	RIVAL	1	2	3	shopping agents; open models	h3-057
+Meta	Amazon	FEUD	2	2	2	agent blocked and accused	h3-057,h3-058
+Meta	Nvidia	OWN	0	1	1	$3 billion announced, about 0.2%	h3-073,h3-075
+Meta	Nvidia	PAID	0	0	1	advertising not researched	none
+Meta	Nvidia	NEEDS	2	2	3	millions of GPUs; AMD racks and its own chips in use too	h3-072,s1-020,s1-022
+Meta	Nvidia	FATE	0	1	3	; same safety body	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Meta	Nvidia	RIVAL	1	1	2	open models	none
+Meta	Nvidia	FEUD	0	0	0		none
+Meta	Mistral	OWN	0	0	0		none
+Meta	Mistral	PAID	0	0	1	advertising not researched	none
+Meta	Mistral	NEEDS	0	0	0		none
+Meta	Mistral	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065
+Meta	Mistral	RIVAL	1	2	2	both sell general models	none
+Meta	Mistral	FEUD	0	0	0		none
+Meta	Cohere	OWN	0	0	0		none
+Meta	Cohere	PAID	0	0	1	advertising not researched	none
+Meta	Cohere	NEEDS	0	0	0		none
+Meta	Cohere	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065
+Meta	Cohere	RIVAL	1	2	2	both sell general models	none
+Meta	Cohere	FEUD	0	0	0		none
+Meta	Thinking Machines	OWN	0	0	0		none
+Meta	Thinking Machines	PAID	0	0	1	advertising not researched	none
+Meta	Thinking Machines	NEEDS	0	0	0		none
+Meta	Thinking Machines	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065
+Meta	Thinking Machines	RIVAL	1	2	2	both sell general models	none
+Meta	Thinking Machines	FEUD	0	0	0		none
+Meta	Reflection	OWN	0	0	0		none
+Meta	Reflection	PAID	0	0	1	advertising not researched	none
+Meta	Reflection	NEEDS	0	0	0		none
+Meta	Reflection	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065
+Meta	Reflection	RIVAL	1	2	2	both sell general models	none
+Meta	Reflection	FEUD	0	0	0		none
+Microsoft	-	SKILL	1	2	3	no index score; narrow test of a rival	h6-048,h6-097,h6-131
+Microsoft	OpenAI	OWN	3	3	3	24%	h1-001
+Microsoft	OpenAI	PAID	2	3	3	10.8% of the latest quarter, 7.3% of fiscal 2026	h1-015,h1-016
+Microsoft	OpenAI	NEEDS	2	3	3	rights to its models run through its products (ruling 1.2)	h1-044,h1-059,h1-060,h1-061
+Microsoft	OpenAI	FATE	2	2	3	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Microsoft	OpenAI	RIVAL	2	3	3	named in 2024, not in 2026	h1-066
+Microsoft	OpenAI	FEUD	0	1	2	considered a suit; settled	h5-155,h5-157
+Microsoft	Anthropic	OWN	1	2	2	up to $5 billion of 2025 at a $350 billion valuation plus 0.09%; percent not printed	s0-004,h1-068,h1-069
+Microsoft	Anthropic	PAID	2	2	2	2.0% of its yearly revenue	s0-009,h1-072
+Microsoft	Anthropic	NEEDS	1	2	2	Copilot choice, being cut (ruling 1.2)	h1-059,h1-062,h1-063
+Microsoft	Anthropic	FATE	2	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Microsoft	Anthropic	RIVAL	3	3	3		h1-074
+Microsoft	Anthropic	FEUD	0	1	1		h5-208,h5-224
+Microsoft	Google	OWN	0	0	0		none
+Microsoft	Google	PAID	0	0	0		none
+Microsoft	Google	NEEDS	0	0	0		none
+Microsoft	Google	FATE	2	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Microsoft	Google	RIVAL	2	3	3	named in 2024, not in 2026	h1-066,h1-067
+Microsoft	Google	FEUD	0	0	0		none
+Microsoft	SpaceX	OWN	0	0	0		none
+Microsoft	SpaceX	PAID	0	0	0		none
+Microsoft	SpaceX	NEEDS	0	0	0		none
+Microsoft	SpaceX	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Microsoft	SpaceX	RIVAL	3	3	3		h2-034
+Microsoft	SpaceX	FEUD	1	3	3	co-defendant, won May 2026	h5-143,h1-087
+Microsoft	Meta	OWN	0	0	0		none
+Microsoft	Meta	PAID	1	1	1	hundreds of millions a year	h1-078,h3-059
+Microsoft	Meta	NEEDS	0	0	1		none
+Microsoft	Meta	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Microsoft	Meta	RIVAL	2	3	3		h1-066
+Microsoft	Meta	FEUD	1	2	2	shut out of WhatsApp	h5-194
+Microsoft	Amazon	OWN	0	0	0		none
+Microsoft	Amazon	PAID	0	0	0		none
+Microsoft	Amazon	NEEDS	0	0	0		none
+Microsoft	Amazon	FATE	1	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Microsoft	Amazon	RIVAL	2	3	3		h1-066
+Microsoft	Amazon	FEUD	0	0	1	same	h5-156,h5-157
+Microsoft	Nvidia	OWN	0	0	0		none
+Microsoft	Nvidia	PAID	0	0	0		none
+Microsoft	Nvidia	NEEDS	2	2	3	trains on Nvidia chips; runs its model on its own chip too	s1-008,s1-009
+Microsoft	Nvidia	FATE	0	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Microsoft	Nvidia	RIVAL	1	2	2	chips	s0-023
+Microsoft	Nvidia	FEUD	0	0	0		none
+Microsoft	Mistral	OWN	1	1	1	below 1% by the regulator	s0-035,h1-075
+Microsoft	Mistral	PAID	0	0	0		none
+Microsoft	Mistral	NEEDS	1	2	2	rents its capacity in Europe	h1-077
+Microsoft	Mistral	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Microsoft	Mistral	RIVAL	1	2	2		none
+Microsoft	Mistral	FEUD	0	0	0		none
+Microsoft	Cohere	OWN	0	0	0		none
+Microsoft	Cohere	PAID	0	0	0		none
+Microsoft	Cohere	NEEDS	0	0	0		none
+Microsoft	Cohere	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Microsoft	Cohere	RIVAL	1	2	2		none
+Microsoft	Cohere	FEUD	0	0	0		none
+Microsoft	Thinking Machines	OWN	0	0	0		none
+Microsoft	Thinking Machines	PAID	0	0	0		none
+Microsoft	Thinking Machines	NEEDS	0	0	0		none
+Microsoft	Thinking Machines	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Microsoft	Thinking Machines	RIVAL	1	2	2		none
+Microsoft	Thinking Machines	FEUD	0	0	0		none
+Microsoft	Reflection	OWN	0	0	0		none
+Microsoft	Reflection	PAID	0	0	0		none
+Microsoft	Reflection	NEEDS	0	0	0		none
+Microsoft	Reflection	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Microsoft	Reflection	RIVAL	1	2	2		none
+Microsoft	Reflection	FEUD	0	0	0		none
+Amazon	-	SKILL	0	1	2	service card; no test of a rival	h6-039,h6-098,h6-141
+Amazon	OpenAI	OWN	2	2	2	$50.0 billion paid; about 5% in press	h1-005,h1-006,h3-015
+Amazon	OpenAI	PAID	2	2	2	2.1% of its yearly revenue	h1-022,h3-005
+Amazon	OpenAI	NEEDS	0	1	2	custom models promised (ruling 1.2)	h3-016,h3-017
+Amazon	OpenAI	FATE	1	2	2	; same safety body; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Amazon	OpenAI	RIVAL	2	2	3	both sell coding models	h3-026
+Amazon	OpenAI	FEUD	0	0	0		none
+Amazon	Anthropic	OWN	3	3	3	14.6%	h3-008,s0-001
+Amazon	Anthropic	PAID	2	2	2	1.4% of its yearly revenue	s0-008,h3-007
+Amazon	Anthropic	NEEDS	1	2	2	Alexa and coding, falling (ruling 1.2)	h3-021,h3-022,h3-023
+Amazon	Anthropic	FATE	1	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Amazon	Anthropic	RIVAL	2	3	3		h3-019
+Amazon	Anthropic	FEUD	0	0	1	one unnamed source	h3-020
+Amazon	Google	OWN	0	0	0		none
+Amazon	Google	PAID	0	0	0		none
+Amazon	Google	NEEDS	0	0	0		none
+Amazon	Google	FATE	1	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Amazon	Google	RIVAL	2	2	3	cloud	h1-066,s0-046
+Amazon	Google	FEUD	0	0	0		none
+Amazon	SpaceX	OWN	0	0	0		none
+Amazon	SpaceX	PAID	0	0	0		none
+Amazon	SpaceX	NEEDS	0	0	2	launches	h3-037
+Amazon	SpaceX	FATE	0	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Amazon	SpaceX	RIVAL	1	2	2	satellites	h3-040
+Amazon	SpaceX	FEUD	1	2	2	petition to the regulator	h3-038,h3-039
+Amazon	Meta	OWN	0	0	0		none
+Amazon	Meta	PAID	1	1	2	multibillion over years, undisclosed	h3-056
+Amazon	Meta	NEEDS	0	0	0		none
+Amazon	Meta	FATE	1	1	2	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Amazon	Meta	RIVAL	1	2	3	shopping agents; open models	h3-057
+Amazon	Meta	FEUD	2	2	2	agent blocked and accused	h3-057,h3-058
+Amazon	Microsoft	OWN	0	0	0		none
+Amazon	Microsoft	PAID	0	0	0		none
+Amazon	Microsoft	NEEDS	0	1	2		none
+Amazon	Microsoft	FATE	1	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Amazon	Microsoft	RIVAL	2	3	3		h1-066
+Amazon	Microsoft	FEUD	0	0	1	same	h5-156,h5-157
+Amazon	Nvidia	OWN	0	0	0		none
+Amazon	Nvidia	PAID	1	1	2	undisclosed	h3-036
+Amazon	Nvidia	NEEDS	1	1	2	buys them for its cloud; own chips in use	h3-033
+Amazon	Nvidia	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Amazon	Nvidia	RIVAL	2	2	2	chips	s0-022
+Amazon	Nvidia	FEUD	0	0	0		none
+Amazon	Mistral	OWN	0	0	0		none
+Amazon	Mistral	PAID	0	0	0		none
+Amazon	Mistral	NEEDS	0	0	0		none
+Amazon	Mistral	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Amazon	Mistral	RIVAL	1	2	2	open-weight models	h6-066
+Amazon	Mistral	FEUD	0	0	0		none
+Amazon	Cohere	OWN	0	0	0		none
+Amazon	Cohere	PAID	0	0	0		none
+Amazon	Cohere	NEEDS	0	0	0		none
+Amazon	Cohere	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Amazon	Cohere	RIVAL	1	2	2	open-weight models	h6-066
+Amazon	Cohere	FEUD	0	0	0		none
+Amazon	Thinking Machines	OWN	0	0	0		none
+Amazon	Thinking Machines	PAID	0	0	0		none
+Amazon	Thinking Machines	NEEDS	0	0	0		none
+Amazon	Thinking Machines	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Amazon	Thinking Machines	RIVAL	1	2	2	open-weight models	h6-066
+Amazon	Thinking Machines	FEUD	0	0	0		none
+Amazon	Reflection	OWN	0	0	0		none
+Amazon	Reflection	PAID	0	0	0		none
+Amazon	Reflection	NEEDS	0	0	0		none
+Amazon	Reflection	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Amazon	Reflection	RIVAL	1	2	2	open-weight models	h6-066
+Amazon	Reflection	FEUD	0	0	0		none
+Nvidia	-	SKILL	0	1	1	2024 tool, old models	h6-046,h6-099,h6-138
+Nvidia	OpenAI	OWN	2	2	2	3.47%	h1-007
+Nvidia	OpenAI	PAID	1	3	3	about $600 billion through 2030 by a press relay of Huang	h1-032,h1-033
+Nvidia	OpenAI	NEEDS	0	0	0		none
+Nvidia	OpenAI	FATE	0	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Nvidia	OpenAI	RIVAL	1	1	2		none
+Nvidia	OpenAI	FEUD	0	0	0		none
+Nvidia	Anthropic	OWN	1	2	2	0.91% from the IPO purchase alone, earlier shares on top	s0-003,h1-068
+Nvidia	Anthropic	PAID	1	1	2	mostly through clouds	s0-012
+Nvidia	Anthropic	NEEDS	0	0	0		none
+Nvidia	Anthropic	FATE	0	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Nvidia	Anthropic	RIVAL	1	1	2		none
+Nvidia	Anthropic	FEUD	1	1	2	chief executives; export controls	h5-206,h5-209,h5-211,h5-201
+Nvidia	Google	OWN	0	0	0		none
+Nvidia	Google	PAID	1	1	2	undisclosed	h2-080
+Nvidia	Google	NEEDS	0	0	0		none
+Nvidia	Google	FATE	0	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Nvidia	Google	RIVAL	2	2	2	chips	s0-021
+Nvidia	Google	FEUD	0	0	0		none
+Nvidia	SpaceX	OWN	1	1	2	0.96% of all shares, 1.6% of Class A	h2-005
+Nvidia	SpaceX	PAID	1	2	3	$51.3 billion of leased equipment	h2-036,h2-037,h2-038
+Nvidia	SpaceX	NEEDS	0	0	0		none
+Nvidia	SpaceX	FATE	0	1	2	; same safety body	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Nvidia	SpaceX	RIVAL	1	1	2		none
+Nvidia	SpaceX	FEUD	0	0	0		none
+Nvidia	Meta	OWN	0	1	1	$3 billion announced, about 0.2%	h3-073,h3-075
+Nvidia	Meta	PAID	1	1	2	millions of GPUs planned, price undisclosed	h3-072
+Nvidia	Meta	NEEDS	0	0	0		none
+Nvidia	Meta	FATE	0	1	3	; same safety body	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Nvidia	Meta	RIVAL	1	1	2	open models	none
+Nvidia	Meta	FEUD	0	0	0		none
+Nvidia	Microsoft	OWN	0	0	0		none
+Nvidia	Microsoft	PAID	1	1	2	undisclosed	h1-085
+Nvidia	Microsoft	NEEDS	0	0	0		none
+Nvidia	Microsoft	FATE	0	1	1	; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Nvidia	Microsoft	RIVAL	1	2	2	chips	s0-023
+Nvidia	Microsoft	FEUD	0	0	0		none
+Nvidia	Amazon	OWN	0	0	0		none
+Nvidia	Amazon	PAID	1	1	2	more than 1 million GPUs, price undisclosed	h3-033,h3-034
+Nvidia	Amazon	NEEDS	1	1	2	a cloud customer	h3-036
+Nvidia	Amazon	FATE	1	2	2	same release; same safety body	h6-056 to h6-073,h5-058 to h5-065
+Nvidia	Amazon	RIVAL	2	2	2	chips	s0-022
+Nvidia	Amazon	FEUD	0	0	0		none
+Nvidia	Mistral	OWN	1	2	3	undisclosed	s0-034
+Nvidia	Mistral	PAID	1	1	2	undisclosed	s0-034,s0-042
+Nvidia	Mistral	NEEDS	0	0	0		none
+Nvidia	Mistral	FATE	2	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Nvidia	Mistral	RIVAL	1	1	2		none
+Nvidia	Mistral	FEUD	0	0	0		none
+Nvidia	Cohere	OWN	1	2	3	undisclosed	s0-036
+Nvidia	Cohere	PAID	0	1	1	small	s0-036
+Nvidia	Cohere	NEEDS	0	0	0		none
+Nvidia	Cohere	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Nvidia	Cohere	RIVAL	1	1	2		none
+Nvidia	Cohere	FEUD	0	0	0		none
+Nvidia	Thinking Machines	OWN	1	2	3	undisclosed, "significant"	s0-027
+Nvidia	Thinking Machines	PAID	1	1	2	one gigawatt from 2027	s0-028
+Nvidia	Thinking Machines	NEEDS	0	0	0		none
+Nvidia	Thinking Machines	FATE	1	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Nvidia	Thinking Machines	RIVAL	1	1	2		none
+Nvidia	Thinking Machines	FEUD	0	0	0		none
+Nvidia	Reflection	OWN	2	2	3	$800 million of a $2 billion round	s0-025
+Nvidia	Reflection	PAID	0	1	1	through SpaceX	s0-024
+Nvidia	Reflection	NEEDS	0	0	0		none
+Nvidia	Reflection	FATE	1	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Nvidia	Reflection	RIVAL	1	1	2		none
+Nvidia	Reflection	FEUD	0	0	0		none
+Mistral	-	SKILL	0	2	3	refusal charts only	h6-037,h6-100,h6-135
+Mistral	OpenAI	OWN	0	0	0		none
+Mistral	OpenAI	PAID	0	0	0		none
+Mistral	OpenAI	NEEDS	0	0	0		none
+Mistral	OpenAI	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Mistral	OpenAI	RIVAL	1	2	3	both sell general models	none
+Mistral	OpenAI	FEUD	0	1	1		h5-205
+Mistral	Anthropic	OWN	0	0	0		none
+Mistral	Anthropic	PAID	0	0	0		none
+Mistral	Anthropic	NEEDS	0	0	0		none
+Mistral	Anthropic	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Mistral	Anthropic	RIVAL	1	2	3	both sell general models	none
+Mistral	Anthropic	FEUD	0	1	1		h5-203,h5-204
+Mistral	Google	OWN	0	0	0		none
+Mistral	Google	PAID	0	0	0		none
+Mistral	Google	NEEDS	0	1	1	a cloud customer in 2025, size undisclosed; now has its own data centers (ruling 1.2)	s0-048,s0-042
+Mistral	Google	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Mistral	Google	RIVAL	1	2	2	both sell general models	none
+Mistral	Google	FEUD	0	0	0		none
+Mistral	SpaceX	OWN	0	0	0		none
+Mistral	SpaceX	PAID	0	0	0		none
+Mistral	SpaceX	NEEDS	0	0	0		none
+Mistral	SpaceX	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Mistral	SpaceX	RIVAL	1	2	2		none
+Mistral	SpaceX	FEUD	0	0	0		none
+Mistral	Meta	OWN	0	0	0		none
+Mistral	Meta	PAID	0	0	0		none
+Mistral	Meta	NEEDS	0	0	0		none
+Mistral	Meta	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065
+Mistral	Meta	RIVAL	1	2	2	both sell general models	none
+Mistral	Meta	FEUD	0	0	0		none
+Mistral	Microsoft	OWN	1	1	1	below 1% by the regulator	s0-035,h1-075
+Mistral	Microsoft	PAID	2	3	3	a multibillion contract against about $1 billion of yearly revenue	h1-077,s0-045
+Mistral	Microsoft	NEEDS	0	1	2	a customer and a shop	h1-077
+Mistral	Microsoft	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Mistral	Microsoft	RIVAL	1	2	2		none
+Mistral	Microsoft	FEUD	0	0	0		none
+Mistral	Amazon	OWN	0	0	0		none
+Mistral	Amazon	PAID	0	0	0		none
+Mistral	Amazon	NEEDS	0	0	0		none
+Mistral	Amazon	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Mistral	Amazon	RIVAL	1	2	2	open-weight models	h6-066
+Mistral	Amazon	FEUD	0	0	0		none
+Mistral	Nvidia	OWN	1	2	3	undisclosed	s0-034
+Mistral	Nvidia	PAID	0	0	0		none
+Mistral	Nvidia	NEEDS	2	3	3	trained on Nvidia, models built with Nvidia (ruling 1.2)	s0-042,h6-070
+Mistral	Nvidia	FATE	2	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Mistral	Nvidia	RIVAL	1	1	2		none
+Mistral	Nvidia	FEUD	0	0	0		none
+Mistral	Cohere	OWN	0	0	0		none
+Mistral	Cohere	PAID	0	0	0		none
+Mistral	Cohere	NEEDS	0	0	0		none
+Mistral	Cohere	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Mistral	Cohere	RIVAL	1	2	3	open-weight models	none
+Mistral	Cohere	FEUD	0	0	0		none
+Mistral	Thinking Machines	OWN	0	0	0		none
+Mistral	Thinking Machines	PAID	0	0	0		none
+Mistral	Thinking Machines	NEEDS	0	0	0		none
+Mistral	Thinking Machines	FATE	1	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Mistral	Thinking Machines	RIVAL	1	2	2	open-weight models	none
+Mistral	Thinking Machines	FEUD	0	0	0		none
+Mistral	Reflection	OWN	0	0	0		none
+Mistral	Reflection	PAID	0	0	0		none
+Mistral	Reflection	NEEDS	0	0	0		none
+Mistral	Reflection	FATE	1	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Mistral	Reflection	RIVAL	1	2	2	open-weight models	none
+Mistral	Reflection	FEUD	0	0	0		none
+Cohere	-	SKILL	0	1	1	2025 test only	h6-047,h6-102,h6-132
+Cohere	OpenAI	OWN	0	0	0		none
+Cohere	OpenAI	PAID	0	0	0		none
+Cohere	OpenAI	NEEDS	0	0	0		none
+Cohere	OpenAI	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Cohere	OpenAI	RIVAL	1	2	2	both sell general models	none
+Cohere	OpenAI	FEUD	0	0	0		none
+Cohere	Anthropic	OWN	0	0	0		none
+Cohere	Anthropic	PAID	0	0	0		none
+Cohere	Anthropic	NEEDS	0	0	0		none
+Cohere	Anthropic	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Cohere	Anthropic	RIVAL	1	2	2	both sell general models	none
+Cohere	Anthropic	FEUD	0	0	0		none
+Cohere	Google	OWN	0	0	0		none
+Cohere	Google	PAID	0	0	0		none
+Cohere	Google	NEEDS	0	0	0		none
+Cohere	Google	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Cohere	Google	RIVAL	1	2	2	both sell general models	none
+Cohere	Google	FEUD	0	0	0		none
+Cohere	SpaceX	OWN	0	0	0		none
+Cohere	SpaceX	PAID	0	0	0		none
+Cohere	SpaceX	NEEDS	0	0	0		none
+Cohere	SpaceX	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Cohere	SpaceX	RIVAL	1	2	2		none
+Cohere	SpaceX	FEUD	0	0	0		none
+Cohere	Meta	OWN	0	0	0		none
+Cohere	Meta	PAID	0	0	0		none
+Cohere	Meta	NEEDS	0	0	0		none
+Cohere	Meta	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065
+Cohere	Meta	RIVAL	1	2	2	both sell general models	none
+Cohere	Meta	FEUD	0	0	0		none
+Cohere	Microsoft	OWN	0	0	0		none
+Cohere	Microsoft	PAID	0	0	0		none
+Cohere	Microsoft	NEEDS	0	0	0		none
+Cohere	Microsoft	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Cohere	Microsoft	RIVAL	1	2	2		none
+Cohere	Microsoft	FEUD	0	0	0		none
+Cohere	Amazon	OWN	0	0	0		none
+Cohere	Amazon	PAID	0	0	0		none
+Cohere	Amazon	NEEDS	0	0	0		none
+Cohere	Amazon	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Cohere	Amazon	RIVAL	1	2	2	open-weight models	h6-066
+Cohere	Amazon	FEUD	0	0	0		none
+Cohere	Nvidia	OWN	1	2	3	undisclosed	s0-036
+Cohere	Nvidia	PAID	0	0	0		none
+Cohere	Nvidia	NEEDS	2	3	3	says it trains all its models on Nvidia chips	s1-007
+Cohere	Nvidia	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Cohere	Nvidia	RIVAL	1	1	2		none
+Cohere	Nvidia	FEUD	0	0	0		none
+Cohere	Mistral	OWN	0	0	0		none
+Cohere	Mistral	PAID	0	0	0		none
+Cohere	Mistral	NEEDS	0	0	0		none
+Cohere	Mistral	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Cohere	Mistral	RIVAL	1	2	3	open-weight models	none
+Cohere	Mistral	FEUD	0	0	0		none
+Cohere	Thinking Machines	OWN	0	0	0		none
+Cohere	Thinking Machines	PAID	0	0	0		none
+Cohere	Thinking Machines	NEEDS	0	0	0		none
+Cohere	Thinking Machines	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Cohere	Thinking Machines	RIVAL	1	2	2	open-weight models	none
+Cohere	Thinking Machines	FEUD	0	0	0		none
+Cohere	Reflection	OWN	0	0	0		none
+Cohere	Reflection	PAID	0	0	0		none
+Cohere	Reflection	NEEDS	0	0	0		none
+Cohere	Reflection	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Cohere	Reflection	RIVAL	1	2	2	open-weight models	none
+Cohere	Reflection	FEUD	0	0	0		none
+Thinking Machines	-	SKILL	0	2	2	narrow tests	h6-043,h6-103,h6-133
+Thinking Machines	OpenAI	OWN	0	0	0		none
+Thinking Machines	OpenAI	PAID	0	0	0		none
+Thinking Machines	OpenAI	NEEDS	0	0	0		none
+Thinking Machines	OpenAI	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Thinking Machines	OpenAI	RIVAL	1	2	2	both sell general models	none
+Thinking Machines	OpenAI	FEUD	0	0	0		none
+Thinking Machines	Anthropic	OWN	0	0	0		none
+Thinking Machines	Anthropic	PAID	0	0	0		none
+Thinking Machines	Anthropic	NEEDS	0	0	0		none
+Thinking Machines	Anthropic	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Thinking Machines	Anthropic	RIVAL	1	2	2	both sell general models	none
+Thinking Machines	Anthropic	FEUD	0	0	0		none
+Thinking Machines	Google	OWN	0	0	0		none
+Thinking Machines	Google	PAID	0	0	0		none
+Thinking Machines	Google	NEEDS	2	2	3	cloud contract in single-digit billions	h2-074,s0-029
+Thinking Machines	Google	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Thinking Machines	Google	RIVAL	1	2	2	both sell general models	none
+Thinking Machines	Google	FEUD	0	0	0		none
+Thinking Machines	SpaceX	OWN	0	0	0		none
+Thinking Machines	SpaceX	PAID	0	0	0		none
+Thinking Machines	SpaceX	NEEDS	0	0	0		none
+Thinking Machines	SpaceX	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Thinking Machines	SpaceX	RIVAL	1	2	2		none
+Thinking Machines	SpaceX	FEUD	0	0	0		none
+Thinking Machines	Meta	OWN	0	0	0		none
+Thinking Machines	Meta	PAID	0	0	0		none
+Thinking Machines	Meta	NEEDS	0	0	0		none
+Thinking Machines	Meta	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065
+Thinking Machines	Meta	RIVAL	1	2	2	both sell general models	none
+Thinking Machines	Meta	FEUD	0	0	0		none
+Thinking Machines	Microsoft	OWN	0	0	0		none
+Thinking Machines	Microsoft	PAID	0	0	0		none
+Thinking Machines	Microsoft	NEEDS	0	0	0		none
+Thinking Machines	Microsoft	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Thinking Machines	Microsoft	RIVAL	1	2	2		none
+Thinking Machines	Microsoft	FEUD	0	0	0		none
+Thinking Machines	Amazon	OWN	0	0	0		none
+Thinking Machines	Amazon	PAID	0	0	0		none
+Thinking Machines	Amazon	NEEDS	0	0	0		none
+Thinking Machines	Amazon	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Thinking Machines	Amazon	RIVAL	1	2	2	open-weight models	h6-066
+Thinking Machines	Amazon	FEUD	0	0	0		none
+Thinking Machines	Nvidia	OWN	1	2	3	undisclosed, "significant"	s0-027
+Thinking Machines	Nvidia	PAID	0	0	0		none
+Thinking Machines	Nvidia	NEEDS	2	3	3	one gigawatt of Nvidia systems	s0-028,s0-027
+Thinking Machines	Nvidia	FATE	1	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Thinking Machines	Nvidia	RIVAL	1	1	2		none
+Thinking Machines	Nvidia	FEUD	0	0	0		none
+Thinking Machines	Mistral	OWN	0	0	0		none
+Thinking Machines	Mistral	PAID	0	0	0		none
+Thinking Machines	Mistral	NEEDS	0	0	0		none
+Thinking Machines	Mistral	FATE	1	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Thinking Machines	Mistral	RIVAL	1	2	2	open-weight models	none
+Thinking Machines	Mistral	FEUD	0	0	0		none
+Thinking Machines	Cohere	OWN	0	0	0		none
+Thinking Machines	Cohere	PAID	0	0	0		none
+Thinking Machines	Cohere	NEEDS	0	0	0		none
+Thinking Machines	Cohere	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Thinking Machines	Cohere	RIVAL	1	2	2	open-weight models	none
+Thinking Machines	Cohere	FEUD	0	0	0		none
+Thinking Machines	Reflection	OWN	0	0	0		none
+Thinking Machines	Reflection	PAID	0	0	0		none
+Thinking Machines	Reflection	NEEDS	0	0	0		none
+Thinking Machines	Reflection	FATE	1	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Thinking Machines	Reflection	RIVAL	1	2	2	open-weight models	none
+Thinking Machines	Reflection	FEUD	0	0	0		none
+Reflection	-	SKILL	2	2	2	full safety report; tests of rivals’ open models	h6-045,h6-104,h6-137,s0-043,s0-044
+Reflection	OpenAI	OWN	0	0	0		none
+Reflection	OpenAI	PAID	0	0	0		none
+Reflection	OpenAI	NEEDS	0	0	0		none
+Reflection	OpenAI	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Reflection	OpenAI	RIVAL	1	2	2	both sell general models	none
+Reflection	OpenAI	FEUD	0	0	0		none
+Reflection	Anthropic	OWN	0	0	0		none
+Reflection	Anthropic	PAID	0	0	0		none
+Reflection	Anthropic	NEEDS	0	0	0		none
+Reflection	Anthropic	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Reflection	Anthropic	RIVAL	1	2	2	both sell general models	none
+Reflection	Anthropic	FEUD	0	0	0		none
+Reflection	Google	OWN	0	0	0		none
+Reflection	Google	PAID	0	0	0		none
+Reflection	Google	NEEDS	1	1	2	a cloud customer, size undisclosed (ruling 1.2)	s0-047
+Reflection	Google	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Reflection	Google	RIVAL	1	2	2	both sell general models	none
+Reflection	Google	FEUD	0	0	0		none
+Reflection	SpaceX	OWN	0	0	0		none
+Reflection	SpaceX	PAID	0	0	0		none
+Reflection	SpaceX	NEEDS	3	3	3	first and largest computing contract	h2-022,h2-023
+Reflection	SpaceX	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Reflection	SpaceX	RIVAL	1	2	2		none
+Reflection	SpaceX	FEUD	0	0	0		none
+Reflection	Meta	OWN	0	0	0		none
+Reflection	Meta	PAID	0	0	0		none
+Reflection	Meta	NEEDS	0	0	0		none
+Reflection	Meta	FATE	0	0	1		h6-056 to h6-073,h5-058 to h5-065
+Reflection	Meta	RIVAL	1	2	2	both sell general models	none
+Reflection	Meta	FEUD	0	0	0		none
+Reflection	Microsoft	OWN	0	0	0		none
+Reflection	Microsoft	PAID	0	0	0		none
+Reflection	Microsoft	NEEDS	0	0	0		none
+Reflection	Microsoft	FATE	0	0	0		h6-056 to h6-073,h5-058 to h5-065
+Reflection	Microsoft	RIVAL	1	2	2		none
+Reflection	Microsoft	FEUD	0	0	0		none
+Reflection	Amazon	OWN	0	0	0		none
+Reflection	Amazon	PAID	0	0	0		none
+Reflection	Amazon	NEEDS	0	0	0		none
+Reflection	Amazon	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Reflection	Amazon	RIVAL	1	2	2	open-weight models	h6-066
+Reflection	Amazon	FEUD	0	0	0		none
+Reflection	Nvidia	OWN	2	2	3	$800 million of a $2 billion round	s0-025
+Reflection	Nvidia	PAID	0	0	0		none
+Reflection	Nvidia	NEEDS	2	3	3	says it trained on Nvidia chips; no other maker known	s1-016,s0-025
+Reflection	Nvidia	FATE	1	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Reflection	Nvidia	RIVAL	1	1	2		none
+Reflection	Nvidia	FEUD	0	0	0		none
+Reflection	Mistral	OWN	0	0	0		none
+Reflection	Mistral	PAID	0	0	0		none
+Reflection	Mistral	NEEDS	0	0	0		none
+Reflection	Mistral	FATE	1	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Reflection	Mistral	RIVAL	1	2	2	open-weight models	none
+Reflection	Mistral	FEUD	0	0	0		none
+Reflection	Cohere	OWN	0	0	0		none
+Reflection	Cohere	PAID	0	0	0		none
+Reflection	Cohere	NEEDS	0	0	0		none
+Reflection	Cohere	FATE	1	1	1	same release	h6-056 to h6-073,h5-058 to h5-065
+Reflection	Cohere	RIVAL	1	2	2	open-weight models	none
+Reflection	Cohere	FEUD	0	0	0		none
+Reflection	Thinking Machines	OWN	0	0	0		none
+Reflection	Thinking Machines	PAID	0	0	0		none
+Reflection	Thinking Machines	NEEDS	0	0	0		none
+Reflection	Thinking Machines	FATE	1	2	2	same release; joint programme	h6-056 to h6-073,h5-058 to h5-065,h5-094 to h5-105
+Reflection	Thinking Machines	RIVAL	1	2	2	open-weight models	none
+Reflection	Thinking Machines	FEUD	0	0	0		none
+DeepSeek	-	SKILL	1	2	3	broad test of an older flagship and of rivals; none of the newest	h6-035,k1-001,k1-002,k1-025,k1-026,k1-027
+Moonshot	-	SKILL	1	2	3	just under the frontier line; broad test of an older flagship	h6-032,k1-004,k1-005,k1-028,k1-029
+Alibaba	-	SKILL	1	2	3	narrow test of its own; broad tests of rivals	h6-034,k1-006,k1-040,k1-041,k1-042,k1-044,k1-046
+MiniMax	-	SKILL	0	2	3	one old in-house table	h6-033,k1-008,k1-009,k1-036,k1-037
+Z.ai	-	SKILL	1	2	3	multiple-choice tests of itself and rivals	h6-036,k1-011,k1-012,k1-013,k1-030,k1-031,k1-034
+StepFun	-	SKILL	0	0	1	no published test found	h6-038,k1-014,k1-047
+Tencent	-	SKILL	1	1	2	82-page card of its own; no test of a rival found	h6-041,k1-015,k1-016,k1-048
+ByteDance	-	SKILL	0	1	3	brief tests of older models; no index score	k1-017,k1-018,k1-019,k1-049
+Xiaomi	-	SKILL	0	1	2	one test; rivals unnamed	h6-044,k1-022,k1-051
+Baidu	-	SKILL	0	0	1	no published test found	h6-042,k1-020,k1-021,k1-050
+OpenAI	DeepSeek	OWN	0	0	0		none
+OpenAI	DeepSeek	PAID	0	0	0		none
+OpenAI	DeepSeek	NEEDS	0	0	0		none
+OpenAI	DeepSeek	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+OpenAI	DeepSeek	RIVAL	2	3	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+OpenAI	DeepSeek	FEUD	2	2	2	accused it of copying	h5-168,k4-050
+OpenAI	Moonshot	OWN	0	0	0		none
+OpenAI	Moonshot	PAID	0	0	0		none
+OpenAI	Moonshot	NEEDS	0	0	0		none
+OpenAI	Moonshot	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+OpenAI	Moonshot	RIVAL	2	3	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+OpenAI	Moonshot	FEUD	2	2	2	accused it of copying	k4-048,k4-049
+OpenAI	Alibaba	OWN	0	0	0		none
+OpenAI	Alibaba	PAID	0	1	1	staff use; access since suspended	k2-057,k4-051
+OpenAI	Alibaba	NEEDS	0	0	0		none
+OpenAI	Alibaba	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+OpenAI	Alibaba	RIVAL	2	2	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+OpenAI	Alibaba	FEUD	1	2	2	cut off its access	k4-051
+OpenAI	MiniMax	OWN	0	0	0		none
+OpenAI	MiniMax	PAID	0	0	0		none
+OpenAI	MiniMax	NEEDS	0	0	0		none
+OpenAI	MiniMax	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+OpenAI	MiniMax	RIVAL	2	2	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+OpenAI	MiniMax	FEUD	0	0	0		none
+OpenAI	Z.ai	OWN	0	0	0		none
+OpenAI	Z.ai	PAID	0	0	0		none
+OpenAI	Z.ai	NEEDS	0	0	0		none
+OpenAI	Z.ai	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+OpenAI	Z.ai	RIVAL	2	3	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+OpenAI	Z.ai	FEUD	0	0	1		k4-012
+OpenAI	StepFun	OWN	0	0	0		none
+OpenAI	StepFun	PAID	0	0	0		none
+OpenAI	StepFun	NEEDS	0	0	0		none
+OpenAI	StepFun	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+OpenAI	StepFun	RIVAL	0	2	2	both make general models, mostly for different customers	k4-042,k4-013
+OpenAI	StepFun	FEUD	0	0	0		none
+OpenAI	Tencent	OWN	0	0	0		none
+OpenAI	Tencent	PAID	0	1	1	reported access for a unit in Singapore	s1-011
+OpenAI	Tencent	NEEDS	0	0	0		none
+OpenAI	Tencent	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+OpenAI	Tencent	RIVAL	0	2	2	both make general models, mostly for different customers	k4-041,k4-013
+OpenAI	Tencent	FEUD	0	0	0		none
+OpenAI	ByteDance	OWN	0	0	0		none
+OpenAI	ByteDance	PAID	0	1	1	its models through Microsoft	k2-054
+OpenAI	ByteDance	NEEDS	0	0	0		none
+OpenAI	ByteDance	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+OpenAI	ByteDance	RIVAL	0	2	3	both make general models, mostly for different customers	k4-013
+OpenAI	ByteDance	FEUD	0	0	1		k4-074
+OpenAI	Xiaomi	OWN	0	0	0		none
+OpenAI	Xiaomi	PAID	0	0	0		none
+OpenAI	Xiaomi	NEEDS	0	0	0		none
+OpenAI	Xiaomi	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+OpenAI	Xiaomi	RIVAL	0	2	2	both make general models, mostly for different customers	k4-035
+OpenAI	Xiaomi	FEUD	0	0	0		none
+OpenAI	Baidu	OWN	0	0	0		none
+OpenAI	Baidu	PAID	0	1	1	reported access for a unit in Singapore	s1-013,k4-052
+OpenAI	Baidu	NEEDS	0	0	0		k4-052
+OpenAI	Baidu	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+OpenAI	Baidu	RIVAL	1	2	2	ChatGPT named in its annual report	k4-025
+OpenAI	Baidu	FEUD	1	2	2	had its models taken off Baidu’s shop	k4-052
+Anthropic	DeepSeek	OWN	0	0	0		none
+Anthropic	DeepSeek	PAID	0	0	0		none
+Anthropic	DeepSeek	NEEDS	0	0	0		none
+Anthropic	DeepSeek	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Anthropic	DeepSeek	RIVAL	2	3	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+Anthropic	DeepSeek	FEUD	2	2	2	accused it of copying	h5-158,h5-163
+Anthropic	Moonshot	OWN	0	0	0		none
+Anthropic	Moonshot	PAID	0	0	0		none
+Anthropic	Moonshot	NEEDS	0	0	0		none
+Anthropic	Moonshot	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Anthropic	Moonshot	RIVAL	2	3	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+Anthropic	Moonshot	FEUD	2	2	2	accused it of copying	h5-159,h5-162,k4-066
+Anthropic	Alibaba	OWN	0	0	0		none
+Anthropic	Alibaba	PAID	0	1	1	staff use until July 2026	k2-056,k4-072
+Anthropic	Alibaba	NEEDS	0	0	0		none
+Anthropic	Alibaba	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Anthropic	Alibaba	RIVAL	2	2	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+Anthropic	Alibaba	FEUD	2	2	2	accused it of copying; banned in return	h5-161,h5-167,k4-072
+Anthropic	MiniMax	OWN	0	0	0		none
+Anthropic	MiniMax	PAID	0	0	0		none
+Anthropic	MiniMax	NEEDS	0	0	0		none
+Anthropic	MiniMax	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Anthropic	MiniMax	RIVAL	2	2	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+Anthropic	MiniMax	FEUD	2	2	2	accused it of copying	h5-160,h5-166
+Anthropic	Z.ai	OWN	0	0	0		none
+Anthropic	Z.ai	PAID	0	0	0		none
+Anthropic	Z.ai	NEEDS	0	0	0		none
+Anthropic	Z.ai	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Anthropic	Z.ai	RIVAL	2	2	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+Anthropic	Z.ai	FEUD	2	2	2	accused it of copying	h5-164
+Anthropic	StepFun	OWN	0	0	0		none
+Anthropic	StepFun	PAID	0	0	0		none
+Anthropic	StepFun	NEEDS	0	0	0		none
+Anthropic	StepFun	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Anthropic	StepFun	RIVAL	0	2	2	both make general models, mostly for different customers	k4-042,k4-014
+Anthropic	StepFun	FEUD	0	0	2	shut out with every China-owned company	h4-061
+Anthropic	Tencent	OWN	0	0	0		none
+Anthropic	Tencent	PAID	0	0	0		none
+Anthropic	Tencent	NEEDS	0	0	0		none
+Anthropic	Tencent	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Anthropic	Tencent	RIVAL	0	2	2	both make general models, mostly for different customers	k4-041,k4-014
+Anthropic	Tencent	FEUD	0	0	2	shut out with every China-owned company	h4-061
+Anthropic	ByteDance	OWN	0	0	0		none
+Anthropic	ByteDance	PAID	0	0	0		none
+Anthropic	ByteDance	NEEDS	0	0	0		none
+Anthropic	ByteDance	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Anthropic	ByteDance	RIVAL	0	2	3	both make general models, mostly for different customers	k4-014
+Anthropic	ByteDance	FEUD	0	0	2	shut out with every China-owned company	h4-061,k4-073
+Anthropic	Xiaomi	OWN	0	0	0		none
+Anthropic	Xiaomi	PAID	0	0	0		none
+Anthropic	Xiaomi	NEEDS	0	0	0		none
+Anthropic	Xiaomi	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Anthropic	Xiaomi	RIVAL	0	2	2	both make general models, mostly for different customers	k4-036
+Anthropic	Xiaomi	FEUD	2	2	2	accused it of copying	h5-165
+Anthropic	Baidu	OWN	0	0	0		none
+Anthropic	Baidu	PAID	0	0	0		none
+Anthropic	Baidu	NEEDS	0	0	0		none
+Anthropic	Baidu	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Anthropic	Baidu	RIVAL	0	1	2	both make general models, mostly for different customers	k4-014,h4-061,h6-042
+Anthropic	Baidu	FEUD	0	0	2		h4-061
+Google	DeepSeek	OWN	0	0	0		none
+Google	DeepSeek	PAID	0	0	0		none
+Google	DeepSeek	NEEDS	0	0	1		k2-094
+Google	DeepSeek	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Google	DeepSeek	RIVAL	2	3	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+Google	DeepSeek	FEUD	0	0	0		k4-054
+Google	Moonshot	OWN	0	0	0		none
+Google	Moonshot	PAID	0	0	0		none
+Google	Moonshot	NEEDS	0	0	0		none
+Google	Moonshot	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Google	Moonshot	RIVAL	2	2	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+Google	Moonshot	FEUD	0	0	1		k4-056
+Google	Alibaba	OWN	0	0	0		none
+Google	Alibaba	PAID	0	1	1	staff use	k2-058
+Google	Alibaba	NEEDS	0	0	0		none
+Google	Alibaba	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Google	Alibaba	RIVAL	2	2	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+Google	Alibaba	FEUD	0	0	0		k4-054
+Google	MiniMax	OWN	0	0	0		none
+Google	MiniMax	PAID	0	0	0		none
+Google	MiniMax	NEEDS	0	0	0		none
+Google	MiniMax	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Google	MiniMax	RIVAL	1	2	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+Google	MiniMax	FEUD	0	0	0		k4-054
+Google	Z.ai	OWN	0	0	0		none
+Google	Z.ai	PAID	0	0	0		none
+Google	Z.ai	NEEDS	0	0	1		k2-095
+Google	Z.ai	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Google	Z.ai	RIVAL	2	3	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+Google	Z.ai	FEUD	0	0	0		k4-054
+Google	StepFun	OWN	0	0	0		none
+Google	StepFun	PAID	0	0	0		none
+Google	StepFun	NEEDS	0	0	0		none
+Google	StepFun	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Google	StepFun	RIVAL	0	2	2	both make general models, mostly for different customers	k4-042,k4-017
+Google	StepFun	FEUD	0	0	0		k4-054
+Google	Tencent	OWN	0	0	0		none
+Google	Tencent	PAID	0	1	1	reported access for a unit in Singapore	s1-012
+Google	Tencent	NEEDS	0	0	0		none
+Google	Tencent	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Google	Tencent	RIVAL	0	2	2	both make general models, mostly for different customers	k4-041,k4-017
+Google	Tencent	FEUD	0	0	0		k4-054
+Google	ByteDance	OWN	0	0	0		none
+Google	ByteDance	PAID	0	0	0		none
+Google	ByteDance	NEEDS	0	0	0		none
+Google	ByteDance	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Google	ByteDance	RIVAL	0	2	3	both make general models, mostly for different customers	k4-017
+Google	ByteDance	FEUD	0	0	0		k4-054
+Google	Xiaomi	OWN	0	0	0		none
+Google	Xiaomi	PAID	0	0	0		none
+Google	Xiaomi	NEEDS	0	0	0		none
+Google	Xiaomi	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Google	Xiaomi	RIVAL	0	2	2	both make general models, mostly for different customers	k4-017
+Google	Xiaomi	FEUD	0	0	0		k4-054
+Google	Baidu	OWN	0	0	0		none
+Google	Baidu	PAID	0	1	1	reported access for a unit in Singapore	s1-014,k4-053
+Google	Baidu	NEEDS	0	0	0		k4-053
+Google	Baidu	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Google	Baidu	RIVAL	1	2	3	Gemini named in its annual report	k4-024
+Google	Baidu	FEUD	1	2	2	had its models taken off Baidu’s shop	k4-053
+SpaceX	DeepSeek	OWN	0	0	0		none
+SpaceX	DeepSeek	PAID	0	0	0		none
+SpaceX	DeepSeek	NEEDS	0	0	0		none
+SpaceX	DeepSeek	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+SpaceX	DeepSeek	RIVAL	1	2	3	both sell models	k4-015
+SpaceX	DeepSeek	FEUD	0	0	0		k4-058
+SpaceX	Moonshot	OWN	0	0	0		none
+SpaceX	Moonshot	PAID	0	0	0		none
+SpaceX	Moonshot	NEEDS	1	1	3	Cursor’s model was built on Kimi; being replaced	k2-066,k2-067
+SpaceX	Moonshot	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+SpaceX	Moonshot	RIVAL	1	2	3	Musk set Grok against Kimi	k4-047
+SpaceX	Moonshot	FEUD	0	0	0		k4-058
+SpaceX	Alibaba	OWN	0	0	0		none
+SpaceX	Alibaba	PAID	0	0	0		none
+SpaceX	Alibaba	NEEDS	0	0	0		none
+SpaceX	Alibaba	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+SpaceX	Alibaba	RIVAL	1	2	3	both sell models	k4-015
+SpaceX	Alibaba	FEUD	0	0	0		k4-058
+SpaceX	MiniMax	OWN	0	0	0		none
+SpaceX	MiniMax	PAID	0	0	0		none
+SpaceX	MiniMax	NEEDS	0	0	0		none
+SpaceX	MiniMax	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+SpaceX	MiniMax	RIVAL	1	2	3	both sell models	k4-015
+SpaceX	MiniMax	FEUD	0	0	0		k4-058
+SpaceX	Z.ai	OWN	0	0	0		none
+SpaceX	Z.ai	PAID	0	0	0		none
+SpaceX	Z.ai	NEEDS	0	0	0		none
+SpaceX	Z.ai	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+SpaceX	Z.ai	RIVAL	1	2	3	both sell models	k4-090,k4-015
+SpaceX	Z.ai	FEUD	0	0	0		k4-058
+SpaceX	StepFun	OWN	0	0	0		none
+SpaceX	StepFun	PAID	0	0	0		none
+SpaceX	StepFun	NEEDS	0	0	0		none
+SpaceX	StepFun	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+SpaceX	StepFun	RIVAL	0	2	2	both make general models, mostly for different customers	k4-015
+SpaceX	StepFun	FEUD	0	0	0		k4-058
+SpaceX	Tencent	OWN	0	0	0		none
+SpaceX	Tencent	PAID	0	0	0		none
+SpaceX	Tencent	NEEDS	0	0	0		none
+SpaceX	Tencent	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+SpaceX	Tencent	RIVAL	0	2	2	both make general models, mostly for different customers	k4-015
+SpaceX	Tencent	FEUD	0	0	0		k4-058
+SpaceX	ByteDance	OWN	0	0	0		none
+SpaceX	ByteDance	PAID	0	0	0		none
+SpaceX	ByteDance	NEEDS	0	0	0		none
+SpaceX	ByteDance	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+SpaceX	ByteDance	RIVAL	0	2	2	both make general models, mostly for different customers	k4-015
+SpaceX	ByteDance	FEUD	0	0	0		k4-058
+SpaceX	Xiaomi	OWN	0	0	0		none
+SpaceX	Xiaomi	PAID	0	0	0		none
+SpaceX	Xiaomi	NEEDS	0	0	0		none
+SpaceX	Xiaomi	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+SpaceX	Xiaomi	RIVAL	0	2	2	both make general models, mostly for different customers	k4-015
+SpaceX	Xiaomi	FEUD	0	0	0		k4-058
+SpaceX	Baidu	OWN	0	0	0		none
+SpaceX	Baidu	PAID	0	0	0		none
+SpaceX	Baidu	NEEDS	0	0	0		none
+SpaceX	Baidu	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+SpaceX	Baidu	RIVAL	0	1	2	both make general models, mostly for different customers	k4-015,h6-042
+SpaceX	Baidu	FEUD	0	0	0		k4-058
+Meta	DeepSeek	OWN	0	0	0		none
+Meta	DeepSeek	PAID	0	0	1		none
+Meta	DeepSeek	NEEDS	0	0	0		none
+Meta	DeepSeek	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Meta	DeepSeek	RIVAL	1	2	3	both offer open models	k4-044,k4-045,k4-046
+Meta	DeepSeek	FEUD	0	0	0		k4-059
+Meta	Moonshot	OWN	0	0	0		none
+Meta	Moonshot	PAID	0	0	1		none
+Meta	Moonshot	NEEDS	0	0	0		none
+Meta	Moonshot	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Meta	Moonshot	RIVAL	1	2	3	both offer open models	k4-044,k4-045,k4-046
+Meta	Moonshot	FEUD	0	0	1		k4-057
+Meta	Alibaba	OWN	0	0	0		none
+Meta	Alibaba	PAID	0	0	2	no advertising sum found for this company	k2-059,k2-061
+Meta	Alibaba	NEEDS	0	1	1	Training data for Muse Spark reportedly drew on Qwen; no payment	k2-073
+Meta	Alibaba	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Meta	Alibaba	RIVAL	1	2	3	both offer open models	k4-044,k4-045,k4-046
+Meta	Alibaba	FEUD	0	0	0		k4-059
+Meta	MiniMax	OWN	0	0	0		none
+Meta	MiniMax	PAID	0	0	1		none
+Meta	MiniMax	NEEDS	0	0	0		none
+Meta	MiniMax	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Meta	MiniMax	RIVAL	1	2	3	both offer open models	k4-044,k4-045,k4-046
+Meta	MiniMax	FEUD	0	0	0		k4-059
+Meta	Z.ai	OWN	0	0	0		none
+Meta	Z.ai	PAID	0	0	1		none
+Meta	Z.ai	NEEDS	0	0	0		none
+Meta	Z.ai	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Meta	Z.ai	RIVAL	1	2	3	both offer open models	k4-044,k4-045,k4-046
+Meta	Z.ai	FEUD	0	0	0		k4-059
+Meta	StepFun	OWN	0	0	0		none
+Meta	StepFun	PAID	0	0	1		none
+Meta	StepFun	NEEDS	0	0	0		none
+Meta	StepFun	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Meta	StepFun	RIVAL	0	2	2	both make general models, mostly for different customers	k4-018
+Meta	StepFun	FEUD	0	0	0		k4-059
+Meta	Tencent	OWN	0	0	0		none
+Meta	Tencent	PAID	0	0	2	no advertising sum found for this company	k2-059,k2-061
+Meta	Tencent	NEEDS	0	0	0		none
+Meta	Tencent	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Meta	Tencent	RIVAL	0	2	2	both make general models, mostly for different customers	k4-018
+Meta	Tencent	FEUD	0	0	0		k4-059
+Meta	ByteDance	OWN	0	0	0		none
+Meta	ByteDance	PAID	0	0	2	no advertising sum found for this company	k2-059,k2-061
+Meta	ByteDance	NEEDS	0	0	0		none
+Meta	ByteDance	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Meta	ByteDance	RIVAL	0	2	3	both make general models, mostly for different customers	k4-018
+Meta	ByteDance	FEUD	0	0	0		k4-059
+Meta	Xiaomi	OWN	0	0	0		none
+Meta	Xiaomi	PAID	0	0	1		none
+Meta	Xiaomi	NEEDS	0	0	0		none
+Meta	Xiaomi	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Meta	Xiaomi	RIVAL	0	2	2	both make general models, mostly for different customers	k4-018
+Meta	Xiaomi	FEUD	0	0	0		k4-059
+Meta	Baidu	OWN	0	0	0		none
+Meta	Baidu	PAID	0	0	1		none
+Meta	Baidu	NEEDS	0	0	0		none
+Meta	Baidu	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Meta	Baidu	RIVAL	0	1	2	both make general models, mostly for different customers	k4-018,k4-043,h6-091
+Meta	Baidu	FEUD	0	0	0		k4-059
+Microsoft	DeepSeek	OWN	0	0	0		none
+Microsoft	DeepSeek	PAID	0	0	0		none
+Microsoft	DeepSeek	NEEDS	0	1	1	sells DeepSeek’s models itself	k2-090,k4-087
+Microsoft	DeepSeek	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Microsoft	DeepSeek	RIVAL	1	2	2	both sell models	k2-090,k4-016
+Microsoft	DeepSeek	FEUD	0	0	0		k4-060
+Microsoft	Moonshot	OWN	0	0	0		none
+Microsoft	Moonshot	PAID	0	0	0		none
+Microsoft	Moonshot	NEEDS	0	0	1		k2-092
+Microsoft	Moonshot	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Microsoft	Moonshot	RIVAL	1	2	2	both sell models	k2-092,k4-016
+Microsoft	Moonshot	FEUD	0	0	0		k4-060
+Microsoft	Alibaba	OWN	0	0	0		none
+Microsoft	Alibaba	PAID	0	0	0		none
+Microsoft	Alibaba	NEEDS	0	0	1		k2-091
+Microsoft	Alibaba	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Microsoft	Alibaba	RIVAL	1	2	2	both sell models	k2-091,k4-016
+Microsoft	Alibaba	FEUD	0	0	0		k4-060
+Microsoft	MiniMax	OWN	0	0	0		none
+Microsoft	MiniMax	PAID	0	0	0		none
+Microsoft	MiniMax	NEEDS	0	0	0		none
+Microsoft	MiniMax	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Microsoft	MiniMax	RIVAL	1	1	2	both sell models	k4-016
+Microsoft	MiniMax	FEUD	0	0	0		k4-060
+Microsoft	Z.ai	OWN	0	0	0		none
+Microsoft	Z.ai	PAID	0	0	0		none
+Microsoft	Z.ai	NEEDS	0	0	1		k2-093
+Microsoft	Z.ai	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Microsoft	Z.ai	RIVAL	1	2	2	both sell models	k2-093,k4-016
+Microsoft	Z.ai	FEUD	0	0	0		k4-060
+Microsoft	StepFun	OWN	0	0	0		none
+Microsoft	StepFun	PAID	0	0	0		none
+Microsoft	StepFun	NEEDS	0	0	0		none
+Microsoft	StepFun	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Microsoft	StepFun	RIVAL	0	1	2	both make general models, mostly for different customers	k4-016
+Microsoft	StepFun	FEUD	0	0	0		k4-060
+Microsoft	Tencent	OWN	0	0	0		none
+Microsoft	Tencent	PAID	1	1	1	a smaller customer than ByteDance	k2-055
+Microsoft	Tencent	NEEDS	0	0	0		none
+Microsoft	Tencent	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Microsoft	Tencent	RIVAL	0	1	2	both make general models, mostly for different customers	k4-016
+Microsoft	Tencent	FEUD	0	0	0		k4-060
+Microsoft	ByteDance	OWN	0	0	0		none
+Microsoft	ByteDance	PAID	1	1	1	over $1 billion a year, about 0.3% of its revenue	k2-052,k2-053
+Microsoft	ByteDance	NEEDS	0	0	0		none
+Microsoft	ByteDance	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Microsoft	ByteDance	RIVAL	0	1	2	both make general models, mostly for different customers	k4-016
+Microsoft	ByteDance	FEUD	0	0	0		k4-060
+Microsoft	Xiaomi	OWN	0	0	0		none
+Microsoft	Xiaomi	PAID	0	0	0		none
+Microsoft	Xiaomi	NEEDS	0	0	0		none
+Microsoft	Xiaomi	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Microsoft	Xiaomi	RIVAL	0	1	2	both make general models, mostly for different customers	k4-016
+Microsoft	Xiaomi	FEUD	0	0	0		k4-060
+Microsoft	Baidu	OWN	0	0	0		none
+Microsoft	Baidu	PAID	0	0	0		none
+Microsoft	Baidu	NEEDS	0	0	0		none
+Microsoft	Baidu	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Microsoft	Baidu	RIVAL	0	1	2	both make general models, mostly for different customers	k4-016,k3-056
+Microsoft	Baidu	FEUD	0	0	0		k4-060
+Amazon	DeepSeek	OWN	0	0	0		none
+Amazon	DeepSeek	PAID	0	0	0		none
+Amazon	DeepSeek	NEEDS	0	0	1		k2-083
+Amazon	DeepSeek	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Amazon	DeepSeek	RIVAL	1	2	2	both offer open models	k2-083,k4-019
+Amazon	DeepSeek	FEUD	0	0	0		k4-062
+Amazon	Moonshot	OWN	0	0	0		none
+Amazon	Moonshot	PAID	0	0	0		none
+Amazon	Moonshot	NEEDS	0	0	1		k2-081
+Amazon	Moonshot	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Amazon	Moonshot	RIVAL	1	2	2	both offer open models	k2-081,k4-019
+Amazon	Moonshot	FEUD	0	0	0		k4-062
+Amazon	Alibaba	OWN	0	0	0		none
+Amazon	Alibaba	PAID	0	0	0		none
+Amazon	Alibaba	NEEDS	0	0	1		k2-082
+Amazon	Alibaba	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Amazon	Alibaba	RIVAL	1	2	2	both offer open models	k2-082,k4-019
+Amazon	Alibaba	FEUD	0	0	0		k4-062
+Amazon	MiniMax	OWN	0	0	0		none
+Amazon	MiniMax	PAID	0	0	0		none
+Amazon	MiniMax	NEEDS	0	0	1		k2-084
+Amazon	MiniMax	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Amazon	MiniMax	RIVAL	1	2	2	both offer open models	k2-084,k4-019
+Amazon	MiniMax	FEUD	0	0	0		k4-062
+Amazon	Z.ai	OWN	0	0	0		none
+Amazon	Z.ai	PAID	0	0	0		none
+Amazon	Z.ai	NEEDS	0	1	1	Sells GLM among many models, with a reported revenue share	k2-086
+Amazon	Z.ai	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Amazon	Z.ai	RIVAL	1	2	2	both offer open models	k2-085,k4-019
+Amazon	Z.ai	FEUD	0	0	0		k4-062
+Amazon	StepFun	OWN	0	0	0		none
+Amazon	StepFun	PAID	0	0	0		none
+Amazon	StepFun	NEEDS	0	0	0		none
+Amazon	StepFun	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Amazon	StepFun	RIVAL	0	1	2	both make general models, mostly for different customers	k4-019
+Amazon	StepFun	FEUD	0	0	0		k4-062
+Amazon	Tencent	OWN	0	0	0		none
+Amazon	Tencent	PAID	0	0	0		none
+Amazon	Tencent	NEEDS	0	0	0		none
+Amazon	Tencent	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Amazon	Tencent	RIVAL	0	1	2	both make general models, mostly for different customers	k4-019
+Amazon	Tencent	FEUD	0	0	0		k4-062
+Amazon	ByteDance	OWN	0	0	0		none
+Amazon	ByteDance	PAID	0	0	0		none
+Amazon	ByteDance	NEEDS	0	0	0		none
+Amazon	ByteDance	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Amazon	ByteDance	RIVAL	0	1	2	both make general models, mostly for different customers	k4-019
+Amazon	ByteDance	FEUD	0	0	0		k4-062
+Amazon	Xiaomi	OWN	0	0	0		none
+Amazon	Xiaomi	PAID	0	0	0		none
+Amazon	Xiaomi	NEEDS	0	0	0		none
+Amazon	Xiaomi	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Amazon	Xiaomi	RIVAL	0	1	2	both make general models, mostly for different customers	k4-019
+Amazon	Xiaomi	FEUD	0	0	0		k4-062
+Amazon	Baidu	OWN	0	0	0		none
+Amazon	Baidu	PAID	0	0	0		none
+Amazon	Baidu	NEEDS	0	0	0		none
+Amazon	Baidu	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Amazon	Baidu	RIVAL	0	1	2	both make general models, mostly for different customers	k4-019,k3-056
+Amazon	Baidu	FEUD	0	0	0		k4-062
+Nvidia	DeepSeek	OWN	0	0	0		none
+Nvidia	DeepSeek	PAID	0	1	1	chips, mostly through others	h4-033,k2-045,k2-046,k2-047,k2-048,k2-049,k2-042
+Nvidia	DeepSeek	NEEDS	0	0	2		k4-077
+Nvidia	DeepSeek	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Nvidia	DeepSeek	RIVAL	1	1	2	both offer open models	k4-001,k4-077
+Nvidia	DeepSeek	FEUD	0	0	0		k4-061
+Nvidia	Moonshot	OWN	0	0	0		none
+Nvidia	Moonshot	PAID	0	1	1	chips, mostly through others	h4-033,k2-045,k2-046,k2-047,k2-048,k2-049,k2-042
+Nvidia	Moonshot	NEEDS	0	1	2	Free Kimi model listed in its shop among many	k2-077,k4-079
+Nvidia	Moonshot	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Nvidia	Moonshot	RIVAL	1	1	2	both offer open models	k4-001,k2-077
+Nvidia	Moonshot	FEUD	0	0	0		k4-061
+Nvidia	Alibaba	OWN	0	0	0		none
+Nvidia	Alibaba	PAID	1	1	2	chips; under 7.3% of its revenue	k2-018,k2-019,k2-029
+Nvidia	Alibaba	NEEDS	0	1	2	Nvidia’s model learned from Qwen	k2-074,k4-078
+Nvidia	Alibaba	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Nvidia	Alibaba	RIVAL	1	2	2	named in a filing for AI computing	k4-001
+Nvidia	Alibaba	FEUD	0	0	0		k4-061
+Nvidia	MiniMax	OWN	0	0	0		none
+Nvidia	MiniMax	PAID	0	1	1	chips, mostly through others	h4-033,k2-045,k2-046,k2-047,k2-048,k2-049,k2-042
+Nvidia	MiniMax	NEEDS	0	1	1	Nvidia’s model learned from it	k2-075
+Nvidia	MiniMax	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Nvidia	MiniMax	RIVAL	1	1	2	both offer open models	k2-075
+Nvidia	MiniMax	FEUD	0	0	0		k4-061
+Nvidia	Z.ai	OWN	0	0	0		none
+Nvidia	Z.ai	PAID	0	1	1	chips, mostly through others	h4-033,k2-045,k2-046,k2-047,k2-048,k2-049,k2-042
+Nvidia	Z.ai	NEEDS	0	1	1	Nvidia’s model learned from it	k2-076
+Nvidia	Z.ai	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Nvidia	Z.ai	RIVAL	1	1	2	both offer open models	k2-076
+Nvidia	Z.ai	FEUD	0	0	0		k4-061
+Nvidia	StepFun	OWN	0	0	0		none
+Nvidia	StepFun	PAID	0	1	1	chips, mostly through others	h4-033,k2-045,k2-046,k2-047,k2-048,k2-049,k2-042
+Nvidia	StepFun	NEEDS	0	0	0		none
+Nvidia	StepFun	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Nvidia	StepFun	RIVAL	0	1	2	both make general models, mostly for different customers	none
+Nvidia	StepFun	FEUD	0	0	0		k4-061
+Nvidia	Tencent	OWN	0	0	0		none
+Nvidia	Tencent	PAID	1	1	2	chips; under 7.3% of its revenue	k2-018,k2-019,k2-032
+Nvidia	Tencent	NEEDS	0	0	0		none
+Nvidia	Tencent	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Nvidia	Tencent	RIVAL	0	1	2	both make general models, mostly for different customers	none
+Nvidia	Tencent	FEUD	0	0	0		k4-061
+Nvidia	ByteDance	OWN	0	0	0		none
+Nvidia	ByteDance	PAID	1	1	2	chips; under 7.3% of its revenue	k2-018,k2-019,k2-026
+Nvidia	ByteDance	NEEDS	0	0	0		none
+Nvidia	ByteDance	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Nvidia	ByteDance	RIVAL	0	1	2	both make general models, mostly for different customers	h4-036
+Nvidia	ByteDance	FEUD	0	0	0		k4-061
+Nvidia	Xiaomi	OWN	0	0	0		none
+Nvidia	Xiaomi	PAID	0	1	1	chips, mostly through others	h4-033,k2-045,k2-046,k2-047,k2-048,k2-049,k2-042
+Nvidia	Xiaomi	NEEDS	0	0	0		none
+Nvidia	Xiaomi	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Nvidia	Xiaomi	RIVAL	0	1	2	both make general models, mostly for different customers	none
+Nvidia	Xiaomi	FEUD	0	0	0		k4-061
+Nvidia	Baidu	OWN	0	0	0		none
+Nvidia	Baidu	PAID	0	1	1	chips, sum undisclosed	k2-035,s1-005
+Nvidia	Baidu	NEEDS	0	0	0		none
+Nvidia	Baidu	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Nvidia	Baidu	RIVAL	1	2	2	named in a filing for AI computing	k4-002
+Nvidia	Baidu	FEUD	0	0	0		k4-061
+Mistral	DeepSeek	OWN	0	0	0		none
+Mistral	DeepSeek	PAID	0	0	0		none
+Mistral	DeepSeek	NEEDS	0	0	0		k2-096
+Mistral	DeepSeek	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Mistral	DeepSeek	RIVAL	2	2	3	measured against each other	k4-003,k4-004,k4-005,k4-006,k4-007,k4-008,k4-009
+Mistral	DeepSeek	FEUD	0	0	0		k4-063
+Mistral	Moonshot	OWN	0	0	0		none
+Mistral	Moonshot	PAID	0	0	0		none
+Mistral	Moonshot	NEEDS	0	0	0		k2-096
+Mistral	Moonshot	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Mistral	Moonshot	RIVAL	2	2	3	measured against each other	k4-003,k4-004,k4-005,k4-006,k4-007,k4-008,k4-009
+Mistral	Moonshot	FEUD	0	0	0		k4-063
+Mistral	Alibaba	OWN	0	0	0		none
+Mistral	Alibaba	PAID	0	0	0		none
+Mistral	Alibaba	NEEDS	0	0	0		k2-096
+Mistral	Alibaba	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Mistral	Alibaba	RIVAL	2	2	3	measured against each other	k4-003,k4-004,k4-005,k4-006,k4-007,k4-008,k4-009
+Mistral	Alibaba	FEUD	0	0	0		k4-063
+Mistral	MiniMax	OWN	0	0	0		none
+Mistral	MiniMax	PAID	0	0	0		none
+Mistral	MiniMax	NEEDS	0	0	0		k2-096
+Mistral	MiniMax	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Mistral	MiniMax	RIVAL	1	2	2	No pair fact; both sell general models	none
+Mistral	MiniMax	FEUD	0	0	0		k4-063
+Mistral	Z.ai	OWN	0	0	0		none
+Mistral	Z.ai	PAID	0	0	0		none
+Mistral	Z.ai	NEEDS	0	0	0		k2-096
+Mistral	Z.ai	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Mistral	Z.ai	RIVAL	2	2	3	measured against each other	k4-003,k4-004,k4-005,k4-006,k4-007,k4-008,k4-009
+Mistral	Z.ai	FEUD	0	0	0		k4-063
+Mistral	StepFun	OWN	0	0	0		none
+Mistral	StepFun	PAID	0	0	0		none
+Mistral	StepFun	NEEDS	0	0	0		k2-096
+Mistral	StepFun	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Mistral	StepFun	RIVAL	0	1	2	both make general models, mostly for different customers	none
+Mistral	StepFun	FEUD	0	0	0		k4-063
+Mistral	Tencent	OWN	0	0	0		none
+Mistral	Tencent	PAID	0	0	0		none
+Mistral	Tencent	NEEDS	0	0	0		k2-096
+Mistral	Tencent	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Mistral	Tencent	RIVAL	0	1	2	both make general models, mostly for different customers	none
+Mistral	Tencent	FEUD	0	0	0		k4-063
+Mistral	ByteDance	OWN	0	0	0		none
+Mistral	ByteDance	PAID	0	0	0		none
+Mistral	ByteDance	NEEDS	0	0	0		k2-096
+Mistral	ByteDance	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Mistral	ByteDance	RIVAL	0	1	2	both make general models, mostly for different customers	none
+Mistral	ByteDance	FEUD	0	0	0		k4-063
+Mistral	Xiaomi	OWN	0	0	0		none
+Mistral	Xiaomi	PAID	0	0	0		none
+Mistral	Xiaomi	NEEDS	0	0	0		k2-096
+Mistral	Xiaomi	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Mistral	Xiaomi	RIVAL	1	2	2	measured against each other	k4-010
+Mistral	Xiaomi	FEUD	0	0	0		k4-063
+Mistral	Baidu	OWN	0	0	0		none
+Mistral	Baidu	PAID	0	0	0		none
+Mistral	Baidu	NEEDS	0	0	0		none
+Mistral	Baidu	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Mistral	Baidu	RIVAL	0	1	2	both make general models, mostly for different customers	k4-006,k4-007,h6-091
+Mistral	Baidu	FEUD	0	0	0		k4-063
+Cohere	DeepSeek	OWN	0	0	0		none
+Cohere	DeepSeek	PAID	0	0	0		none
+Cohere	DeepSeek	NEEDS	0	0	0		k2-097
+Cohere	DeepSeek	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Cohere	DeepSeek	RIVAL	1	1	2	both sell models	k4-144
+Cohere	DeepSeek	FEUD	0	0	0		none
+Cohere	Moonshot	OWN	0	0	0		none
+Cohere	Moonshot	PAID	0	0	0		none
+Cohere	Moonshot	NEEDS	0	0	0		k2-097
+Cohere	Moonshot	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Cohere	Moonshot	RIVAL	1	1	2	both sell models	k4-144
+Cohere	Moonshot	FEUD	0	0	0		none
+Cohere	Alibaba	OWN	0	0	0		none
+Cohere	Alibaba	PAID	0	0	0		none
+Cohere	Alibaba	NEEDS	0	0	0		k2-097
+Cohere	Alibaba	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Cohere	Alibaba	RIVAL	1	1	2	both sell models	k4-144
+Cohere	Alibaba	FEUD	0	0	0		none
+Cohere	MiniMax	OWN	0	0	0		none
+Cohere	MiniMax	PAID	0	0	0		none
+Cohere	MiniMax	NEEDS	0	0	0		k2-097
+Cohere	MiniMax	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Cohere	MiniMax	RIVAL	1	1	2	both sell models	k4-144
+Cohere	MiniMax	FEUD	0	0	0		none
+Cohere	Z.ai	OWN	0	0	0		none
+Cohere	Z.ai	PAID	0	0	0		none
+Cohere	Z.ai	NEEDS	0	0	0		k2-097
+Cohere	Z.ai	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Cohere	Z.ai	RIVAL	1	1	2	both sell models	k4-144
+Cohere	Z.ai	FEUD	0	0	0		none
+Cohere	StepFun	OWN	0	0	0		none
+Cohere	StepFun	PAID	0	0	0		none
+Cohere	StepFun	NEEDS	0	0	0		k2-097
+Cohere	StepFun	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Cohere	StepFun	RIVAL	0	1	2	both make general models, mostly for different customers	k4-144
+Cohere	StepFun	FEUD	0	0	0		none
+Cohere	Tencent	OWN	0	0	0		none
+Cohere	Tencent	PAID	0	0	0		none
+Cohere	Tencent	NEEDS	0	0	0		k2-097
+Cohere	Tencent	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Cohere	Tencent	RIVAL	0	1	2	both make general models, mostly for different customers	k4-144
+Cohere	Tencent	FEUD	0	0	0		none
+Cohere	ByteDance	OWN	0	0	0		none
+Cohere	ByteDance	PAID	0	0	0		none
+Cohere	ByteDance	NEEDS	0	0	0		k2-097
+Cohere	ByteDance	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Cohere	ByteDance	RIVAL	0	1	2	both make general models, mostly for different customers	k4-144
+Cohere	ByteDance	FEUD	0	0	0		none
+Cohere	Xiaomi	OWN	0	0	0		none
+Cohere	Xiaomi	PAID	0	0	0		none
+Cohere	Xiaomi	NEEDS	0	0	0		k2-097
+Cohere	Xiaomi	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Cohere	Xiaomi	RIVAL	0	1	2	both make general models, mostly for different customers	k4-144
+Cohere	Xiaomi	FEUD	0	0	0		none
+Cohere	Baidu	OWN	0	0	0		none
+Cohere	Baidu	PAID	0	0	0		none
+Cohere	Baidu	NEEDS	0	0	0		none
+Cohere	Baidu	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Cohere	Baidu	RIVAL	0	1	2	both make general models, mostly for different customers	k4-144,h6-042
+Cohere	Baidu	FEUD	0	0	0		none
+Thinking Machines	DeepSeek	OWN	0	0	0		none
+Thinking Machines	DeepSeek	PAID	0	0	0		none
+Thinking Machines	DeepSeek	NEEDS	0	0	1		k2-069
+Thinking Machines	DeepSeek	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Thinking Machines	DeepSeek	RIVAL	1	2	2	both offer open models	k4-145
+Thinking Machines	DeepSeek	FEUD	0	0	0		none
+Thinking Machines	Moonshot	OWN	0	0	0		none
+Thinking Machines	Moonshot	PAID	0	0	0		none
+Thinking Machines	Moonshot	NEEDS	0	1	2	learned a little from Kimi, offers it for tuning	k2-068,k2-070
+Thinking Machines	Moonshot	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Thinking Machines	Moonshot	RIVAL	1	2	2	both offer open models	k4-145
+Thinking Machines	Moonshot	FEUD	0	0	0		none
+Thinking Machines	Alibaba	OWN	0	0	0		none
+Thinking Machines	Alibaba	PAID	0	0	0		none
+Thinking Machines	Alibaba	NEEDS	0	1	1	offers its models for tuning	k2-071
+Thinking Machines	Alibaba	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Thinking Machines	Alibaba	RIVAL	1	2	2	both offer open models	k4-145
+Thinking Machines	Alibaba	FEUD	0	0	0		none
+Thinking Machines	MiniMax	OWN	0	0	0		none
+Thinking Machines	MiniMax	PAID	0	0	0		none
+Thinking Machines	MiniMax	NEEDS	0	0	0		none
+Thinking Machines	MiniMax	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Thinking Machines	MiniMax	RIVAL	1	2	2	both offer open models	k4-145
+Thinking Machines	MiniMax	FEUD	0	0	0		none
+Thinking Machines	Z.ai	OWN	0	0	0		none
+Thinking Machines	Z.ai	PAID	0	0	0		none
+Thinking Machines	Z.ai	NEEDS	0	1	1	offers its models for tuning	k2-072
+Thinking Machines	Z.ai	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Thinking Machines	Z.ai	RIVAL	1	2	2	both offer open models	k4-145
+Thinking Machines	Z.ai	FEUD	0	0	0		none
+Thinking Machines	StepFun	OWN	0	0	0		none
+Thinking Machines	StepFun	PAID	0	0	0		none
+Thinking Machines	StepFun	NEEDS	0	0	0		none
+Thinking Machines	StepFun	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Thinking Machines	StepFun	RIVAL	0	1	2	both make general models, mostly for different customers	none
+Thinking Machines	StepFun	FEUD	0	0	0		none
+Thinking Machines	Tencent	OWN	0	0	0		none
+Thinking Machines	Tencent	PAID	0	0	0		none
+Thinking Machines	Tencent	NEEDS	0	0	0		none
+Thinking Machines	Tencent	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Thinking Machines	Tencent	RIVAL	0	1	2	both make general models, mostly for different customers	none
+Thinking Machines	Tencent	FEUD	0	0	0		none
+Thinking Machines	ByteDance	OWN	0	0	0		none
+Thinking Machines	ByteDance	PAID	0	0	0		none
+Thinking Machines	ByteDance	NEEDS	0	0	0		none
+Thinking Machines	ByteDance	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Thinking Machines	ByteDance	RIVAL	0	1	2	both make general models, mostly for different customers	none
+Thinking Machines	ByteDance	FEUD	0	0	0		none
+Thinking Machines	Xiaomi	OWN	0	0	0		none
+Thinking Machines	Xiaomi	PAID	0	0	0		none
+Thinking Machines	Xiaomi	NEEDS	0	0	0		none
+Thinking Machines	Xiaomi	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Thinking Machines	Xiaomi	RIVAL	0	1	2	both make general models, mostly for different customers	none
+Thinking Machines	Xiaomi	FEUD	0	0	0		none
+Thinking Machines	Baidu	OWN	0	0	0		none
+Thinking Machines	Baidu	PAID	0	0	0		none
+Thinking Machines	Baidu	NEEDS	0	0	0		none
+Thinking Machines	Baidu	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Thinking Machines	Baidu	RIVAL	0	1	2	both make general models, mostly for different customers	k4-145,h6-091
+Thinking Machines	Baidu	FEUD	0	0	0		none
+Reflection	DeepSeek	OWN	0	0	0		none
+Reflection	DeepSeek	PAID	0	0	0		none
+Reflection	DeepSeek	NEEDS	0	0	1		k2-078
+Reflection	DeepSeek	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Reflection	DeepSeek	RIVAL	2	2	3	measured against each other	k4-003,k4-004,k4-005,k4-006,k4-007,k4-008,k4-009
+Reflection	DeepSeek	FEUD	0	0	0		k4-064
+Reflection	Moonshot	OWN	0	0	0		none
+Reflection	Moonshot	PAID	0	0	0		none
+Reflection	Moonshot	NEEDS	0	0	1		k2-079
+Reflection	Moonshot	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Reflection	Moonshot	RIVAL	1	2	2	both offer open models	k2-079
+Reflection	Moonshot	FEUD	0	0	0		k4-064
+Reflection	Alibaba	OWN	0	0	0		none
+Reflection	Alibaba	PAID	0	0	0		none
+Reflection	Alibaba	NEEDS	0	0	0		none
+Reflection	Alibaba	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Reflection	Alibaba	RIVAL	2	2	3	measured against each other	k4-003,k4-004,k4-005,k4-006,k4-007,k4-008,k4-009
+Reflection	Alibaba	FEUD	0	0	0		k4-064
+Reflection	MiniMax	OWN	0	0	0		none
+Reflection	MiniMax	PAID	0	0	0		none
+Reflection	MiniMax	NEEDS	0	0	0		none
+Reflection	MiniMax	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Reflection	MiniMax	RIVAL	1	2	2	No pair fact; both offer general open models	none
+Reflection	MiniMax	FEUD	0	0	0		k4-064
+Reflection	Z.ai	OWN	0	0	0		none
+Reflection	Z.ai	PAID	0	0	0		none
+Reflection	Z.ai	NEEDS	0	0	1		k2-080
+Reflection	Z.ai	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Reflection	Z.ai	RIVAL	2	2	3	measured against each other	k4-003,k4-004,k4-005,k4-006,k4-007,k4-008,k4-009
+Reflection	Z.ai	FEUD	0	0	0		k4-064
+Reflection	StepFun	OWN	0	0	0		none
+Reflection	StepFun	PAID	0	0	0		none
+Reflection	StepFun	NEEDS	0	0	0		none
+Reflection	StepFun	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Reflection	StepFun	RIVAL	0	1	2	both make general models, mostly for different customers	none
+Reflection	StepFun	FEUD	0	0	0		k4-064
+Reflection	Tencent	OWN	0	0	0		none
+Reflection	Tencent	PAID	0	0	0		none
+Reflection	Tencent	NEEDS	0	0	0		none
+Reflection	Tencent	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Reflection	Tencent	RIVAL	0	1	2	both make general models, mostly for different customers	none
+Reflection	Tencent	FEUD	0	0	0		k4-064
+Reflection	ByteDance	OWN	0	0	0		none
+Reflection	ByteDance	PAID	0	0	0		none
+Reflection	ByteDance	NEEDS	0	0	0		none
+Reflection	ByteDance	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Reflection	ByteDance	RIVAL	0	1	2	both make general models, mostly for different customers	none
+Reflection	ByteDance	FEUD	0	0	0		k4-064
+Reflection	Xiaomi	OWN	0	0	0		none
+Reflection	Xiaomi	PAID	0	0	0		none
+Reflection	Xiaomi	NEEDS	0	0	0		none
+Reflection	Xiaomi	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Reflection	Xiaomi	RIVAL	0	1	2	both make general models, mostly for different customers	none
+Reflection	Xiaomi	FEUD	0	0	0		k4-064
+Reflection	Baidu	OWN	0	0	0		none
+Reflection	Baidu	PAID	0	0	0		none
+Reflection	Baidu	NEEDS	0	0	0		none
+Reflection	Baidu	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Reflection	Baidu	RIVAL	0	1	2	both make general models, mostly for different customers	k4-004,k4-005,h6-091
+Reflection	Baidu	FEUD	0	0	0		k4-064
+DeepSeek	OpenAI	OWN	0	0	0		none
+DeepSeek	OpenAI	PAID	0	0	0		none
+DeepSeek	OpenAI	NEEDS	0	0	0		none
+DeepSeek	OpenAI	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+DeepSeek	OpenAI	RIVAL	2	3	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+DeepSeek	OpenAI	FEUD	2	2	2	accused it of copying	h5-168,k4-050
+DeepSeek	Anthropic	OWN	0	0	0		none
+DeepSeek	Anthropic	PAID	0	0	0		none
+DeepSeek	Anthropic	NEEDS	0	0	0		none
+DeepSeek	Anthropic	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+DeepSeek	Anthropic	RIVAL	2	3	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+DeepSeek	Anthropic	FEUD	2	2	2	accused it of copying	h5-158,h5-163
+DeepSeek	Google	OWN	0	0	0		none
+DeepSeek	Google	PAID	0	0	1		k2-094
+DeepSeek	Google	NEEDS	0	1	1	Google sells its model as a managed service; no payment shown	k2-094
+DeepSeek	Google	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+DeepSeek	Google	RIVAL	2	3	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+DeepSeek	Google	FEUD	0	0	0		k4-054
+DeepSeek	SpaceX	OWN	0	0	0		none
+DeepSeek	SpaceX	PAID	0	0	0		none
+DeepSeek	SpaceX	NEEDS	0	0	0		none
+DeepSeek	SpaceX	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+DeepSeek	SpaceX	RIVAL	1	2	3	both sell models	k4-015
+DeepSeek	SpaceX	FEUD	0	0	0		k4-058
+DeepSeek	Meta	OWN	0	0	0		none
+DeepSeek	Meta	PAID	0	0	0		none
+DeepSeek	Meta	NEEDS	0	0	0		none
+DeepSeek	Meta	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+DeepSeek	Meta	RIVAL	1	2	3	both offer open models	k4-044,k4-045,k4-046
+DeepSeek	Meta	FEUD	0	0	0		k4-059
+DeepSeek	Microsoft	OWN	0	0	0		none
+DeepSeek	Microsoft	PAID	0	0	1		k2-090
+DeepSeek	Microsoft	NEEDS	0	1	1	Microsoft sells its models; public weights, no payment shown	k2-090
+DeepSeek	Microsoft	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+DeepSeek	Microsoft	RIVAL	1	2	2	both sell models	k2-090,k4-016
+DeepSeek	Microsoft	FEUD	0	0	0		k4-060
+DeepSeek	Amazon	OWN	0	0	0		none
+DeepSeek	Amazon	PAID	0	0	1		k2-083
+DeepSeek	Amazon	NEEDS	0	1	1	Older DeepSeek models sold in Amazon's shop; public weights, no payment shown	k2-083
+DeepSeek	Amazon	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+DeepSeek	Amazon	RIVAL	1	2	2	both offer open models	k2-083,k4-019
+DeepSeek	Amazon	FEUD	0	0	0		k4-062
+DeepSeek	Nvidia	OWN	0	0	0		none
+DeepSeek	Nvidia	PAID	0	0	0		none
+DeepSeek	Nvidia	NEEDS	2	2	3	says it trained on Nvidia and Huawei chips together	h4-033,s1-004,k2-045
+DeepSeek	Nvidia	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+DeepSeek	Nvidia	RIVAL	1	1	2	both offer open models	k4-001,k4-077
+DeepSeek	Nvidia	FEUD	0	0	0		k4-061
+DeepSeek	Mistral	OWN	0	0	0		none
+DeepSeek	Mistral	PAID	0	0	0		none
+DeepSeek	Mistral	NEEDS	0	0	0		none
+DeepSeek	Mistral	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+DeepSeek	Mistral	RIVAL	2	2	3	measured against each other	k4-003,k4-004,k4-005,k4-006,k4-007,k4-008,k4-009
+DeepSeek	Mistral	FEUD	0	0	0		k4-063
+DeepSeek	Cohere	OWN	0	0	0		none
+DeepSeek	Cohere	PAID	0	0	0		none
+DeepSeek	Cohere	NEEDS	0	0	0		none
+DeepSeek	Cohere	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+DeepSeek	Cohere	RIVAL	1	1	2	both sell models	k4-144
+DeepSeek	Cohere	FEUD	0	0	0		none
+DeepSeek	Thinking Machines	OWN	0	0	0		none
+DeepSeek	Thinking Machines	PAID	0	0	0		none
+DeepSeek	Thinking Machines	NEEDS	0	0	0		none
+DeepSeek	Thinking Machines	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+DeepSeek	Thinking Machines	RIVAL	1	2	2	both offer open models	k4-145
+DeepSeek	Thinking Machines	FEUD	0	0	0		none
+DeepSeek	Reflection	OWN	0	0	0		none
+DeepSeek	Reflection	PAID	0	0	0		none
+DeepSeek	Reflection	NEEDS	0	0	0		none
+DeepSeek	Reflection	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+DeepSeek	Reflection	RIVAL	2	2	3	measured against each other	k4-003,k4-004,k4-005,k4-006,k4-007,k4-008,k4-009
+DeepSeek	Reflection	FEUD	0	0	0		k4-064
+DeepSeek	Moonshot	OWN	0	0	0		none
+DeepSeek	Moonshot	PAID	0	0	0		none
+DeepSeek	Moonshot	NEEDS	0	0	0		none
+DeepSeek	Moonshot	FATE	1	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+DeepSeek	Moonshot	RIVAL	2	3	3	sell models to the same customers	k4-028,k4-029,k3-061
+DeepSeek	Moonshot	FEUD	0	0	0		k3-084,k3-085,k3-086
+DeepSeek	Alibaba	OWN	0	0	0		none
+DeepSeek	Alibaba	PAID	0	0	0		none
+DeepSeek	Alibaba	NEEDS	0	1	1	a shop for its models	k3-035
+DeepSeek	Alibaba	FATE	0	1	1	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+DeepSeek	Alibaba	RIVAL	2	3	3	sell models to the same customers	h4-032,k3-057,k3-060,k3-068
+DeepSeek	Alibaba	FEUD	0	0	2	dropped its model for three months	k3-081
+DeepSeek	MiniMax	OWN	0	0	0		none
+DeepSeek	MiniMax	PAID	0	0	0		none
+DeepSeek	MiniMax	NEEDS	0	0	0		none
+DeepSeek	MiniMax	FATE	0	1	2	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+DeepSeek	MiniMax	RIVAL	2	3	3	sell models to the same customers	k4-028,k4-029,k3-061
+DeepSeek	MiniMax	FEUD	0	0	0		k3-084,k3-085,k3-086
+DeepSeek	Z.ai	OWN	0	0	0		none
+DeepSeek	Z.ai	PAID	0	0	0		none
+DeepSeek	Z.ai	NEEDS	0	0	0		none
+DeepSeek	Z.ai	FATE	1	2	2	same release; same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+DeepSeek	Z.ai	RIVAL	2	3	3	sell models to the same customers	k4-028,k4-029,k3-061
+DeepSeek	Z.ai	FEUD	0	0	0		k3-084,k3-085,k3-086
+DeepSeek	StepFun	OWN	0	0	0		none
+DeepSeek	StepFun	PAID	0	0	0		none
+DeepSeek	StepFun	NEEDS	0	0	0		none
+DeepSeek	StepFun	FATE	0	0	2		k1-062,k1-064,k1-065,h4-040 to h4-049
+DeepSeek	StepFun	RIVAL	2	3	3	both sell general models in China	k3-030,k3-037,k3-035
+DeepSeek	StepFun	FEUD	0	0	0		k3-084,k3-085,k3-086
+DeepSeek	Tencent	OWN	2	2	2	about 4% through two partnerships	h4-010,h4-011,k3-007
+DeepSeek	Tencent	PAID	1	1	3	now the largest user of its models, sum undisclosed	k3-046,k3-025
+DeepSeek	Tencent	NEEDS	0	1	2	a shop for its models	k3-025
+DeepSeek	Tencent	FATE	1	2	2	same release; same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+DeepSeek	Tencent	RIVAL	2	3	3	Offered beside Tencent's own model to the same customers	k3-025
+DeepSeek	Tencent	FEUD	0	0	0		k3-084,k3-085,k3-086
+DeepSeek	ByteDance	OWN	0	0	0		none
+DeepSeek	ByteDance	PAID	1	1	3	long the largest user of its models, sum undisclosed	k3-046
+DeepSeek	ByteDance	NEEDS	0	1	2	a shop for its models	k3-042
+DeepSeek	ByteDance	FATE	0	1	1	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+DeepSeek	ByteDance	RIVAL	2	3	3	rival assistants	k3-067
+DeepSeek	ByteDance	FEUD	0	0	2	refused its phone agent	k3-077
+DeepSeek	Xiaomi	OWN	0	0	0		none
+DeepSeek	Xiaomi	PAID	0	0	0		none
+DeepSeek	Xiaomi	NEEDS	0	0	0		none
+DeepSeek	Xiaomi	FATE	1	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+DeepSeek	Xiaomi	RIVAL	1	2	3	both make general models in China	h6-044,k1-082
+DeepSeek	Xiaomi	FEUD	0	0	0		k3-084,k3-085,k3-086
+DeepSeek	Baidu	OWN	0	0	0		none
+DeepSeek	Baidu	PAID	0	0	0		none
+DeepSeek	Baidu	NEEDS	0	0	1		k3-048
+DeepSeek	Baidu	FATE	1	2	2	same release; same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+DeepSeek	Baidu	RIVAL	2	3	3	both offer assistants in China	k3-055
+DeepSeek	Baidu	FEUD	1	1	1	its chief executive called it slow and expensive	k3-083
+Moonshot	OpenAI	OWN	0	0	0		none
+Moonshot	OpenAI	PAID	0	0	0		none
+Moonshot	OpenAI	NEEDS	0	0	0		none
+Moonshot	OpenAI	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Moonshot	OpenAI	RIVAL	2	3	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+Moonshot	OpenAI	FEUD	2	2	2	accused it of copying	k4-048,k4-049
+Moonshot	Anthropic	OWN	0	0	0		none
+Moonshot	Anthropic	PAID	0	0	0		none
+Moonshot	Anthropic	NEEDS	0	0	0		none
+Moonshot	Anthropic	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Moonshot	Anthropic	RIVAL	2	3	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+Moonshot	Anthropic	FEUD	2	2	2	accused it of copying	h5-159,h5-162,k4-066
+Moonshot	Google	OWN	0	0	0		none
+Moonshot	Google	PAID	0	0	1	a revenue share was sought; no deal found	k2-089
+Moonshot	Google	NEEDS	0	0	1		k2-089
+Moonshot	Google	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Moonshot	Google	RIVAL	2	2	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+Moonshot	Google	FEUD	0	0	1		k4-056
+Moonshot	SpaceX	OWN	0	0	0		none
+Moonshot	SpaceX	PAID	0	0	1	no payment found	k2-066
+Moonshot	SpaceX	NEEDS	0	0	0		none
+Moonshot	SpaceX	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Moonshot	SpaceX	RIVAL	1	2	3	Musk set Grok against Kimi	k4-047
+Moonshot	SpaceX	FEUD	0	0	0		k4-058
+Moonshot	Meta	OWN	0	0	0		none
+Moonshot	Meta	PAID	0	0	0		none
+Moonshot	Meta	NEEDS	0	0	0		none
+Moonshot	Meta	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Moonshot	Meta	RIVAL	1	2	3	both offer open models	k4-044,k4-045,k4-046
+Moonshot	Meta	FEUD	0	0	1		k4-057
+Moonshot	Microsoft	OWN	0	0	0		none
+Moonshot	Microsoft	PAID	0	0	2	a revenue share was sought; no deal found	k2-087
+Moonshot	Microsoft	NEEDS	0	0	1		k2-092
+Moonshot	Microsoft	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Moonshot	Microsoft	RIVAL	1	2	2	both sell models	k2-092,k4-016
+Moonshot	Microsoft	FEUD	0	0	0		k4-060
+Moonshot	Amazon	OWN	0	0	0		none
+Moonshot	Amazon	PAID	1	1	2	a revenue share, size undisclosed	s1-010,k2-088
+Moonshot	Amazon	NEEDS	1	1	2	its models are sold there for a share	s1-010,k2-081,k4-089
+Moonshot	Amazon	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Moonshot	Amazon	RIVAL	1	2	2	both offer open models	k2-081,k4-019
+Moonshot	Amazon	FEUD	0	0	0		k4-062
+Moonshot	Nvidia	OWN	0	0	0		none
+Moonshot	Nvidia	PAID	0	0	0		none
+Moonshot	Nvidia	NEEDS	2	2	3	says it trained on Nvidia chips; runs its models on Chinese ones too	s1-001,s1-017,h4-031
+Moonshot	Nvidia	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Moonshot	Nvidia	RIVAL	1	1	2	both offer open models	k4-001,k2-077
+Moonshot	Nvidia	FEUD	0	0	0		k4-061
+Moonshot	Mistral	OWN	0	0	0		none
+Moonshot	Mistral	PAID	0	0	0		none
+Moonshot	Mistral	NEEDS	0	0	0		none
+Moonshot	Mistral	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Moonshot	Mistral	RIVAL	2	2	3	measured against each other	k4-003,k4-004,k4-005,k4-006,k4-007,k4-008,k4-009
+Moonshot	Mistral	FEUD	0	0	0		k4-063
+Moonshot	Cohere	OWN	0	0	0		none
+Moonshot	Cohere	PAID	0	0	0		none
+Moonshot	Cohere	NEEDS	0	0	0		none
+Moonshot	Cohere	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Moonshot	Cohere	RIVAL	1	1	2	both sell models	k4-144
+Moonshot	Cohere	FEUD	0	0	0		none
+Moonshot	Thinking Machines	OWN	0	0	0		none
+Moonshot	Thinking Machines	PAID	0	0	0		none
+Moonshot	Thinking Machines	NEEDS	0	0	1		k2-070
+Moonshot	Thinking Machines	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Moonshot	Thinking Machines	RIVAL	1	2	2	both offer open models	k4-145
+Moonshot	Thinking Machines	FEUD	0	0	0		none
+Moonshot	Reflection	OWN	0	0	0		none
+Moonshot	Reflection	PAID	0	0	0		none
+Moonshot	Reflection	NEEDS	0	0	0		none
+Moonshot	Reflection	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Moonshot	Reflection	RIVAL	1	2	2	both offer open models	k2-079
+Moonshot	Reflection	FEUD	0	0	0		k4-064
+Moonshot	DeepSeek	OWN	0	0	0		none
+Moonshot	DeepSeek	PAID	0	0	0		none
+Moonshot	DeepSeek	NEEDS	0	0	0		none
+Moonshot	DeepSeek	FATE	1	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Moonshot	DeepSeek	RIVAL	2	3	3	sell models to the same customers	k4-028,k4-029,k3-061
+Moonshot	DeepSeek	FEUD	0	0	0		k3-084,k3-085,k3-086
+Moonshot	Alibaba	OWN	2	3	3	36% bought by March 2024; today’s share unknown	h4-016
+Moonshot	Alibaba	PAID	1	1	2	a share of usage revenue, undisclosed	k3-020
+Moonshot	Alibaba	NEEDS	2	3	3	most of its known computing	h4-031,k3-019
+Moonshot	Alibaba	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Moonshot	Alibaba	RIVAL	2	3	3	sell models to the same customers	h4-032,k3-057,k3-060,k3-068
+Moonshot	Alibaba	FEUD	0	0	0		k3-084,k3-085,k3-086
+Moonshot	MiniMax	OWN	0	0	0		none
+Moonshot	MiniMax	PAID	0	0	0		none
+Moonshot	MiniMax	NEEDS	0	0	0		none
+Moonshot	MiniMax	FATE	0	0	2		k1-062,k1-064,k1-065,h4-040 to h4-049
+Moonshot	MiniMax	RIVAL	2	3	3	sell models to the same customers	k4-028,k4-029,k3-061
+Moonshot	MiniMax	FEUD	0	0	0		k3-084,k3-085,k3-086
+Moonshot	Z.ai	OWN	0	0	0		none
+Moonshot	Z.ai	PAID	0	0	0		none
+Moonshot	Z.ai	NEEDS	0	0	0		none
+Moonshot	Z.ai	FATE	1	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Moonshot	Z.ai	RIVAL	2	3	3	sell models to the same customers	k4-028,k4-029,k3-061
+Moonshot	Z.ai	FEUD	0	0	0		k3-084,k3-085,k3-086
+Moonshot	StepFun	OWN	0	0	0		none
+Moonshot	StepFun	PAID	0	0	0		none
+Moonshot	StepFun	NEEDS	0	0	0		none
+Moonshot	StepFun	FATE	0	0	2		k1-062,k1-064,k1-065,h4-040 to h4-049
+Moonshot	StepFun	RIVAL	2	3	3	both sell general models in China	k3-030,k3-037,k3-033
+Moonshot	StepFun	FEUD	0	0	0		k3-084,k3-085,k3-086
+Moonshot	Tencent	OWN	1	2	3	a shareholder, size undisclosed	h4-017
+Moonshot	Tencent	PAID	1	1	3	now the largest user of its models, sum undisclosed	k3-046,k3-028
+Moonshot	Tencent	NEEDS	0	1	2	a shop for its models	k3-046
+Moonshot	Tencent	FATE	1	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Moonshot	Tencent	RIVAL	2	3	3	Offered beside Tencent's own model to the same customers	k3-026,k3-027,k3-028
+Moonshot	Tencent	FEUD	0	0	0		k3-084,k3-085,k3-086
+Moonshot	ByteDance	OWN	0	0	0		none
+Moonshot	ByteDance	PAID	1	1	3	long the largest user of its models, sum undisclosed	k3-046
+Moonshot	ByteDance	NEEDS	0	1	2	a shop for its models	k3-046
+Moonshot	ByteDance	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Moonshot	ByteDance	RIVAL	2	3	3	ByteDance treats Kimi K3 as a rival; offered to the same customers	k3-062,k3-070
+Moonshot	ByteDance	FEUD	0	0	2	refused its phone agent	k3-076
+Moonshot	Xiaomi	OWN	0	0	0		none
+Moonshot	Xiaomi	PAID	0	0	0		none
+Moonshot	Xiaomi	NEEDS	0	0	0		none
+Moonshot	Xiaomi	FATE	1	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Moonshot	Xiaomi	RIVAL	1	2	3	both make general models in China	h6-044,k1-082
+Moonshot	Xiaomi	FEUD	0	0	0		k3-084,k3-085,k3-086
+Moonshot	Baidu	OWN	0	0	0		none
+Moonshot	Baidu	PAID	0	0	0		none
+Moonshot	Baidu	NEEDS	0	0	0		none
+Moonshot	Baidu	FATE	1	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Moonshot	Baidu	RIVAL	2	3	3	both offer assistants in China	k3-054
+Moonshot	Baidu	FEUD	0	0	0		k3-084,k3-085,k3-086
+Alibaba	OpenAI	OWN	0	0	0		none
+Alibaba	OpenAI	PAID	0	0	0		none
+Alibaba	OpenAI	NEEDS	0	0	1		k4-051,k2-057
+Alibaba	OpenAI	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Alibaba	OpenAI	RIVAL	2	2	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+Alibaba	OpenAI	FEUD	1	2	2	cut off its access	k4-051
+Alibaba	Anthropic	OWN	0	0	0		none
+Alibaba	Anthropic	PAID	0	0	0		none
+Alibaba	Anthropic	NEEDS	0	0	1		k2-056,k4-072
+Alibaba	Anthropic	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Alibaba	Anthropic	RIVAL	2	2	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+Alibaba	Anthropic	FEUD	2	2	2	accused it of copying; banned in return	h5-161,h5-167,k4-072
+Alibaba	Google	OWN	0	0	0		none
+Alibaba	Google	PAID	0	0	0		none
+Alibaba	Google	NEEDS	0	1	1	staff use	k2-058
+Alibaba	Google	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Alibaba	Google	RIVAL	2	2	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+Alibaba	Google	FEUD	0	0	0		k4-054
+Alibaba	SpaceX	OWN	0	0	0		none
+Alibaba	SpaceX	PAID	0	0	0		none
+Alibaba	SpaceX	NEEDS	0	0	0		none
+Alibaba	SpaceX	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Alibaba	SpaceX	RIVAL	1	2	3	both sell models	k4-015
+Alibaba	SpaceX	FEUD	0	0	0		k4-058
+Alibaba	Meta	OWN	0	0	0		none
+Alibaba	Meta	PAID	0	0	0		none
+Alibaba	Meta	NEEDS	0	0	0		k2-063
+Alibaba	Meta	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Alibaba	Meta	RIVAL	1	2	3	both offer open models	k4-044,k4-045,k4-046
+Alibaba	Meta	FEUD	0	0	0		k4-059
+Alibaba	Microsoft	OWN	0	0	0		none
+Alibaba	Microsoft	PAID	0	0	0		none
+Alibaba	Microsoft	NEEDS	0	0	1		k2-091
+Alibaba	Microsoft	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Alibaba	Microsoft	RIVAL	1	2	2	both sell models	k2-091,k4-016
+Alibaba	Microsoft	FEUD	0	0	0		k4-060
+Alibaba	Amazon	OWN	0	0	0		none
+Alibaba	Amazon	PAID	0	0	0		none
+Alibaba	Amazon	NEEDS	0	1	1	Older Qwen models sold in Amazon's shop; public weights, no payment shown	k2-082
+Alibaba	Amazon	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Alibaba	Amazon	RIVAL	1	2	2	both offer open models	k2-082,k4-019
+Alibaba	Amazon	FEUD	0	0	0		k4-062
+Alibaba	Nvidia	OWN	0	0	0		none
+Alibaba	Nvidia	PAID	0	0	0		none
+Alibaba	Nvidia	NEEDS	1	2	3	large orders, own chips in use	h4-035,k2-029,k2-050
+Alibaba	Nvidia	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Alibaba	Nvidia	RIVAL	1	2	2	named in a filing for AI computing	k4-001
+Alibaba	Nvidia	FEUD	0	0	0		k4-061
+Alibaba	Mistral	OWN	0	0	0		none
+Alibaba	Mistral	PAID	0	0	0		none
+Alibaba	Mistral	NEEDS	0	0	0		none
+Alibaba	Mistral	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Alibaba	Mistral	RIVAL	2	2	3	measured against each other	k4-003,k4-004,k4-005,k4-006,k4-007,k4-008,k4-009
+Alibaba	Mistral	FEUD	0	0	0		k4-063
+Alibaba	Cohere	OWN	0	0	0		none
+Alibaba	Cohere	PAID	0	0	0		none
+Alibaba	Cohere	NEEDS	0	0	0		none
+Alibaba	Cohere	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Alibaba	Cohere	RIVAL	1	1	2	both sell models	k4-144
+Alibaba	Cohere	FEUD	0	0	0		none
+Alibaba	Thinking Machines	OWN	0	0	0		none
+Alibaba	Thinking Machines	PAID	0	0	0		none
+Alibaba	Thinking Machines	NEEDS	0	0	1		k2-071
+Alibaba	Thinking Machines	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Alibaba	Thinking Machines	RIVAL	1	2	2	both offer open models	k4-145
+Alibaba	Thinking Machines	FEUD	0	0	0		none
+Alibaba	Reflection	OWN	0	0	0		none
+Alibaba	Reflection	PAID	0	0	0		none
+Alibaba	Reflection	NEEDS	0	0	0		none
+Alibaba	Reflection	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Alibaba	Reflection	RIVAL	2	2	3	measured against each other	k4-003,k4-004,k4-005,k4-006,k4-007,k4-008,k4-009
+Alibaba	Reflection	FEUD	0	0	0		k4-064
+Alibaba	DeepSeek	OWN	0	0	0		none
+Alibaba	DeepSeek	PAID	0	0	0		none
+Alibaba	DeepSeek	NEEDS	0	1	1	sells its models in its apps	k3-033,k3-034,k3-035,k3-036,k3-037
+Alibaba	DeepSeek	FATE	0	1	1	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Alibaba	DeepSeek	RIVAL	2	3	3	sell models to the same customers	h4-032,k3-057,k3-060,k3-068
+Alibaba	DeepSeek	FEUD	0	0	2	dropped its model for three months	k3-081
+Alibaba	Moonshot	OWN	2	3	3	36% bought by March 2024; today’s share unknown	h4-016
+Alibaba	Moonshot	PAID	1	1	2	a cloud customer, sum undisclosed	h4-031,k3-019
+Alibaba	Moonshot	NEEDS	0	1	1	sells its models in its apps	k3-033,k3-034,k3-035,k3-036,k3-037
+Alibaba	Moonshot	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Alibaba	Moonshot	RIVAL	2	3	3	sell models to the same customers	h4-032,k3-057,k3-060,k3-068
+Alibaba	Moonshot	FEUD	0	0	0		k3-084,k3-085,k3-086
+Alibaba	MiniMax	OWN	3	3	3	11.36% in Aug. 2026	h4-001,k3-006
+Alibaba	MiniMax	PAID	1	1	1	about 0.1% of its yearly revenue	h4-026,h4-038
+Alibaba	MiniMax	NEEDS	0	1	1	sells its models in its apps	k3-033,k3-034,k3-035,k3-036,k3-037
+Alibaba	MiniMax	FATE	1	2	3	same release; same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Alibaba	MiniMax	RIVAL	2	3	3	sell models to the same customers	h4-032,k3-057,k3-060,k3-068
+Alibaba	MiniMax	FEUD	0	0	0		k3-084,k3-085,k3-086
+Alibaba	Z.ai	OWN	0	1	2	only through its affiliate Ant Group, about 3.7%	k3-002,k3-003,h4-007
+Alibaba	Z.ai	PAID	1	1	2	a cloud customer, sum undisclosed	k3-018
+Alibaba	Z.ai	NEEDS	0	1	1	sells its models in its apps	k3-033,k3-034,k3-035,k3-036,k3-037
+Alibaba	Z.ai	FATE	1	1	1	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Alibaba	Z.ai	RIVAL	2	3	3	sell models to the same customers	h4-032,k3-057,k3-060,k3-068
+Alibaba	Z.ai	FEUD	0	1	2	dropped its model for three months	k3-082
+Alibaba	StepFun	OWN	0	0	1		k3-012
+Alibaba	StepFun	PAID	0	0	0		none
+Alibaba	StepFun	NEEDS	0	1	1	sells its models in its apps	k3-033,k3-034,k3-035,k3-036,k3-037
+Alibaba	StepFun	FATE	0	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Alibaba	StepFun	RIVAL	2	3	3	both sell general models in China	k3-037
+Alibaba	StepFun	FEUD	0	0	0		k3-084,k3-085,k3-086
+Alibaba	Tencent	OWN	0	0	0		none
+Alibaba	Tencent	PAID	0	0	0		none
+Alibaba	Tencent	NEEDS	0	1	1	a shop for its models	k3-029
+Alibaba	Tencent	FATE	1	1	1	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Alibaba	Tencent	RIVAL	3	3	3	rival assistants for the same customers	k3-064,k3-065,k3-066
+Alibaba	Tencent	FEUD	0	1	2	links blocked, briefly	k3-079
+Alibaba	ByteDance	OWN	0	0	0		none
+Alibaba	ByteDance	PAID	0	0	0		none
+Alibaba	ByteDance	NEEDS	0	1	1	a shop for its models	k3-041
+Alibaba	ByteDance	FATE	2	2	2	same release; same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Alibaba	ByteDance	RIVAL	3	3	3	rival assistants for the same customers	k3-064,k3-065,k3-066
+Alibaba	ByteDance	FEUD	1	2	2	blocked its phone agent	k3-074,k3-075
+Alibaba	Xiaomi	OWN	0	0	0		none
+Alibaba	Xiaomi	PAID	0	0	0		none
+Alibaba	Xiaomi	NEEDS	0	0	0		none
+Alibaba	Xiaomi	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Alibaba	Xiaomi	RIVAL	1	2	3	both make general models in China	h6-044,k1-082
+Alibaba	Xiaomi	FEUD	0	0	0		k3-084,k3-085,k3-086
+Alibaba	Baidu	OWN	0	0	0		none
+Alibaba	Baidu	PAID	0	0	0		none
+Alibaba	Baidu	NEEDS	0	0	0		none
+Alibaba	Baidu	FATE	1	1	1	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Alibaba	Baidu	RIVAL	2	3	3	named in its annual report as a rival in foundation models	k3-050,k3-051,k3-052,k3-053
+Alibaba	Baidu	FEUD	0	0	0		k3-084,k3-085,k3-086
+MiniMax	OpenAI	OWN	0	0	0		none
+MiniMax	OpenAI	PAID	0	0	0		none
+MiniMax	OpenAI	NEEDS	0	0	0		none
+MiniMax	OpenAI	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+MiniMax	OpenAI	RIVAL	2	2	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+MiniMax	OpenAI	FEUD	0	0	0		none
+MiniMax	Anthropic	OWN	0	0	0		none
+MiniMax	Anthropic	PAID	0	0	0		none
+MiniMax	Anthropic	NEEDS	0	0	0		none
+MiniMax	Anthropic	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+MiniMax	Anthropic	RIVAL	2	2	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+MiniMax	Anthropic	FEUD	2	2	2	accused it of copying	h5-160,h5-166
+MiniMax	Google	OWN	0	0	0		none
+MiniMax	Google	PAID	0	0	0		none
+MiniMax	Google	NEEDS	0	0	0		k2-043
+MiniMax	Google	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+MiniMax	Google	RIVAL	1	2	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+MiniMax	Google	FEUD	0	0	0		k4-054
+MiniMax	SpaceX	OWN	0	0	0		none
+MiniMax	SpaceX	PAID	0	0	0		none
+MiniMax	SpaceX	NEEDS	0	0	0		none
+MiniMax	SpaceX	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+MiniMax	SpaceX	RIVAL	1	2	3	both sell models	k4-015
+MiniMax	SpaceX	FEUD	0	0	0		k4-058
+MiniMax	Meta	OWN	0	0	0		none
+MiniMax	Meta	PAID	0	0	0		none
+MiniMax	Meta	NEEDS	0	0	0		none
+MiniMax	Meta	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+MiniMax	Meta	RIVAL	1	2	3	both offer open models	k4-044,k4-045,k4-046
+MiniMax	Meta	FEUD	0	0	0		k4-059
+MiniMax	Microsoft	OWN	0	0	0		none
+MiniMax	Microsoft	PAID	0	0	0		none
+MiniMax	Microsoft	NEEDS	0	0	0		k2-043
+MiniMax	Microsoft	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+MiniMax	Microsoft	RIVAL	1	1	2	both sell models	k4-016
+MiniMax	Microsoft	FEUD	0	0	0		k4-060
+MiniMax	Amazon	OWN	0	0	0		none
+MiniMax	Amazon	PAID	0	0	0		none
+MiniMax	Amazon	NEEDS	0	1	1	Older MiniMax models sold in Amazon's shop; no payment shown	k2-084
+MiniMax	Amazon	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+MiniMax	Amazon	RIVAL	1	2	2	both offer open models	k2-084,k4-019
+MiniMax	Amazon	FEUD	0	0	0		k4-062
+MiniMax	Nvidia	OWN	0	0	0		none
+MiniMax	Nvidia	PAID	0	0	0		none
+MiniMax	Nvidia	NEEDS	1	2	3	trained on Nvidia chips; runs its newest model on Huawei’s too	s1-003,s1-018,k2-042
+MiniMax	Nvidia	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+MiniMax	Nvidia	RIVAL	1	1	2	both offer open models	k2-075
+MiniMax	Nvidia	FEUD	0	0	0		k4-061
+MiniMax	Mistral	OWN	0	0	0		none
+MiniMax	Mistral	PAID	0	0	0		none
+MiniMax	Mistral	NEEDS	0	0	0		none
+MiniMax	Mistral	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+MiniMax	Mistral	RIVAL	1	2	2	No pair fact; both sell general models	none
+MiniMax	Mistral	FEUD	0	0	0		k4-063
+MiniMax	Cohere	OWN	0	0	0		none
+MiniMax	Cohere	PAID	0	0	0		none
+MiniMax	Cohere	NEEDS	0	0	0		none
+MiniMax	Cohere	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+MiniMax	Cohere	RIVAL	1	1	2	both sell models	k4-144
+MiniMax	Cohere	FEUD	0	0	0		none
+MiniMax	Thinking Machines	OWN	0	0	0		none
+MiniMax	Thinking Machines	PAID	0	0	0		none
+MiniMax	Thinking Machines	NEEDS	0	0	0		none
+MiniMax	Thinking Machines	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+MiniMax	Thinking Machines	RIVAL	1	2	2	both offer open models	k4-145
+MiniMax	Thinking Machines	FEUD	0	0	0		none
+MiniMax	Reflection	OWN	0	0	0		none
+MiniMax	Reflection	PAID	0	0	0		none
+MiniMax	Reflection	NEEDS	0	0	0		none
+MiniMax	Reflection	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+MiniMax	Reflection	RIVAL	1	2	2	No pair fact; both offer general open models	none
+MiniMax	Reflection	FEUD	0	0	0		k4-064
+MiniMax	DeepSeek	OWN	0	0	0		none
+MiniMax	DeepSeek	PAID	0	0	0		none
+MiniMax	DeepSeek	NEEDS	0	0	0		none
+MiniMax	DeepSeek	FATE	0	1	2	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+MiniMax	DeepSeek	RIVAL	2	3	3	sell models to the same customers	k4-028,k4-029,k3-061
+MiniMax	DeepSeek	FEUD	0	0	0		k3-084,k3-085,k3-086
+MiniMax	Moonshot	OWN	0	0	0		none
+MiniMax	Moonshot	PAID	0	0	0		none
+MiniMax	Moonshot	NEEDS	0	0	0		none
+MiniMax	Moonshot	FATE	0	0	2		k1-062,k1-064,k1-065,h4-040 to h4-049
+MiniMax	Moonshot	RIVAL	2	3	3	sell models to the same customers	k4-028,k4-029,k3-061
+MiniMax	Moonshot	FEUD	0	0	0		k3-084,k3-085,k3-086
+MiniMax	Alibaba	OWN	3	3	3	11.36% in Aug. 2026	h4-001,k3-006
+MiniMax	Alibaba	PAID	1	1	1	about 0.4% of its yearly revenue	h4-029,h4-039
+MiniMax	Alibaba	NEEDS	2	3	3	its largest supplier	k3-015,h4-028,h4-027
+MiniMax	Alibaba	FATE	1	2	3	same release; same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+MiniMax	Alibaba	RIVAL	2	3	3	sell models to the same customers	h4-032,k3-057,k3-060,k3-068
+MiniMax	Alibaba	FEUD	0	0	0		k3-084,k3-085,k3-086
+MiniMax	Z.ai	OWN	0	0	0		none
+MiniMax	Z.ai	PAID	0	0	0		none
+MiniMax	Z.ai	NEEDS	0	0	0		none
+MiniMax	Z.ai	FATE	1	1	2	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+MiniMax	Z.ai	RIVAL	2	3	3	sell models to the same customers	k4-028,k4-029,k3-061
+MiniMax	Z.ai	FEUD	0	0	0		k3-084,k3-085,k3-086
+MiniMax	StepFun	OWN	0	0	0		none
+MiniMax	StepFun	PAID	0	0	0		none
+MiniMax	StepFun	NEEDS	0	0	0		none
+MiniMax	StepFun	FATE	0	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+MiniMax	StepFun	RIVAL	2	3	3	both sell general models in China	k3-030,k3-037,k3-036
+MiniMax	StepFun	FEUD	0	0	0		k3-084,k3-085,k3-086
+MiniMax	Tencent	OWN	2	2	2	2.58%	k3-005,h4-003
+MiniMax	Tencent	PAID	0	0	1		k3-026
+MiniMax	Tencent	NEEDS	0	1	1	a shop for its models	k3-026
+MiniMax	Tencent	FATE	1	1	2	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+MiniMax	Tencent	RIVAL	2	3	3	Offered beside Tencent's own model to the same customers	k3-026,k3-027,k3-028
+MiniMax	Tencent	FEUD	0	0	0		k3-084,k3-085,k3-086
+MiniMax	ByteDance	OWN	0	0	0		none
+MiniMax	ByteDance	PAID	0	0	0		none
+MiniMax	ByteDance	NEEDS	0	0	1		k3-045
+MiniMax	ByteDance	FATE	1	2	2	same release; same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+MiniMax	ByteDance	RIVAL	2	3	3	First and second in video models; language models offered on the same plan	k3-062,k3-070
+MiniMax	ByteDance	FEUD	0	0	0		k3-084,k3-085,k3-086
+MiniMax	Xiaomi	OWN	0	0	0		none
+MiniMax	Xiaomi	PAID	0	0	0		none
+MiniMax	Xiaomi	NEEDS	0	0	0		none
+MiniMax	Xiaomi	FATE	0	0	2		k1-062,k1-064,k1-065,h4-040 to h4-049
+MiniMax	Xiaomi	RIVAL	1	2	3	both make general models in China	h6-044,k1-082
+MiniMax	Xiaomi	FEUD	0	0	0		k3-084,k3-085,k3-086
+MiniMax	Baidu	OWN	0	0	0		none
+MiniMax	Baidu	PAID	0	0	0		none
+MiniMax	Baidu	NEEDS	0	0	0		none
+MiniMax	Baidu	FATE	1	1	2	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+MiniMax	Baidu	RIVAL	1	2	3	both sell general models in China	k4-020,h6-042
+MiniMax	Baidu	FEUD	0	0	0		k3-084,k3-085,k3-086
+Z.ai	OpenAI	OWN	0	0	0		none
+Z.ai	OpenAI	PAID	0	0	0		none
+Z.ai	OpenAI	NEEDS	0	0	0		none
+Z.ai	OpenAI	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Z.ai	OpenAI	RIVAL	2	3	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+Z.ai	OpenAI	FEUD	0	0	1		k4-012
+Z.ai	Anthropic	OWN	0	0	0		none
+Z.ai	Anthropic	PAID	0	0	0		none
+Z.ai	Anthropic	NEEDS	0	0	0		none
+Z.ai	Anthropic	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Z.ai	Anthropic	RIVAL	2	2	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+Z.ai	Anthropic	FEUD	2	2	2	accused it of copying	h5-164
+Z.ai	Google	OWN	0	0	0		none
+Z.ai	Google	PAID	0	0	0		none
+Z.ai	Google	NEEDS	0	1	1	Google sells its model as a managed service; no payment shown	k2-095
+Z.ai	Google	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Z.ai	Google	RIVAL	2	3	3	both sell models to developers worldwide	k4-026,k4-027,k4-030,k4-031,k4-033,k4-034,k4-037,k4-038,k4-039
+Z.ai	Google	FEUD	0	0	0		k4-054
+Z.ai	SpaceX	OWN	0	0	0		none
+Z.ai	SpaceX	PAID	0	0	0		none
+Z.ai	SpaceX	NEEDS	0	0	0		none
+Z.ai	SpaceX	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Z.ai	SpaceX	RIVAL	1	2	3	both sell models	k4-090,k4-015
+Z.ai	SpaceX	FEUD	0	0	0		k4-058
+Z.ai	Meta	OWN	0	0	0		none
+Z.ai	Meta	PAID	0	0	0		none
+Z.ai	Meta	NEEDS	0	0	0		none
+Z.ai	Meta	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Z.ai	Meta	RIVAL	1	2	3	both offer open models	k4-044,k4-045,k4-046
+Z.ai	Meta	FEUD	0	0	0		k4-059
+Z.ai	Microsoft	OWN	0	0	0		none
+Z.ai	Microsoft	PAID	0	0	0		none
+Z.ai	Microsoft	NEEDS	0	0	1		k2-093
+Z.ai	Microsoft	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Z.ai	Microsoft	RIVAL	1	2	2	both sell models	k2-093,k4-016
+Z.ai	Microsoft	FEUD	0	0	0		k4-060
+Z.ai	Amazon	OWN	0	0	0		none
+Z.ai	Amazon	PAID	1	1	2	a revenue share, size undisclosed	k2-086
+Z.ai	Amazon	NEEDS	1	1	2	its models are sold there	k2-086
+Z.ai	Amazon	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Z.ai	Amazon	RIVAL	1	2	2	both offer open models	k2-085,k4-019
+Z.ai	Amazon	FEUD	0	0	0		k4-062
+Z.ai	Nvidia	OWN	0	0	0		none
+Z.ai	Nvidia	PAID	0	0	0		none
+Z.ai	Nvidia	NEEDS	1	1	3	Nvidia and Huawei	k2-049,k2-044,h4-037
+Z.ai	Nvidia	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Z.ai	Nvidia	RIVAL	1	1	2	both offer open models	k2-076
+Z.ai	Nvidia	FEUD	0	0	0		k4-061
+Z.ai	Mistral	OWN	0	0	0		none
+Z.ai	Mistral	PAID	0	0	0		none
+Z.ai	Mistral	NEEDS	0	0	0		none
+Z.ai	Mistral	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Z.ai	Mistral	RIVAL	2	2	3	measured against each other	k4-003,k4-004,k4-005,k4-006,k4-007,k4-008,k4-009
+Z.ai	Mistral	FEUD	0	0	0		k4-063
+Z.ai	Cohere	OWN	0	0	0		none
+Z.ai	Cohere	PAID	0	0	0		none
+Z.ai	Cohere	NEEDS	0	0	0		none
+Z.ai	Cohere	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Z.ai	Cohere	RIVAL	1	1	2	both sell models	k4-144
+Z.ai	Cohere	FEUD	0	0	0		none
+Z.ai	Thinking Machines	OWN	0	0	0		none
+Z.ai	Thinking Machines	PAID	0	0	0		none
+Z.ai	Thinking Machines	NEEDS	0	0	1		k2-072
+Z.ai	Thinking Machines	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Z.ai	Thinking Machines	RIVAL	1	2	2	both offer open models	k4-145
+Z.ai	Thinking Machines	FEUD	0	0	0		none
+Z.ai	Reflection	OWN	0	0	0		none
+Z.ai	Reflection	PAID	0	0	0		none
+Z.ai	Reflection	NEEDS	0	0	0		none
+Z.ai	Reflection	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Z.ai	Reflection	RIVAL	2	2	3	measured against each other	k4-003,k4-004,k4-005,k4-006,k4-007,k4-008,k4-009
+Z.ai	Reflection	FEUD	0	0	0		k4-064
+Z.ai	DeepSeek	OWN	0	0	0		none
+Z.ai	DeepSeek	PAID	0	0	0		none
+Z.ai	DeepSeek	NEEDS	0	0	0		none
+Z.ai	DeepSeek	FATE	1	2	2	same release; same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Z.ai	DeepSeek	RIVAL	2	3	3	sell models to the same customers	k4-028,k4-029,k3-061
+Z.ai	DeepSeek	FEUD	0	0	0		k3-084,k3-085,k3-086
+Z.ai	Moonshot	OWN	0	0	0		none
+Z.ai	Moonshot	PAID	0	0	0		none
+Z.ai	Moonshot	NEEDS	0	0	0		none
+Z.ai	Moonshot	FATE	1	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Z.ai	Moonshot	RIVAL	2	3	3	sell models to the same customers	k4-028,k4-029,k3-061
+Z.ai	Moonshot	FEUD	0	0	0		k3-084,k3-085,k3-086
+Z.ai	Alibaba	OWN	0	1	2	only through its affiliate Ant Group, about 3.7%	k3-002,k3-003,h4-007
+Z.ai	Alibaba	PAID	0	0	0		none
+Z.ai	Alibaba	NEEDS	1	1	2	rents its cloud	k3-018
+Z.ai	Alibaba	FATE	1	1	1	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Z.ai	Alibaba	RIVAL	2	3	3	sell models to the same customers	h4-032,k3-057,k3-060,k3-068
+Z.ai	Alibaba	FEUD	0	1	2	dropped its model for three months	k3-082
+Z.ai	MiniMax	OWN	0	0	0		none
+Z.ai	MiniMax	PAID	0	0	0		none
+Z.ai	MiniMax	NEEDS	0	0	0		none
+Z.ai	MiniMax	FATE	1	1	2	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Z.ai	MiniMax	RIVAL	2	3	3	sell models to the same customers	k4-028,k4-029,k3-061
+Z.ai	MiniMax	FEUD	0	0	0		k3-084,k3-085,k3-086
+Z.ai	StepFun	OWN	0	0	0		none
+Z.ai	StepFun	PAID	0	0	0		none
+Z.ai	StepFun	NEEDS	0	0	0		none
+Z.ai	StepFun	FATE	0	0	2		k1-062,k1-064,k1-065,h4-040 to h4-049
+Z.ai	StepFun	RIVAL	2	3	3	both sell general models in China	k3-030,k3-037,k3-034
+Z.ai	StepFun	FEUD	0	0	0		k3-084,k3-085,k3-086
+Z.ai	Tencent	OWN	2	2	2	1.49%	k3-001,h4-006
+Z.ai	Tencent	PAID	1	1	3	now the largest user of its models, sum undisclosed	k3-046,k3-027
+Z.ai	Tencent	NEEDS	0	1	2	a shop for its models	k3-046
+Z.ai	Tencent	FATE	2	2	2	same release; same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Z.ai	Tencent	RIVAL	2	3	3	Offered beside Tencent's own model to the same customers	k3-026,k3-027,k3-028
+Z.ai	Tencent	FEUD	0	0	0		k3-084,k3-085,k3-086
+Z.ai	ByteDance	OWN	0	0	0		none
+Z.ai	ByteDance	PAID	1	1	3	long the largest user of its models, sum undisclosed	k3-046
+Z.ai	ByteDance	NEEDS	0	1	2	a shop for its models	k3-046
+Z.ai	ByteDance	FATE	1	1	1	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Z.ai	ByteDance	RIVAL	2	3	3	GLM offered beside ByteDance's own models to the same customers	k3-062,k3-070
+Z.ai	ByteDance	FEUD	0	0	0		k3-084,k3-085,k3-086
+Z.ai	Xiaomi	OWN	0	0	1	its founder is named as a holder, not the company	h4-008,k3-004
+Z.ai	Xiaomi	PAID	0	0	0		none
+Z.ai	Xiaomi	NEEDS	0	0	0		none
+Z.ai	Xiaomi	FATE	1	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Z.ai	Xiaomi	RIVAL	1	2	3	both make general models in China	h6-044,k1-082
+Z.ai	Xiaomi	FEUD	0	0	0		k3-084,k3-085,k3-086
+Z.ai	Baidu	OWN	0	0	0		none
+Z.ai	Baidu	PAID	0	0	0		none
+Z.ai	Baidu	NEEDS	0	0	1		k3-017
+Z.ai	Baidu	FATE	2	2	2	same release; same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Z.ai	Baidu	RIVAL	2	3	3	ranked side by side in a prospectus	k3-058
+Z.ai	Baidu	FEUD	0	0	0		k3-084,k3-085,k3-086
+StepFun	OpenAI	OWN	0	0	0		none
+StepFun	OpenAI	PAID	0	0	0		none
+StepFun	OpenAI	NEEDS	0	0	0		none
+StepFun	OpenAI	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+StepFun	OpenAI	RIVAL	0	2	2	both make general models, mostly for different customers	k4-042,k4-013
+StepFun	OpenAI	FEUD	0	0	0		none
+StepFun	Anthropic	OWN	0	0	0		none
+StepFun	Anthropic	PAID	0	0	0		none
+StepFun	Anthropic	NEEDS	0	0	0		none
+StepFun	Anthropic	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+StepFun	Anthropic	RIVAL	0	2	2	both make general models, mostly for different customers	k4-042,k4-014
+StepFun	Anthropic	FEUD	0	0	2	shut out with every China-owned company	h4-061
+StepFun	Google	OWN	0	0	0		none
+StepFun	Google	PAID	0	0	0		none
+StepFun	Google	NEEDS	0	0	0		none
+StepFun	Google	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+StepFun	Google	RIVAL	0	2	2	both make general models, mostly for different customers	k4-042,k4-017
+StepFun	Google	FEUD	0	0	0		k4-054
+StepFun	SpaceX	OWN	0	0	0		none
+StepFun	SpaceX	PAID	0	0	0		none
+StepFun	SpaceX	NEEDS	0	0	0		none
+StepFun	SpaceX	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+StepFun	SpaceX	RIVAL	0	2	2	both make general models, mostly for different customers	k4-015
+StepFun	SpaceX	FEUD	0	0	0		k4-058
+StepFun	Meta	OWN	0	0	0		none
+StepFun	Meta	PAID	0	0	0		none
+StepFun	Meta	NEEDS	0	0	0		none
+StepFun	Meta	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+StepFun	Meta	RIVAL	0	2	2	both make general models, mostly for different customers	k4-018
+StepFun	Meta	FEUD	0	0	0		k4-059
+StepFun	Microsoft	OWN	0	0	0		none
+StepFun	Microsoft	PAID	0	0	0		none
+StepFun	Microsoft	NEEDS	0	0	0		none
+StepFun	Microsoft	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+StepFun	Microsoft	RIVAL	0	1	2	both make general models, mostly for different customers	k4-016
+StepFun	Microsoft	FEUD	0	0	0		k4-060
+StepFun	Amazon	OWN	0	0	0		none
+StepFun	Amazon	PAID	0	0	0		none
+StepFun	Amazon	NEEDS	0	0	0		none
+StepFun	Amazon	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+StepFun	Amazon	RIVAL	0	1	2	both make general models, mostly for different customers	k4-019
+StepFun	Amazon	FEUD	0	0	0		k4-062
+StepFun	Nvidia	OWN	0	0	0		none
+StepFun	Nvidia	PAID	0	0	0		none
+StepFun	Nvidia	NEEDS	2	3	3	says it trained on Nvidia chips; no use of others stated by it	s1-002,s1-019
+StepFun	Nvidia	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+StepFun	Nvidia	RIVAL	0	1	2	both make general models, mostly for different customers	none
+StepFun	Nvidia	FEUD	0	0	0		k4-061
+StepFun	Mistral	OWN	0	0	0		none
+StepFun	Mistral	PAID	0	0	0		none
+StepFun	Mistral	NEEDS	0	0	0		none
+StepFun	Mistral	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+StepFun	Mistral	RIVAL	0	1	2	both make general models, mostly for different customers	none
+StepFun	Mistral	FEUD	0	0	0		k4-063
+StepFun	Cohere	OWN	0	0	0		none
+StepFun	Cohere	PAID	0	0	0		none
+StepFun	Cohere	NEEDS	0	0	0		none
+StepFun	Cohere	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+StepFun	Cohere	RIVAL	0	1	2	both make general models, mostly for different customers	k4-144
+StepFun	Cohere	FEUD	0	0	0		none
+StepFun	Thinking Machines	OWN	0	0	0		none
+StepFun	Thinking Machines	PAID	0	0	0		none
+StepFun	Thinking Machines	NEEDS	0	0	0		none
+StepFun	Thinking Machines	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+StepFun	Thinking Machines	RIVAL	0	1	2	both make general models, mostly for different customers	none
+StepFun	Thinking Machines	FEUD	0	0	0		none
+StepFun	Reflection	OWN	0	0	0		none
+StepFun	Reflection	PAID	0	0	0		none
+StepFun	Reflection	NEEDS	0	0	0		none
+StepFun	Reflection	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+StepFun	Reflection	RIVAL	0	1	2	both make general models, mostly for different customers	none
+StepFun	Reflection	FEUD	0	0	0		k4-064
+StepFun	DeepSeek	OWN	0	0	0		none
+StepFun	DeepSeek	PAID	0	0	0		none
+StepFun	DeepSeek	NEEDS	0	0	0		none
+StepFun	DeepSeek	FATE	0	0	2		k1-062,k1-064,k1-065,h4-040 to h4-049
+StepFun	DeepSeek	RIVAL	2	3	3	both sell general models in China	k3-030,k3-037,k3-035
+StepFun	DeepSeek	FEUD	0	0	0		k3-084,k3-085,k3-086
+StepFun	Moonshot	OWN	0	0	0		none
+StepFun	Moonshot	PAID	0	0	0		none
+StepFun	Moonshot	NEEDS	0	0	0		none
+StepFun	Moonshot	FATE	0	0	2		k1-062,k1-064,k1-065,h4-040 to h4-049
+StepFun	Moonshot	RIVAL	2	3	3	both sell general models in China	k3-030,k3-037,k3-033
+StepFun	Moonshot	FEUD	0	0	0		k3-084,k3-085,k3-086
+StepFun	Alibaba	OWN	0	0	1		k3-012
+StepFun	Alibaba	PAID	0	0	0		none
+StepFun	Alibaba	NEEDS	0	1	1	Sold in Alibaba's office agent; Alipay is a partner of its phone	k3-037,k3-032
+StepFun	Alibaba	FATE	0	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+StepFun	Alibaba	RIVAL	2	3	3	both sell general models in China	k3-037
+StepFun	Alibaba	FEUD	0	0	0		k3-084,k3-085,k3-086
+StepFun	MiniMax	OWN	0	0	0		none
+StepFun	MiniMax	PAID	0	0	0		none
+StepFun	MiniMax	NEEDS	0	0	0		none
+StepFun	MiniMax	FATE	0	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+StepFun	MiniMax	RIVAL	2	3	3	both sell general models in China	k3-030,k3-037,k3-036
+StepFun	MiniMax	FEUD	0	0	0		k3-084,k3-085,k3-086
+StepFun	Z.ai	OWN	0	0	0		none
+StepFun	Z.ai	PAID	0	0	0		none
+StepFun	Z.ai	NEEDS	0	0	0		none
+StepFun	Z.ai	FATE	0	0	2		k1-062,k1-064,k1-065,h4-040 to h4-049
+StepFun	Z.ai	RIVAL	2	3	3	both sell general models in China	k3-030,k3-037,k3-034
+StepFun	Z.ai	FEUD	0	0	0		k3-084,k3-085,k3-086
+StepFun	Tencent	OWN	1	2	3	a shareholder, size undisclosed	h4-021,k3-011
+StepFun	Tencent	PAID	0	0	0		none
+StepFun	Tencent	NEEDS	1	2	3	rents its cloud	k3-021
+StepFun	Tencent	FATE	0	0	3		k1-062,k1-064,k1-065,h4-040 to h4-049
+StepFun	Tencent	RIVAL	2	3	3	both sell general models in China	k3-030
+StepFun	Tencent	FEUD	0	0	0		k3-084,k3-085,k3-086
+StepFun	ByteDance	OWN	0	0	0		none
+StepFun	ByteDance	PAID	0	0	0		none
+StepFun	ByteDance	NEEDS	0	0	0		none
+StepFun	ByteDance	FATE	0	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+StepFun	ByteDance	RIVAL	2	2	3	both sell general models in China	k3-030,k3-064
+StepFun	ByteDance	FEUD	0	0	0		k3-084,k3-085,k3-086
+StepFun	Xiaomi	OWN	0	0	0		none
+StepFun	Xiaomi	PAID	0	0	0		none
+StepFun	Xiaomi	NEEDS	0	0	0		none
+StepFun	Xiaomi	FATE	0	0	2		k1-062,k1-064,k1-065,h4-040 to h4-049
+StepFun	Xiaomi	RIVAL	1	2	3	both make general models in China	h6-044,k1-082
+StepFun	Xiaomi	FEUD	0	0	0		k3-084,k3-085,k3-086
+StepFun	Baidu	OWN	0	0	0		none
+StepFun	Baidu	PAID	0	0	0		none
+StepFun	Baidu	NEEDS	0	0	0		none
+StepFun	Baidu	FATE	0	0	2		k1-062,k1-064,k1-065,h4-040 to h4-049
+StepFun	Baidu	RIVAL	1	2	3	both sell general models in China	h6-038,h6-042,k3-030
+StepFun	Baidu	FEUD	0	0	0		k3-084,k3-085,k3-086
+Tencent	OpenAI	OWN	0	0	0		none
+Tencent	OpenAI	PAID	0	0	0		none
+Tencent	OpenAI	NEEDS	0	1	1	reported access for a unit in Singapore	s1-011
+Tencent	OpenAI	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Tencent	OpenAI	RIVAL	0	2	2	both make general models, mostly for different customers	k4-041,k4-013
+Tencent	OpenAI	FEUD	0	0	0		none
+Tencent	Anthropic	OWN	0	0	0		none
+Tencent	Anthropic	PAID	0	0	0		none
+Tencent	Anthropic	NEEDS	0	0	0		none
+Tencent	Anthropic	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Tencent	Anthropic	RIVAL	0	2	2	both make general models, mostly for different customers	k4-041,k4-014
+Tencent	Anthropic	FEUD	0	0	2	shut out with every China-owned company	h4-061
+Tencent	Google	OWN	0	0	0		none
+Tencent	Google	PAID	0	0	0		none
+Tencent	Google	NEEDS	0	1	1	reported access for a unit in Singapore	s1-012
+Tencent	Google	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Tencent	Google	RIVAL	0	2	2	both make general models, mostly for different customers	k4-041,k4-017
+Tencent	Google	FEUD	0	0	0		k4-054
+Tencent	SpaceX	OWN	0	0	0		none
+Tencent	SpaceX	PAID	0	0	0		none
+Tencent	SpaceX	NEEDS	0	0	0		none
+Tencent	SpaceX	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Tencent	SpaceX	RIVAL	0	2	2	both make general models, mostly for different customers	k4-015
+Tencent	SpaceX	FEUD	0	0	0		k4-058
+Tencent	Meta	OWN	0	0	0		none
+Tencent	Meta	PAID	0	0	0		none
+Tencent	Meta	NEEDS	0	0	0		k2-064
+Tencent	Meta	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Tencent	Meta	RIVAL	0	2	2	both make general models, mostly for different customers	k4-018
+Tencent	Meta	FEUD	0	0	0		k4-059
+Tencent	Microsoft	OWN	0	0	0		none
+Tencent	Microsoft	PAID	0	0	0		none
+Tencent	Microsoft	NEEDS	1	1	2	model access	k2-055
+Tencent	Microsoft	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Tencent	Microsoft	RIVAL	0	1	2	both make general models, mostly for different customers	k4-016
+Tencent	Microsoft	FEUD	0	0	0		k4-060
+Tencent	Amazon	OWN	0	0	0		none
+Tencent	Amazon	PAID	0	0	0		none
+Tencent	Amazon	NEEDS	0	0	0		none
+Tencent	Amazon	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Tencent	Amazon	RIVAL	0	1	2	both make general models, mostly for different customers	k4-019
+Tencent	Amazon	FEUD	0	0	0		k4-062
+Tencent	Nvidia	OWN	0	0	0		none
+Tencent	Nvidia	PAID	0	0	0		none
+Tencent	Nvidia	NEEDS	1	2	3	$4.2 billion planned for 2027, Huawei in use	h4-034,k2-032
+Tencent	Nvidia	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Tencent	Nvidia	RIVAL	0	1	2	both make general models, mostly for different customers	none
+Tencent	Nvidia	FEUD	0	0	0		k4-061
+Tencent	Mistral	OWN	0	0	0		none
+Tencent	Mistral	PAID	0	0	0		none
+Tencent	Mistral	NEEDS	0	0	0		none
+Tencent	Mistral	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Tencent	Mistral	RIVAL	0	1	2	both make general models, mostly for different customers	none
+Tencent	Mistral	FEUD	0	0	0		k4-063
+Tencent	Cohere	OWN	0	0	0		none
+Tencent	Cohere	PAID	0	0	0		none
+Tencent	Cohere	NEEDS	0	0	0		none
+Tencent	Cohere	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Tencent	Cohere	RIVAL	0	1	2	both make general models, mostly for different customers	k4-144
+Tencent	Cohere	FEUD	0	0	0		none
+Tencent	Thinking Machines	OWN	0	0	0		none
+Tencent	Thinking Machines	PAID	0	0	0		none
+Tencent	Thinking Machines	NEEDS	0	0	0		none
+Tencent	Thinking Machines	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Tencent	Thinking Machines	RIVAL	0	1	2	both make general models, mostly for different customers	none
+Tencent	Thinking Machines	FEUD	0	0	0		none
+Tencent	Reflection	OWN	0	0	0		none
+Tencent	Reflection	PAID	0	0	0		none
+Tencent	Reflection	NEEDS	0	0	0		none
+Tencent	Reflection	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Tencent	Reflection	RIVAL	0	1	2	both make general models, mostly for different customers	none
+Tencent	Reflection	FEUD	0	0	0		k4-064
+Tencent	DeepSeek	OWN	2	2	2	about 4% through two partnerships	h4-010,h4-011,k3-007
+Tencent	DeepSeek	PAID	0	0	0		none
+Tencent	DeepSeek	NEEDS	1	1	2	sells its models in its apps	k3-025,k3-031
+Tencent	DeepSeek	FATE	1	2	2	same release; same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Tencent	DeepSeek	RIVAL	2	3	3	Offered beside Tencent's own model to the same customers	k3-025
+Tencent	DeepSeek	FEUD	0	0	0		k3-084,k3-085,k3-086
+Tencent	Moonshot	OWN	1	2	3	a shareholder, size undisclosed	h4-017
+Tencent	Moonshot	PAID	0	0	0		none
+Tencent	Moonshot	NEEDS	0	1	1	sells its models in its apps	k3-025,k3-026,k3-027,k3-028,k3-029
+Tencent	Moonshot	FATE	1	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Tencent	Moonshot	RIVAL	2	3	3	Offered beside Tencent's own model to the same customers	k3-026,k3-027,k3-028
+Tencent	Moonshot	FEUD	0	0	0		k3-084,k3-085,k3-086
+Tencent	Alibaba	OWN	0	0	0		none
+Tencent	Alibaba	PAID	0	0	0		none
+Tencent	Alibaba	NEEDS	0	1	1	sells its models in its apps	k3-025,k3-026,k3-027,k3-028,k3-029
+Tencent	Alibaba	FATE	1	1	1	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Tencent	Alibaba	RIVAL	3	3	3	rival assistants for the same customers	k3-064,k3-065,k3-066
+Tencent	Alibaba	FEUD	0	1	2	links blocked, briefly	k3-079
+Tencent	MiniMax	OWN	2	2	2	2.58%	k3-005,h4-003
+Tencent	MiniMax	PAID	0	0	0		none
+Tencent	MiniMax	NEEDS	0	1	1	sells its models in its apps	k3-025,k3-026,k3-027,k3-028,k3-029
+Tencent	MiniMax	FATE	1	1	2	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Tencent	MiniMax	RIVAL	2	3	3	Offered beside Tencent's own model to the same customers	k3-026,k3-027,k3-028
+Tencent	MiniMax	FEUD	0	0	0		k3-084,k3-085,k3-086
+Tencent	Z.ai	OWN	2	2	2	1.49%	k3-001,h4-006
+Tencent	Z.ai	PAID	0	0	0		none
+Tencent	Z.ai	NEEDS	0	1	1	sells its models in its apps	k3-025,k3-026,k3-027,k3-028,k3-029
+Tencent	Z.ai	FATE	2	2	2	same release; same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Tencent	Z.ai	RIVAL	2	3	3	Offered beside Tencent's own model to the same customers	k3-026,k3-027,k3-028
+Tencent	Z.ai	FEUD	0	0	0		k3-084,k3-085,k3-086
+Tencent	StepFun	OWN	1	2	3	a shareholder, size undisclosed	h4-021,k3-011
+Tencent	StepFun	PAID	1	1	2	a cloud customer, sum undisclosed	k3-021
+Tencent	StepFun	NEEDS	0	1	1	sells its models in its apps	k3-030
+Tencent	StepFun	FATE	0	0	3		k1-062,k1-064,k1-065,h4-040 to h4-049
+Tencent	StepFun	RIVAL	2	3	3	both sell general models in China	k3-030
+Tencent	StepFun	FEUD	0	0	0		k3-084,k3-085,k3-086
+Tencent	ByteDance	OWN	0	0	0		none
+Tencent	ByteDance	PAID	0	0	0		none
+Tencent	ByteDance	NEEDS	0	0	1		k3-022,k3-023
+Tencent	ByteDance	FATE	1	1	1	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Tencent	ByteDance	RIVAL	3	3	3	rival assistants for the same customers	k3-064,k3-065,k3-066
+Tencent	ByteDance	FEUD	1	2	2	blocked its phone agent	k3-071,k3-072,k3-073
+Tencent	Xiaomi	OWN	0	0	0		none
+Tencent	Xiaomi	PAID	0	0	0		none
+Tencent	Xiaomi	NEEDS	0	0	0		none
+Tencent	Xiaomi	FATE	1	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Tencent	Xiaomi	RIVAL	1	2	3	both make general models in China	h6-044,k1-082
+Tencent	Xiaomi	FEUD	0	0	0		k3-084,k3-085,k3-086
+Tencent	Baidu	OWN	0	0	0		none
+Tencent	Baidu	PAID	0	0	0		none
+Tencent	Baidu	NEEDS	0	0	0		none
+Tencent	Baidu	FATE	2	2	2	same release; same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Tencent	Baidu	RIVAL	2	3	3	named in its annual report as a rival in foundation models	k3-050,k3-051,k3-052,k3-053
+Tencent	Baidu	FEUD	0	1	2	links blocked, briefly	k3-080
+ByteDance	OpenAI	OWN	0	0	0		none
+ByteDance	OpenAI	PAID	0	0	0		none
+ByteDance	OpenAI	NEEDS	0	1	2	its models through Microsoft	k2-054
+ByteDance	OpenAI	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+ByteDance	OpenAI	RIVAL	0	2	3	both make general models, mostly for different customers	k4-013
+ByteDance	OpenAI	FEUD	0	0	1		k4-074
+ByteDance	Anthropic	OWN	0	0	0		none
+ByteDance	Anthropic	PAID	0	0	0		none
+ByteDance	Anthropic	NEEDS	0	0	1		k4-073
+ByteDance	Anthropic	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+ByteDance	Anthropic	RIVAL	0	2	3	both make general models, mostly for different customers	k4-014
+ByteDance	Anthropic	FEUD	0	0	2	shut out with every China-owned company	h4-061,k4-073
+ByteDance	Google	OWN	0	0	0		none
+ByteDance	Google	PAID	0	0	0		none
+ByteDance	Google	NEEDS	0	0	0		none
+ByteDance	Google	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+ByteDance	Google	RIVAL	0	2	3	both make general models, mostly for different customers	k4-017
+ByteDance	Google	FEUD	0	0	0		k4-054
+ByteDance	SpaceX	OWN	0	0	0		none
+ByteDance	SpaceX	PAID	0	0	0		none
+ByteDance	SpaceX	NEEDS	0	0	0		none
+ByteDance	SpaceX	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+ByteDance	SpaceX	RIVAL	0	2	2	both make general models, mostly for different customers	k4-015
+ByteDance	SpaceX	FEUD	0	0	0		k4-058
+ByteDance	Meta	OWN	0	0	0		none
+ByteDance	Meta	PAID	0	0	0		none
+ByteDance	Meta	NEEDS	0	0	0		k2-062
+ByteDance	Meta	FATE	0	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+ByteDance	Meta	RIVAL	0	2	3	both make general models, mostly for different customers	k4-018
+ByteDance	Meta	FEUD	0	0	0		k4-059
+ByteDance	Microsoft	OWN	0	0	0		none
+ByteDance	Microsoft	PAID	0	0	0		none
+ByteDance	Microsoft	NEEDS	1	2	2	over $1 billion a year	k2-052,k2-053
+ByteDance	Microsoft	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+ByteDance	Microsoft	RIVAL	0	1	2	both make general models, mostly for different customers	k4-016
+ByteDance	Microsoft	FEUD	0	0	0		k4-060
+ByteDance	Amazon	OWN	0	0	0		none
+ByteDance	Amazon	PAID	0	0	0		none
+ByteDance	Amazon	NEEDS	0	0	0		none
+ByteDance	Amazon	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+ByteDance	Amazon	RIVAL	0	1	2	both make general models, mostly for different customers	k4-019
+ByteDance	Amazon	FEUD	0	0	0		k4-062
+ByteDance	Nvidia	OWN	0	0	0		none
+ByteDance	Nvidia	PAID	0	0	0		none
+ByteDance	Nvidia	NEEDS	1	2	3	large orders, own and Huawei chips in use	h4-036,k2-036
+ByteDance	Nvidia	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+ByteDance	Nvidia	RIVAL	0	1	2	both make general models, mostly for different customers	h4-036
+ByteDance	Nvidia	FEUD	0	0	0		k4-061
+ByteDance	Mistral	OWN	0	0	0		none
+ByteDance	Mistral	PAID	0	0	0		none
+ByteDance	Mistral	NEEDS	0	0	0		none
+ByteDance	Mistral	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+ByteDance	Mistral	RIVAL	0	1	2	both make general models, mostly for different customers	none
+ByteDance	Mistral	FEUD	0	0	0		k4-063
+ByteDance	Cohere	OWN	0	0	0		none
+ByteDance	Cohere	PAID	0	0	0		none
+ByteDance	Cohere	NEEDS	0	0	0		none
+ByteDance	Cohere	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+ByteDance	Cohere	RIVAL	0	1	2	both make general models, mostly for different customers	k4-144
+ByteDance	Cohere	FEUD	0	0	0		none
+ByteDance	Thinking Machines	OWN	0	0	0		none
+ByteDance	Thinking Machines	PAID	0	0	0		none
+ByteDance	Thinking Machines	NEEDS	0	0	0		none
+ByteDance	Thinking Machines	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+ByteDance	Thinking Machines	RIVAL	0	1	2	both make general models, mostly for different customers	none
+ByteDance	Thinking Machines	FEUD	0	0	0		none
+ByteDance	Reflection	OWN	0	0	0		none
+ByteDance	Reflection	PAID	0	0	0		none
+ByteDance	Reflection	NEEDS	0	0	0		none
+ByteDance	Reflection	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+ByteDance	Reflection	RIVAL	0	1	2	both make general models, mostly for different customers	none
+ByteDance	Reflection	FEUD	0	0	0		k4-064
+ByteDance	DeepSeek	OWN	0	0	0		none
+ByteDance	DeepSeek	PAID	0	0	0		none
+ByteDance	DeepSeek	NEEDS	0	1	2	sells its models in its apps	k3-038,k3-039,k3-040,k3-041
+ByteDance	DeepSeek	FATE	0	1	1	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+ByteDance	DeepSeek	RIVAL	2	3	3	rival assistants	k3-067
+ByteDance	DeepSeek	FEUD	0	0	2	refused its phone agent	k3-077
+ByteDance	Moonshot	OWN	0	0	0		none
+ByteDance	Moonshot	PAID	0	0	0		none
+ByteDance	Moonshot	NEEDS	0	1	2	sells its models in its apps	k3-038,k3-039,k3-040,k3-041
+ByteDance	Moonshot	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+ByteDance	Moonshot	RIVAL	2	3	3	ByteDance treats Kimi K3 as a rival; offered to the same customers	k3-062,k3-070
+ByteDance	Moonshot	FEUD	0	0	2	refused its phone agent	k3-076
+ByteDance	Alibaba	OWN	0	0	0		none
+ByteDance	Alibaba	PAID	0	0	1	reported for early 2025, denied	k3-024
+ByteDance	Alibaba	NEEDS	0	1	1	sells its models in its apps	k3-038,k3-039,k3-040,k3-041
+ByteDance	Alibaba	FATE	2	2	2	same release; same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+ByteDance	Alibaba	RIVAL	3	3	3	rival assistants for the same customers	k3-064,k3-065,k3-066
+ByteDance	Alibaba	FEUD	1	2	2	blocked its phone agent	k3-074,k3-075
+ByteDance	MiniMax	OWN	0	0	0		none
+ByteDance	MiniMax	PAID	0	0	0		none
+ByteDance	MiniMax	NEEDS	0	0	1		k3-045
+ByteDance	MiniMax	FATE	1	2	2	same release; same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+ByteDance	MiniMax	RIVAL	2	3	3	First and second in video models; language models offered on the same plan	k3-062,k3-070
+ByteDance	MiniMax	FEUD	0	0	0		k3-084,k3-085,k3-086
+ByteDance	Z.ai	OWN	0	0	0		none
+ByteDance	Z.ai	PAID	0	0	0		none
+ByteDance	Z.ai	NEEDS	0	1	2	sells its models in its apps	k3-038,k3-039,k3-040,k3-041
+ByteDance	Z.ai	FATE	1	1	1	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+ByteDance	Z.ai	RIVAL	2	3	3	GLM offered beside ByteDance's own models to the same customers	k3-062,k3-070
+ByteDance	Z.ai	FEUD	0	0	0		k3-084,k3-085,k3-086
+ByteDance	StepFun	OWN	0	0	0		none
+ByteDance	StepFun	PAID	0	0	0		none
+ByteDance	StepFun	NEEDS	0	0	0		none
+ByteDance	StepFun	FATE	0	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+ByteDance	StepFun	RIVAL	2	2	3	both sell general models in China	k3-030,k3-064
+ByteDance	StepFun	FEUD	0	0	0		k3-084,k3-085,k3-086
+ByteDance	Tencent	OWN	0	0	0		none
+ByteDance	Tencent	PAID	0	0	1	reported for early 2025, denied	k3-022,k3-023
+ByteDance	Tencent	NEEDS	0	0	0		none
+ByteDance	Tencent	FATE	1	1	1	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+ByteDance	Tencent	RIVAL	3	3	3	rival assistants for the same customers	k3-064,k3-065,k3-066
+ByteDance	Tencent	FEUD	1	2	2	blocked its phone agent	k3-071,k3-072,k3-073
+ByteDance	Xiaomi	OWN	0	0	0		none
+ByteDance	Xiaomi	PAID	0	0	0		none
+ByteDance	Xiaomi	NEEDS	0	0	0		none
+ByteDance	Xiaomi	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+ByteDance	Xiaomi	RIVAL	1	2	3	both make general models in China	h6-044,k1-082
+ByteDance	Xiaomi	FEUD	0	0	0		k3-084,k3-085,k3-086
+ByteDance	Baidu	OWN	0	0	0		none
+ByteDance	Baidu	PAID	0	0	0		none
+ByteDance	Baidu	NEEDS	0	0	0		none
+ByteDance	Baidu	FATE	1	1	1	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+ByteDance	Baidu	RIVAL	2	3	3	named in its annual report as a rival in foundation models	k3-050,k3-051,k3-052,k3-053
+ByteDance	Baidu	FEUD	0	0	0		k3-084,k3-085,k3-086
+Xiaomi	OpenAI	OWN	0	0	0		none
+Xiaomi	OpenAI	PAID	0	0	0		none
+Xiaomi	OpenAI	NEEDS	0	0	0		none
+Xiaomi	OpenAI	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Xiaomi	OpenAI	RIVAL	0	2	2	both make general models, mostly for different customers	k4-035
+Xiaomi	OpenAI	FEUD	0	0	0		none
+Xiaomi	Anthropic	OWN	0	0	0		none
+Xiaomi	Anthropic	PAID	0	0	0		none
+Xiaomi	Anthropic	NEEDS	0	0	0		none
+Xiaomi	Anthropic	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Xiaomi	Anthropic	RIVAL	0	2	2	both make general models, mostly for different customers	k4-036
+Xiaomi	Anthropic	FEUD	2	2	2	accused it of copying	h5-165
+Xiaomi	Google	OWN	0	0	0		none
+Xiaomi	Google	PAID	0	0	0		none
+Xiaomi	Google	NEEDS	0	0	0		none
+Xiaomi	Google	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Xiaomi	Google	RIVAL	0	2	2	both make general models, mostly for different customers	k4-017
+Xiaomi	Google	FEUD	0	0	0		k4-054
+Xiaomi	SpaceX	OWN	0	0	0		none
+Xiaomi	SpaceX	PAID	0	0	0		none
+Xiaomi	SpaceX	NEEDS	0	0	0		none
+Xiaomi	SpaceX	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Xiaomi	SpaceX	RIVAL	0	2	2	both make general models, mostly for different customers	k4-015
+Xiaomi	SpaceX	FEUD	0	0	0		k4-058
+Xiaomi	Meta	OWN	0	0	0		none
+Xiaomi	Meta	PAID	0	0	0		none
+Xiaomi	Meta	NEEDS	0	0	0		none
+Xiaomi	Meta	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Xiaomi	Meta	RIVAL	0	2	2	both make general models, mostly for different customers	k4-018
+Xiaomi	Meta	FEUD	0	0	0		k4-059
+Xiaomi	Microsoft	OWN	0	0	0		none
+Xiaomi	Microsoft	PAID	0	0	0		none
+Xiaomi	Microsoft	NEEDS	0	0	0		none
+Xiaomi	Microsoft	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Xiaomi	Microsoft	RIVAL	0	1	2	both make general models, mostly for different customers	k4-016
+Xiaomi	Microsoft	FEUD	0	0	0		k4-060
+Xiaomi	Amazon	OWN	0	0	0		none
+Xiaomi	Amazon	PAID	0	0	0		none
+Xiaomi	Amazon	NEEDS	0	0	0		none
+Xiaomi	Amazon	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Xiaomi	Amazon	RIVAL	0	1	2	both make general models, mostly for different customers	k4-019
+Xiaomi	Amazon	FEUD	0	0	0		k4-062
+Xiaomi	Nvidia	OWN	0	0	0		none
+Xiaomi	Nvidia	PAID	0	0	0		none
+Xiaomi	Nvidia	NEEDS	1	1	3	Only an outside reading says its models were trained on Nvidia	k2-048
+Xiaomi	Nvidia	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Xiaomi	Nvidia	RIVAL	0	1	2	both make general models, mostly for different customers	none
+Xiaomi	Nvidia	FEUD	0	0	0		k4-061
+Xiaomi	Mistral	OWN	0	0	0		none
+Xiaomi	Mistral	PAID	0	0	0		none
+Xiaomi	Mistral	NEEDS	0	0	0		none
+Xiaomi	Mistral	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Xiaomi	Mistral	RIVAL	1	2	2	measured against each other	k4-010
+Xiaomi	Mistral	FEUD	0	0	0		k4-063
+Xiaomi	Cohere	OWN	0	0	0		none
+Xiaomi	Cohere	PAID	0	0	0		none
+Xiaomi	Cohere	NEEDS	0	0	0		none
+Xiaomi	Cohere	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Xiaomi	Cohere	RIVAL	0	1	2	both make general models, mostly for different customers	k4-144
+Xiaomi	Cohere	FEUD	0	0	0		none
+Xiaomi	Thinking Machines	OWN	0	0	0		none
+Xiaomi	Thinking Machines	PAID	0	0	0		none
+Xiaomi	Thinking Machines	NEEDS	0	0	0		none
+Xiaomi	Thinking Machines	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Xiaomi	Thinking Machines	RIVAL	0	1	2	both make general models, mostly for different customers	none
+Xiaomi	Thinking Machines	FEUD	0	0	0		none
+Xiaomi	Reflection	OWN	0	0	0		none
+Xiaomi	Reflection	PAID	0	0	0		none
+Xiaomi	Reflection	NEEDS	0	0	0		none
+Xiaomi	Reflection	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Xiaomi	Reflection	RIVAL	0	1	2	both make general models, mostly for different customers	none
+Xiaomi	Reflection	FEUD	0	0	0		k4-064
+Xiaomi	DeepSeek	OWN	0	0	0		none
+Xiaomi	DeepSeek	PAID	0	0	0		none
+Xiaomi	DeepSeek	NEEDS	0	0	1		k3-049
+Xiaomi	DeepSeek	FATE	1	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Xiaomi	DeepSeek	RIVAL	1	2	3	both make general models in China	h6-044,k1-082
+Xiaomi	DeepSeek	FEUD	0	0	0		k3-084,k3-085,k3-086
+Xiaomi	Moonshot	OWN	0	0	0		none
+Xiaomi	Moonshot	PAID	0	0	0		none
+Xiaomi	Moonshot	NEEDS	0	0	0		none
+Xiaomi	Moonshot	FATE	1	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Xiaomi	Moonshot	RIVAL	1	2	3	both make general models in China	h6-044,k1-082
+Xiaomi	Moonshot	FEUD	0	0	0		k3-084,k3-085,k3-086
+Xiaomi	Alibaba	OWN	0	0	0		none
+Xiaomi	Alibaba	PAID	0	0	0		none
+Xiaomi	Alibaba	NEEDS	0	0	0		none
+Xiaomi	Alibaba	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Xiaomi	Alibaba	RIVAL	1	2	3	both make general models in China	h6-044,k1-082
+Xiaomi	Alibaba	FEUD	0	0	0		k3-084,k3-085,k3-086
+Xiaomi	MiniMax	OWN	0	0	0		none
+Xiaomi	MiniMax	PAID	0	0	0		none
+Xiaomi	MiniMax	NEEDS	0	0	0		none
+Xiaomi	MiniMax	FATE	0	0	2		k1-062,k1-064,k1-065,h4-040 to h4-049
+Xiaomi	MiniMax	RIVAL	1	2	3	both make general models in China	h6-044,k1-082
+Xiaomi	MiniMax	FEUD	0	0	0		k3-084,k3-085,k3-086
+Xiaomi	Z.ai	OWN	0	0	1	its founder is named as a holder, not the company	h4-008,k3-004
+Xiaomi	Z.ai	PAID	0	0	0		none
+Xiaomi	Z.ai	NEEDS	0	0	0		none
+Xiaomi	Z.ai	FATE	1	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Xiaomi	Z.ai	RIVAL	1	2	3	both make general models in China	h6-044,k1-082
+Xiaomi	Z.ai	FEUD	0	0	0		k3-084,k3-085,k3-086
+Xiaomi	StepFun	OWN	0	0	0		none
+Xiaomi	StepFun	PAID	0	0	0		none
+Xiaomi	StepFun	NEEDS	0	0	0		none
+Xiaomi	StepFun	FATE	0	0	2		k1-062,k1-064,k1-065,h4-040 to h4-049
+Xiaomi	StepFun	RIVAL	1	2	3	both make general models in China	h6-044,k1-082
+Xiaomi	StepFun	FEUD	0	0	0		k3-084,k3-085,k3-086
+Xiaomi	Tencent	OWN	0	0	0		none
+Xiaomi	Tencent	PAID	0	0	0		none
+Xiaomi	Tencent	NEEDS	0	0	0		none
+Xiaomi	Tencent	FATE	1	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Xiaomi	Tencent	RIVAL	1	2	3	both make general models in China	h6-044,k1-082
+Xiaomi	Tencent	FEUD	0	0	0		k3-084,k3-085,k3-086
+Xiaomi	ByteDance	OWN	0	0	0		none
+Xiaomi	ByteDance	PAID	0	0	0		none
+Xiaomi	ByteDance	NEEDS	0	0	0		none
+Xiaomi	ByteDance	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Xiaomi	ByteDance	RIVAL	1	2	3	both make general models in China	h6-044,k1-082
+Xiaomi	ByteDance	FEUD	0	0	0		k3-084,k3-085,k3-086
+Xiaomi	Baidu	OWN	0	0	0		none
+Xiaomi	Baidu	PAID	0	0	0		none
+Xiaomi	Baidu	NEEDS	0	0	0		none
+Xiaomi	Baidu	FATE	1	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Xiaomi	Baidu	RIVAL	2	3	3	named in its annual report as a rival in foundation models	k3-050,k3-051,k3-052,k3-053
+Xiaomi	Baidu	FEUD	0	0	0		k3-084,k3-085,k3-086
+Baidu	OpenAI	OWN	0	0	0		none
+Baidu	OpenAI	PAID	0	0	0		none
+Baidu	OpenAI	NEEDS	0	1	1	Its Singapore unit was sold access to OpenAI models (press, no sum); listings since removed, so low 0	s1-013,k4-052
+Baidu	OpenAI	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Baidu	OpenAI	RIVAL	1	2	2	ChatGPT named in its annual report	k4-025
+Baidu	OpenAI	FEUD	1	2	2	had its models taken off Baidu’s shop	k4-052
+Baidu	Anthropic	OWN	0	0	0		none
+Baidu	Anthropic	PAID	0	0	0		none
+Baidu	Anthropic	NEEDS	0	0	0		none
+Baidu	Anthropic	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Baidu	Anthropic	RIVAL	0	1	2	both make general models, mostly for different customers	k4-014,h4-061,h6-042
+Baidu	Anthropic	FEUD	0	0	2		h4-061
+Baidu	Google	OWN	0	0	0		none
+Baidu	Google	PAID	0	0	0		none
+Baidu	Google	NEEDS	0	1	1	Its Singapore unit was sold access to Google models (press, no sum); listings since removed, so low 0	s1-014,k4-053
+Baidu	Google	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Baidu	Google	RIVAL	1	2	3	Gemini named in its annual report	k4-024
+Baidu	Google	FEUD	1	2	2	had its models taken off Baidu’s shop	k4-053
+Baidu	SpaceX	OWN	0	0	0		none
+Baidu	SpaceX	PAID	0	0	0		none
+Baidu	SpaceX	NEEDS	0	0	0		none
+Baidu	SpaceX	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Baidu	SpaceX	RIVAL	0	1	2	both make general models, mostly for different customers	k4-015,h6-042
+Baidu	SpaceX	FEUD	0	0	0		k4-058
+Baidu	Meta	OWN	0	0	0		none
+Baidu	Meta	PAID	0	0	0		none
+Baidu	Meta	NEEDS	0	0	0		none
+Baidu	Meta	FATE	0	0	1		k1-062,k1-064,k1-065,h4-040 to h4-049
+Baidu	Meta	RIVAL	0	1	2	both make general models, mostly for different customers	k4-018,k4-043,h6-091
+Baidu	Meta	FEUD	0	0	0		k4-059
+Baidu	Microsoft	OWN	0	0	0		none
+Baidu	Microsoft	PAID	0	0	0		none
+Baidu	Microsoft	NEEDS	0	0	0		none
+Baidu	Microsoft	FATE	0	0	0		k1-062,k1-064,k1-065,h4-040 to h4-049
+Baidu	Microsoft	RIVAL	0	1	2	both make general models, mostly for different customers	k4-016,k3-056
+Baidu	Microsoft	FEUD	0	0	0		k4-060
+Baidu	Amazon	OWN	0	0	0		none
+Baidu	Amazon	PAID	0	0	0		none
+Baidu	Amazon	NEEDS	0	0	0		none
+Baidu	Amazon	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Baidu	Amazon	RIVAL	0	1	2	both make general models, mostly for different customers	k4-019,k3-056
+Baidu	Amazon	FEUD	0	0	0		k4-062
+Baidu	Nvidia	OWN	0	0	0		none
+Baidu	Nvidia	PAID	0	0	0		none
+Baidu	Nvidia	NEEDS	1	2	2	uses Nvidia chips beside its own	s1-005,s1-006,k2-035
+Baidu	Nvidia	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Baidu	Nvidia	RIVAL	1	2	2	named in a filing for AI computing	k4-002
+Baidu	Nvidia	FEUD	0	0	0		k4-061
+Baidu	Mistral	OWN	0	0	0		none
+Baidu	Mistral	PAID	0	0	0		none
+Baidu	Mistral	NEEDS	0	0	0		none
+Baidu	Mistral	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Baidu	Mistral	RIVAL	0	1	2	both make general models, mostly for different customers	k4-006,k4-007,h6-091
+Baidu	Mistral	FEUD	0	0	0		k4-063
+Baidu	Cohere	OWN	0	0	0		none
+Baidu	Cohere	PAID	0	0	0		none
+Baidu	Cohere	NEEDS	0	0	0		none
+Baidu	Cohere	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Baidu	Cohere	RIVAL	0	1	2	both make general models, mostly for different customers	k4-144,h6-042
+Baidu	Cohere	FEUD	0	0	0		none
+Baidu	Thinking Machines	OWN	0	0	0		none
+Baidu	Thinking Machines	PAID	0	0	0		none
+Baidu	Thinking Machines	NEEDS	0	0	0		none
+Baidu	Thinking Machines	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Baidu	Thinking Machines	RIVAL	0	1	2	both make general models, mostly for different customers	k4-145,h6-091
+Baidu	Thinking Machines	FEUD	0	0	0		none
+Baidu	Reflection	OWN	0	0	0		none
+Baidu	Reflection	PAID	0	0	0		none
+Baidu	Reflection	NEEDS	0	0	0		none
+Baidu	Reflection	FATE	1	1	1	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Baidu	Reflection	RIVAL	0	1	2	both make general models, mostly for different customers	k4-004,k4-005,h6-091
+Baidu	Reflection	FEUD	0	0	0		k4-064
+Baidu	DeepSeek	OWN	0	0	0		none
+Baidu	DeepSeek	PAID	0	0	0		none
+Baidu	DeepSeek	NEEDS	1	1	2	runs its models in search and maps	k3-047,k3-048
+Baidu	DeepSeek	FATE	1	2	2	same release; same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Baidu	DeepSeek	RIVAL	2	3	3	both offer assistants in China	k3-055
+Baidu	DeepSeek	FEUD	1	1	1	its chief executive called it slow and expensive	k3-083
+Baidu	Moonshot	OWN	0	0	0		none
+Baidu	Moonshot	PAID	0	0	0		none
+Baidu	Moonshot	NEEDS	0	0	0		none
+Baidu	Moonshot	FATE	1	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Baidu	Moonshot	RIVAL	2	3	3	both offer assistants in China	k3-054
+Baidu	Moonshot	FEUD	0	0	0		k3-084,k3-085,k3-086
+Baidu	Alibaba	OWN	0	0	0		none
+Baidu	Alibaba	PAID	0	0	0		none
+Baidu	Alibaba	NEEDS	0	0	0		none
+Baidu	Alibaba	FATE	1	1	1	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Baidu	Alibaba	RIVAL	2	3	3	named in its annual report as a rival in foundation models	k3-050,k3-051,k3-052,k3-053
+Baidu	Alibaba	FEUD	0	0	0		k3-084,k3-085,k3-086
+Baidu	MiniMax	OWN	0	0	0		none
+Baidu	MiniMax	PAID	0	0	0		none
+Baidu	MiniMax	NEEDS	0	0	0		none
+Baidu	MiniMax	FATE	1	1	2	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Baidu	MiniMax	RIVAL	1	2	3	both sell general models in China	k4-020,h6-042
+Baidu	MiniMax	FEUD	0	0	0		k3-084,k3-085,k3-086
+Baidu	Z.ai	OWN	0	0	0		none
+Baidu	Z.ai	PAID	0	0	0		none
+Baidu	Z.ai	NEEDS	0	0	0		none
+Baidu	Z.ai	FATE	2	2	2	same release; same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Baidu	Z.ai	RIVAL	2	3	3	ranked side by side in a prospectus	k3-058
+Baidu	Z.ai	FEUD	0	0	0		k3-084,k3-085,k3-086
+Baidu	StepFun	OWN	0	0	0		none
+Baidu	StepFun	PAID	0	0	0		none
+Baidu	StepFun	NEEDS	0	0	0		none
+Baidu	StepFun	FATE	0	0	2		k1-062,k1-064,k1-065,h4-040 to h4-049
+Baidu	StepFun	RIVAL	1	2	3	both sell general models in China	h6-038,h6-042,k3-030
+Baidu	StepFun	FEUD	0	0	0		k3-084,k3-085,k3-086
+Baidu	Tencent	OWN	0	0	0		none
+Baidu	Tencent	PAID	0	0	0		none
+Baidu	Tencent	NEEDS	0	0	0		none
+Baidu	Tencent	FATE	2	2	2	same release; same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Baidu	Tencent	RIVAL	2	3	3	named in its annual report as a rival in foundation models	k3-050,k3-051,k3-052,k3-053
+Baidu	Tencent	FEUD	0	1	2	links blocked, briefly	k3-080
+Baidu	ByteDance	OWN	0	0	0		none
+Baidu	ByteDance	PAID	0	0	0		none
+Baidu	ByteDance	NEEDS	0	0	0		none
+Baidu	ByteDance	FATE	1	1	1	same safety pledge	k1-062,k1-064,k1-065,h4-040 to h4-049
+Baidu	ByteDance	RIVAL	2	3	3	named in its annual report as a rival in foundation models	k3-050,k3-051,k3-052,k3-053
+Baidu	ByteDance	FEUD	0	0	0		k3-084,k3-085,k3-086
+Baidu	Xiaomi	OWN	0	0	0		none
+Baidu	Xiaomi	PAID	0	0	0		none
+Baidu	Xiaomi	NEEDS	0	0	0		none
+Baidu	Xiaomi	FATE	1	1	2	same release	k1-062,k1-064,k1-065,h4-040 to h4-049
+Baidu	Xiaomi	RIVAL	2	3	3	named in its annual report as a rival in foundation models	k3-050,k3-051,k3-052,k3-053
+Baidu	Xiaomi	FEUD	0	0	0		k3-084,k3-085,k3-086

@@ -1,0 +1,190 @@
+{
+ "mode": "full",
+ "runs": 1600,
+ "solved": 1599,
+ "seed": 20261223,
+ "total": 129.5,
+ "labs": 22,
+ "targets": 22,
+ "testers": [
+  "OpenAI",
+  "Anthropic",
+  "Google",
+  "SpaceX",
+  "Meta",
+  "Microsoft",
+  "Mistral",
+  "Thinking Machines",
+  "Reflection",
+  "DeepSeek",
+  "Moonshot",
+  "Alibaba",
+  "MiniMax",
+  "Z.ai"
+ ],
+ "seats": 44,
+ "fixed": 19,
+ "could_also_sit": [
+  [
+   "OpenAI",
+   "Meta"
+  ],
+  [
+   "OpenAI",
+   "Cohere"
+  ],
+  [
+   "OpenAI",
+   "Thinking Machines"
+  ],
+  [
+   "OpenAI",
+   "StepFun"
+  ],
+  [
+   "OpenAI",
+   "Baidu"
+  ],
+  [
+   "Google",
+   "Microsoft"
+  ],
+  [
+   "Meta",
+   "Cohere"
+  ],
+  [
+   "Meta",
+   "Reflection"
+  ],
+  [
+   "Meta",
+   "StepFun"
+  ],
+  [
+   "Meta",
+   "ByteDance"
+  ],
+  [
+   "Mistral",
+   "Amazon"
+  ],
+  [
+   "Mistral",
+   "DeepSeek"
+  ],
+  [
+   "Mistral",
+   "Alibaba"
+  ],
+  [
+   "Mistral",
+   "Z.ai"
+  ],
+  [
+   "Mistral",
+   "Tencent"
+  ],
+  [
+   "Mistral",
+   "ByteDance"
+  ],
+  [
+   "Thinking Machines",
+   "Meta"
+  ],
+  [
+   "Thinking Machines",
+   "Microsoft"
+  ],
+  [
+   "Thinking Machines",
+   "Amazon"
+  ],
+  [
+   "Thinking Machines",
+   "Cohere"
+  ],
+  [
+   "Thinking Machines",
+   "DeepSeek"
+  ],
+  [
+   "Reflection",
+   "Meta"
+  ],
+  [
+   "Reflection",
+   "Cohere"
+  ],
+  [
+   "Reflection",
+   "Z.ai"
+  ],
+  [
+   "Reflection",
+   "Tencent"
+  ],
+  [
+   "Reflection",
+   "ByteDance"
+  ],
+  [
+   "DeepSeek",
+   "Google"
+  ],
+  [
+   "DeepSeek",
+   "Nvidia"
+  ],
+  [
+   "DeepSeek",
+   "Reflection"
+  ],
+  [
+   "DeepSeek",
+   "StepFun"
+  ],
+  [
+   "Moonshot",
+   "DeepSeek"
+  ],
+  [
+   "Alibaba",
+   "Amazon"
+  ],
+  [
+   "MiniMax",
+   "StepFun"
+  ],
+  [
+   "Z.ai",
+   "Mistral"
+  ],
+  [
+   "Z.ai",
+   "Thinking Machines"
+  ],
+  [
+   "Z.ai",
+   "Moonshot"
+  ]
+ ],
+ "notes": [
+  "cap raised to 4"
+ ],
+ "bent_in_shaken_runs": {
+  "cap raised to 4": 0.796,
+  "Google: rule 4 bent": 0.149,
+  "Moonshot: rule 4 bent": 0.145,
+  "DeepSeek: rule 4 bent": 0.114,
+  "Anthropic: rule 4 bent": 0.108,
+  "Microsoft: rule 4 bent": 0.094,
+  "Nvidia: rule 4 bent": 0.086,
+  "OpenAI: rule 4 bent": 0.084,
+  "cap raised to 5": 0.074,
+  "Mistral: rule 4 bent": 0.073,
+  "Z.ai: rule 4 bent": 0.073,
+  "Baidu: rule 4 bent": 0.066
+ }
+}

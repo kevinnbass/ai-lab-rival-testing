@@ -1,0 +1,167 @@
+{
+ "mode": "west",
+ "runs": 1600,
+ "solved": 1532,
+ "seed": 20261223,
+ "total": 50.0,
+ "labs": 12,
+ "targets": 12,
+ "testers": [
+  "OpenAI",
+  "Anthropic",
+  "Google",
+  "SpaceX",
+  "Meta",
+  "Microsoft",
+  "Mistral",
+  "Thinking Machines",
+  "Reflection"
+ ],
+ "seats": 24,
+ "fixed": 5,
+ "could_also_sit": [
+  [
+   "OpenAI",
+   "Meta"
+  ],
+  [
+   "OpenAI",
+   "Mistral"
+  ],
+  [
+   "OpenAI",
+   "Reflection"
+  ],
+  [
+   "Anthropic",
+   "Thinking Machines"
+  ],
+  [
+   "Google",
+   "OpenAI"
+  ],
+  [
+   "Google",
+   "Cohere"
+  ],
+  [
+   "SpaceX",
+   "Mistral"
+  ],
+  [
+   "Meta",
+   "OpenAI"
+  ],
+  [
+   "Meta",
+   "Microsoft"
+  ],
+  [
+   "Meta",
+   "Mistral"
+  ],
+  [
+   "Microsoft",
+   "Google"
+  ],
+  [
+   "Microsoft",
+   "Meta"
+  ],
+  [
+   "Microsoft",
+   "Nvidia"
+  ],
+  [
+   "Microsoft",
+   "Thinking Machines"
+  ],
+  [
+   "Microsoft",
+   "Reflection"
+  ],
+  [
+   "Mistral",
+   "Anthropic"
+  ],
+  [
+   "Mistral",
+   "Amazon"
+  ],
+  [
+   "Mistral",
+   "Thinking Machines"
+  ],
+  [
+   "Mistral",
+   "Reflection"
+  ],
+  [
+   "Thinking Machines",
+   "OpenAI"
+  ],
+  [
+   "Thinking Machines",
+   "Meta"
+  ],
+  [
+   "Thinking Machines",
+   "Microsoft"
+  ],
+  [
+   "Thinking Machines",
+   "Amazon"
+  ],
+  [
+   "Thinking Machines",
+   "Cohere"
+  ],
+  [
+   "Thinking Machines",
+   "Reflection"
+  ],
+  [
+   "Reflection",
+   "OpenAI"
+  ],
+  [
+   "Reflection",
+   "Anthropic"
+  ],
+  [
+   "Reflection",
+   "Google"
+  ],
+  [
+   "Reflection",
+   "Meta"
+  ],
+  [
+   "Reflection",
+   "Mistral"
+  ],
+  [
+   "Reflection",
+   "Thinking Machines"
+  ]
+ ],
+ "notes": [
+  "Nvidia: rule 4 bent",
+  "Thinking Machines: rule 4 bent",
+  "Reflection: rule 4 bent"
+ ],
+ "bent_in_shaken_runs": {
+  "Nvidia: rule 4 bent": 0.5,
+  "Reflection: rule 4 bent": 0.416,
+  "Mistral: rule 4 bent": 0.381,
+  "Thinking Machines: rule 4 bent": 0.363,
+  "Cohere: rule 4 bent": 0.228,
+  "cap raised to 4": 0.187,
+  "Amazon: rule 4 bent": 0.142,
+  "SpaceX: rule 4 bent": 0.098,
+  "Anthropic: rule 4 bent": 0.085,
+  "OpenAI: rule 4 bent": 0.062,
+  "Google: rule 4 bent": 0.051,
+  "Microsoft: rule 4 bent": 0.048
+ }
+}

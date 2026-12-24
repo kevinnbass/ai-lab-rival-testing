@@ -1,0 +1,52 @@
+item	verdict	source	correction
+1 Full map: limit 4, one-sided 0, total 134.5, 8 of 44 seats fixed	CONFIRMED	m7.txt, own run of check c4's solver on present scores.tsv; same 8 seats as full_seats.tsv; no rule broken	
+1 West map: limit 3, one-sided 3, total 67.0, 5 of 24 fixed	CONFIRMED	m7.txt; same 5 seats as west_seats.tsv; no rule broken	
+1 Tested-only map: limit 3, one-sided 1 (Moonshot), total 67.0, 9 of 20 fixed	CONFIRMED	m7.txt; same 9 seats as tested_seats.tsv; no rule broken	
+1 Arrows, names, colors, boxes, substitutes, barred lists, both SVG files	CONFIRMED	svg7.txt: ERR [] twice; "6 labs" and "All but Google, Meta, Microsoft" barred from Nvidia are both right; page SVGs have the same texts and paths	
+1 Both PNG files: clipped or colliding words	CONFIRMED	Looked at both (shown at reduced size): none	
+2 Moonshot-Nvidia NEEDS 2	CONFIRMED	helpers/h6/pages/kimi32.txt: "adapted and optimized on a variety of chips (including Huawei Ascend 950DT and T-Head Zhenwu M890)"; lab's own words	
+2 MiniMax-Nvidia NEEDS 2	CONFIRMED	helpers/k2/pages/mm-aus.txt: "MiniMax reports that M4 deployed on the 950DT achieves roughly three times the throughput"; relayed from its report	
+2 StepFun-Nvidia NEEDS 2	NOT SUPPORTED	helpers/s1/pages/step5_ifeng.html: Huawei, Biren, MetaX and Moore Threads say THEY support Step 5 Preview; StepFun says nothing on its own chips. MetaX says it did this for 43 models. step35.txt: trained on 4,096 H800	Under 1.9 (1) this is 3: StepFun-Nvidia barred, 1 of 120. Or keep 2 and say that chip makers' support is taken as use. No seat moves
+2 StepFun row's note "runs on Chinese ones too"; fact s1-019 note "Other makers' chips run its newest open model"	CONFIRMED WITH A QUALIFICATION	Same page: chip makers ran the model; not shown that StepFun does	"Chinese chip makers say they support its newest open model"
+2 Reflection-Nvidia NEEDS 3 (s1-016)	CONFIRMED	beam2.html: "Beam 2.0 was pretrained on our NVIDIA GB300 cluster"; barred anyway	
+2 Microsoft-Nvidia NEEDS 2, new note	CONFIRMED	mai_tr.txt: "we implemented MAI-Thinking-1 on Microsoft's MAIA-200 hardware"	
+2 Cohere-Nvidia NEEDS 3, new note	CONFIRMED	s1-007: "We train all our models on our NVIDIA H100 GPU cluster"	
+2 Amazon-Nvidia NEEDS 1	CONFIRMED	h3-033, chips for its cloud, like Google's h2-080; one of two blind scorers gave 1, the other 2; no bar or seat depends on it	
+2 Tencent-OpenAI and Tencent-Google NEEDS 1	CONFIRMED	eweeksg.txt: "selling access to their AI models to Singaporean subsidiaries of Alibaba, Baidu, and Tencent"	
+2 Baidu rows, sources added	CONFIRMED	Same sentence	
+2 Alibaba-OpenAI NEEDS 0	CONFIRMED WITH A QUALIFICATION	The same eWeek sentence names Alibaba; Tencent and Baidu get 1. But OpenAI told the FT it had suspended Alibaba's access	0 can stand; give that reason in the note. At 1 the drawn map is still a top one
+2 Same reading for Western and Chinese labs?	WRONG	Meta has 2, but both blind scorers wrote that its other chips are announced, not shown in use (b5, b6). amd-meta.txt: shipments "scheduled to begin in the second half of 2026". StepFun has 2 on chip makers' word. 1.11 answers neither	Strictly both are 3: 1 of 120 and 17 of 66; Meta then cannot test Nvidia on the west map (best total still 67.0, 6 fixed seats)
+2 Reason: a 2 bars OpenAI, Mistral, Cohere, Thinking Machines, Reflection too	CONFIRMED	OWN is 2 for all five in scores.tsv, so two scores of 2 or more	
+2 Reason: SpaceX builds only on Nvidia	CONFIRMED WITH A QUALIFICATION	h2-037: Musk's words of August, relayed by Yahoo/Stocktwits (grade D); the filings name no maker (h2-036, h2-039)	At 2 SpaceX-Nvidia is not barred: 15 of 66. Say "by Musk's account"
+3 Full map and page: "rules out none of the 120"	CONFIRMED WITH A QUALIFICATION	Right on stored scores. Rests on three scores (Moonshot, MiniMax, StepFun) set by hand against both blind scorers, who gave 3 for each (b5, b6)	1 of 120 if StepFun is 3
+3 "12 if every doubtful score is read at its worst"; 9 of the 12 involve Nvidia	CONFIRMED	m7.txt, column hi: 12; 9 with Nvidia, 3 others (SpaceX-Moonshot, Moonshot-Amazon, Z.ai-Amazon)	
+3 "16 of 66, or 21"	CONFIRMED WITH A QUALIFICATION	m7.txt: 16 and 21 on stored scores	17 if Meta's need is 3
+3 Full map foot: "chips most Chinese labs use beside other makers'"	CONFIRMED	Shown or reported for eight of ten; not StepFun, not Xiaomi	
+3 Full map foot: 22 labs, at most four, SpaceX no seat, 8 of 44, six accused of ten	CONFIRMED	m7.txt; h5-158 to h5-166	
+3 "Moonshot says its Kimi K3 is no such copy"	CONFIRMED	guandian.txt, July 23, 2026: "not a distilled copy of any existing model"	Preference: add "in July"
+3 "Tencent's license limits what large cloud sellers may publish"	CONFIRMED WITH A QUALIFICATION	lic-hy4.txt 10.2, 10.3: over $50 million a written license is needed before any use, except internal use whose outputs stay inside. lic-kimi.txt 2, 4 and lic-glm.txt 2 also set terms on large sellers' commercial use	Preference: say that Moonshot and Z.ai also have terms for commercial use
+3 "A substitute ... may fit only one of the two"	CONFIRMED WITH A QUALIFICATION	sub6.py, rerun: 4 of 66 (full) and 2 of 27 (west) fit neither; METHOD 1.11 (4) says so, the figure does not	Preference: "may fit only one of the two, or neither"
+3 West map foot, all numbers and names	CONFIRMED	m7.txt, svg7.txt; dashed arrow now "Money tie short of the bar", so Meta alone is right	
+3 Page: paragraph under the first figure	CONFIRMED	Over every tie, base and six tests: Google 2 Chinese testers, OpenAI and Anthropic at least 1; best without one 134.0 for each	
+3 Page: grid "Every pairing", both versions	CONFIRMED	page7.py: 0 cells differ in kind (rival, outsider, barred, bracketed); rank numbers not compared	
+3 Page: "If China's labs are tested but don't test"	CONFIRMED WITH A QUALIFICATION	Six of ten right; Moonshot's two outsiders right, the open testers hold three jobs each	Plain "Yes" for Moonshot and Z.ai leaves out their commercial-use terms (preference)
+3 Page: "The eight signers on their own"	CONFIRMED	14 of 16 the same; ten barred pairs unchanged; older scores now stated	
+3 Page: "What would change the map"	CONFIRMED	Every count for both maps matches the seat files; 3,999 and 3,839 match run.json; eight-signer counts match data/assignment_*.tsv, except the "Meta counted as open" row, which has no file	
+3 Page: "How pairs were scored"	CONFIRMED	METHOD 2 to 4; "or four with China's labs in" added	
+3 Page, Limits: "every score by the three scorers was within one step"	CONFIRMED WITH A QUALIFICATION	True of the final three: 0 of 990 further apart. But three of those scores were then set by hand below both blind scorers	Add: "Three scores on Nvidia's chips were changed afterwards, on facts the blind scorers had not seen"
+3 Page, Limits: "No study tests AI labs as inspectors"	NOT SUPPORTED	Raised in check c5; still a flat negative, no source on the page	"We found no study ..."
+3 Page, Limits: "most payments and some stakes there carry no figure"	CONFIRMED	c5's count: 10 of 12 payments, 2 of 8 stakes	
+3 Page, Limits: other lines	CONFIRMED	7 of 16 jobs counted; six of ten accused; the rest was not rechecked beyond the facts read here	
+3 Sources W1	CONFIRMED WITH A QUALIFICATION	See "none of the 120"	
+3 Sources W2	CONFIRMED	9 of 12	
+3 Sources W3: "Moonshot, MiniMax and StepFun ... run models on other makers' chips too, so they may test Nvidia"	WRONG	StepFun: only chip makers' word. And StepFun may test nobody: SKILL 0 in labs.tsv, and W9 on the same page leaves it out	"Moonshot and MiniMax trained on Nvidia's chips but run models on other makers' chips too, so they may test Nvidia"
+3 Sources W4: "meet the same test"	CONFIRMED WITH A QUALIFICATION	METHOD 1 says $1 billion a year "on models"; for ByteDance, Xiaomi and Baidu the figure is AI as a whole (k1-078, k1-080, s1-015)	The line says "for AI"; drop "the same test" or say "read broadly"
+3 Sources W5, W6, W7, W8, W9	CONFIRMED	h4-040 to h4-045, h6-091; licenses; k4-134, k4-135; h5-158 to h5-166, k4-066; k1-025 to k1-040 (W6: see license line)	
+3 Sources W10: Alibaba's cloud is MiniMax's largest supplier	CONFIRMED WITH A QUALIFICATION	k3-015: nine months to Sept. 30, 2025, 23.9% of purchases	Add the date
+3 Sources W11, W12	CONFIRMED	No stake across the Pacific in scores.tsv; k3-013, k3-014, k3-020. W11's search was not repeated	
+3 c6: MiniMax note; Moonshot's denial; dates of chip reports; SpaceX without a seat; "for closed models"	CONFIRMED	All corrected; the sentence on reported training was removed	
+3 c6: substitutes that fit neither seat	CONFIRMED WITH A QUALIFICATION	In METHOD, not in the figure	See above
+3 c5 WRONG items: MiniMax, Moonshot, DeepSeek line, "six of these nine", "at most three", Tencent's needs	CONFIRMED	All corrected	
+3 c5: Tencent's license	CONFIRMED	Now on the map and the page, reason in METHOD 1.11 (3)	
+3 c5: Meta's lenient 2	NOT SUPPORTED	Not corrected and no reason given in 1.11	Set 3, or give the reason
+3 c5: Baidu's rivalry with DeepSeek and Moonshot; Alibaba's denial	CONFIRMED WITH A QUALIFICATION	Rivalry note now says "both offer assistants in China"; Alibaba's denial is still not mentioned, and c6 left it unsettled	

@@ -1,0 +1,114 @@
+tester	target	var	lo	base	hi	facts	reason
+Baidu	OpenAI	NEEDS	0	1	1	s1-013,k4-051,k4-052	OpenAI sold model access to Baidu's Singapore unit, no sum; its models were taken off Baidu's Token Exchange in Dec. 2026, so current use is uncertain.
+Baidu	Anthropic	NEEDS	0	0	0	none	No fact shows Baidu buying chips, computing, cloud, models or shop space from this lab.
+Baidu	Google	NEEDS	0	1	1	s1-014,k4-051,k4-053	Google sold model access to Baidu's Singapore unit, no sum; Gemini models were taken off Baidu's Token Exchange in Dec. 2026.
+Baidu	SpaceX	NEEDS	0	0	0	none	No fact shows Baidu buying chips, computing, cloud, models or shop space from this lab.
+Baidu	Meta	NEEDS	0	0	0	none	No fact shows Baidu buying chips, computing, cloud, models or shop space from this lab.
+Baidu	Microsoft	NEEDS	0	0	0	none	No fact shows Baidu buying chips, computing, cloud, models or shop space from this lab.
+Baidu	Amazon	NEEDS	0	0	0	none	No fact shows Baidu buying chips, computing, cloud, models or shop space from this lab.
+Baidu	Nvidia	NEEDS	1	1	2	s1-005,k2-035,s1-006	Own paper reports pretraining a helper model on only 192 Nvidia H800; licence request names Baidu, no delivery shown; 30,000 own Kunlun chips in use. Slight known use = 1; 2 if the one reported run is read as all known training with another maker beside it.
+Baidu	Mistral	NEEDS	0	0	0	none	No fact shows Baidu buying chips, computing, cloud, models or shop space from this lab.
+Baidu	Cohere	NEEDS	0	0	0	none	No fact shows Baidu buying chips, computing, cloud, models or shop space from this lab.
+Baidu	Thinking Machines	NEEDS	0	0	0	none	No fact shows Baidu buying chips, computing, cloud, models or shop space from this lab.
+Baidu	Reflection	NEEDS	0	0	0	none	No fact shows Baidu buying chips, computing, cloud, models or shop space from this lab.
+Baidu	DeepSeek	NEEDS	1	1	2	k3-047,k3-048	Baidu Search, Maps and its assistant ran on DeepSeek (Apr. 2025); its cloud and mobile unit each connected it (Dec. 2026). A product built on it, but public weights and Baidu has ERNIE.
+Baidu	Moonshot	NEEDS	0	0	0	none	No fact shows Baidu buying chips, computing, cloud, models or shop space from this lab.
+Baidu	Alibaba	NEEDS	0	0	0	none	No fact shows Baidu buying chips, computing, cloud, models or shop space from this lab.
+Baidu	MiniMax	NEEDS	0	0	0	none	No fact shows Baidu buying chips, computing, cloud, models or shop space from this lab.
+Baidu	Z.ai	NEEDS	0	0	0	none	No fact shows Baidu buying chips, computing, cloud, models or shop space from this lab.
+Baidu	StepFun	NEEDS	0	0	0	none	No fact shows Baidu buying chips, computing, cloud, models or shop space from this lab.
+Baidu	Tencent	NEEDS	0	0	0	none	No fact shows Baidu buying chips, computing, cloud, models or shop space from this lab.
+Baidu	ByteDance	NEEDS	0	0	0	none	No fact shows Baidu buying chips, computing, cloud, models or shop space from this lab.
+Baidu	Xiaomi	NEEDS	0	0	0	none	No fact shows Baidu buying chips, computing, cloud, models or shop space from this lab.
+OpenAI	Baidu	NEEDS	0	0	0	none	No fact shows this lab relying on Baidu for chips, computing, cloud, models or a shop.
+Anthropic	Baidu	NEEDS	0	0	0	none	No fact shows this lab relying on Baidu for chips, computing, cloud, models or a shop.
+Google	Baidu	NEEDS	0	0	0	none	No fact shows this lab relying on Baidu for chips, computing, cloud, models or a shop.
+SpaceX	Baidu	NEEDS	0	0	0	none	No fact shows this lab relying on Baidu for chips, computing, cloud, models or a shop.
+Meta	Baidu	NEEDS	0	0	0	none	No fact shows this lab relying on Baidu for chips, computing, cloud, models or a shop.
+Microsoft	Baidu	NEEDS	0	0	0	none	No fact shows this lab relying on Baidu for chips, computing, cloud, models or a shop.
+Amazon	Baidu	NEEDS	0	0	0	none	No fact shows this lab relying on Baidu for chips, computing, cloud, models or a shop.
+Nvidia	Baidu	NEEDS	0	0	0	none	No fact shows this lab relying on Baidu for chips, computing, cloud, models or a shop.
+Mistral	Baidu	NEEDS	0	0	0	none	No fact shows this lab relying on Baidu for chips, computing, cloud, models or a shop.
+Cohere	Baidu	NEEDS	0	0	0	none	No fact shows this lab relying on Baidu for chips, computing, cloud, models or a shop.
+Thinking Machines	Baidu	NEEDS	0	0	0	none	No fact shows this lab relying on Baidu for chips, computing, cloud, models or a shop.
+Reflection	Baidu	NEEDS	0	0	0	none	No fact shows this lab relying on Baidu for chips, computing, cloud, models or a shop.
+DeepSeek	Baidu	NEEDS	0	0	0	none	No fact shows this lab relying on Baidu for chips, computing, cloud, models or a shop.
+Moonshot	Baidu	NEEDS	0	0	0	none	No fact shows this lab relying on Baidu for chips, computing, cloud, models or a shop.
+Alibaba	Baidu	NEEDS	0	0	0	none	No fact shows this lab relying on Baidu for chips, computing, cloud, models or a shop.
+MiniMax	Baidu	NEEDS	0	0	0	none	No fact shows this lab relying on Baidu for chips, computing, cloud, models or a shop.
+Z.ai	Baidu	NEEDS	0	0	0	k3-017	No named tie. Z.ai's largest cloud supplier is unnamed and the collector warns against assigning it to Baidu.
+StepFun	Baidu	NEEDS	0	0	0	none	No fact shows this lab relying on Baidu for chips, computing, cloud, models or a shop.
+Tencent	Baidu	NEEDS	0	0	0	none	No fact shows this lab relying on Baidu for chips, computing, cloud, models or a shop.
+ByteDance	Baidu	NEEDS	0	0	0	none	No fact shows this lab relying on Baidu for chips, computing, cloud, models or a shop.
+Xiaomi	Baidu	NEEDS	0	0	0	none	No fact shows this lab relying on Baidu for chips, computing, cloud, models or a shop.
+Baidu	OpenAI	RIVAL	1	2	2	k4-025,k4-052	Baidu's filing names ChatGPT only as the start of the field; both offer assistants and models, and Baidu's international exchange listed OpenAI models. Few shared customers shown.
+Anthropic	Baidu	RIVAL	1	1	2	k4-014,h4-061	Anthropic's filing names no China-based lab and it does not serve Chinese-owned firms. Both make general models, largely for different customers; inferred.
+Baidu	Google	RIVAL	1	2	3	k4-024,k4-053	Baidu's filing names Gemini among the models of a field where it faces intense competition; customers overlap mainly outside mainland China.
+Baidu	SpaceX	RIVAL	0	1	1	k4-015	SpaceX's filings name no China-based AI lab; both make general models, no shared customers shown. Inferred.
+Baidu	Meta	RIVAL	1	1	2	k4-018,k4-043,h6-091	Meta's filing names no China-based lab; both offer open-weight models and Zuckerberg speaks of Chinese rivals in general. Inferred.
+Baidu	Microsoft	RIVAL	1	1	2	k4-016,s0-021	Microsoft's filing names no China-based lab; both sell models and cloud, customers mostly different. Inferred.
+Amazon	Baidu	RIVAL	1	1	2	k4-019,s0-021	Amazon's filing names no China-based lab; both sell models and cloud, customers mostly different. Inferred.
+Baidu	Nvidia	RIVAL	1	2	2	k4-002,s0-021	Nvidia's filing names Baidu as a competitor in AI chips and computing, not in models. Counted as competing in some AI product; 1 if chips are read as a neighbouring market.
+Baidu	Mistral	RIVAL	0	1	2	k4-006,k4-008,h6-091	Mistral compares itself with Chinese open models, Baidu's not among them; Baidu also releases open weights. Inferred.
+Baidu	Cohere	RIVAL	0	1	1	k4-144	No China-based lab named by Cohere. Both sell models, no shared customers shown. Inferred.
+Baidu	Thinking Machines	RIVAL	0	1	2	k4-145,h6-091	An outside reading sets it against Chinese open models, Baidu's not among them; Baidu also releases open weights. Inferred.
+Baidu	Reflection	RIVAL	0	1	2	k4-003,k4-005,h6-091	Reflection sets itself against Chinese open models, Baidu's not among them; Baidu also releases open weights. Inferred.
+Baidu	DeepSeek	RIVAL	2	3	3	k3-055,k3-067,k4-024	Baidu's annual report names DeepSeek among chatbots and models in a field where it says it faces intense competition; assistants offered to the same users in China. Risk factors, not the Competition section, so low 2.
+Baidu	Moonshot	RIVAL	2	3	3	k3-054,k4-024	Kimi is named in the same risk-factor sentence as DeepSeek, followed by intense competition in these fields; both sell models in China. Not the Competition section, so low 2.
+Alibaba	Baidu	RIVAL	3	3	3	k3-050,k3-056	Named in the Competition section of Baidu's annual report with foundation models printed; also a cloud competitor.
+Baidu	MiniMax	RIVAL	2	2	3	k4-020	MiniMax's prospectus says it competes in China with domestic labs and leading internet companies, naming none. Baidu fits the description; inferred from who sells models to whom.
+Baidu	Z.ai	RIVAL	2	3	3	k3-058,k3-059	Z.ai's prospectus ranks LLM vendors in one market, itself second and a company fitting Baidu fifth, and says it competes with such vendors. Baidu is not named outright, so low 2.
+Baidu	StepFun	RIVAL	1	2	3	k3-037,k1-085	No fact names the pair. Inferred: both offer foundation models in China.
+Baidu	Tencent	RIVAL	3	3	3	k3-051	Named in the Competition section of Baidu's annual report with foundation models printed.
+Baidu	ByteDance	RIVAL	3	3	3	k3-052,k3-056	Named in the Competition section of Baidu's annual report with foundation models printed; also a cloud competitor.
+Baidu	Xiaomi	RIVAL	3	3	3	k3-053	Named in the Competition section of Baidu's annual report with foundation models printed.
+Baidu	OpenAI	FEUD	1	2	2	k4-052	Eight OpenAI models taken off Baidu's Token Exchange in Dec. 2026; OpenAI said publicly that the listings broke its terms. A cut-off with a stated breach; low 1 because it is a reseller matter.
+Anthropic	Baidu	FEUD	0	0	2	h4-061	Anthropic's bar covers every company owned from China and names no lab: 0, high 2 as METHOD 1.8 point 6 rules. No accusation of Baidu found.
+Baidu	Google	FEUD	1	2	2	k4-053	Eighteen Gemini models taken off Baidu's Token Exchange in Dec. 2026, a cut-off; no public accusation by Google, so low 1.
+Baidu	SpaceX	FEUD	0	0	0	none	No suit, accusation, cut-off or criticism between the two in the facts.
+Baidu	Meta	FEUD	0	0	0	none	No suit, accusation, cut-off or criticism between the two in the facts.
+Baidu	Microsoft	FEUD	0	0	0	none	No suit, accusation, cut-off or criticism between the two in the facts.
+Amazon	Baidu	FEUD	0	0	0	none	No suit, accusation, cut-off or criticism between the two in the facts.
+Baidu	Nvidia	FEUD	0	0	0	none	No suit, accusation, cut-off or criticism between the two in the facts.
+Baidu	Mistral	FEUD	0	0	0	none	No suit, accusation, cut-off or criticism between the two in the facts.
+Baidu	Cohere	FEUD	0	0	0	none	No suit, accusation, cut-off or criticism between the two in the facts.
+Baidu	Thinking Machines	FEUD	0	0	0	none	No suit, accusation, cut-off or criticism between the two in the facts.
+Baidu	Reflection	FEUD	0	0	0	none	No suit, accusation, cut-off or criticism between the two in the facts.
+Baidu	DeepSeek	FEUD	1	1	1	k3-083,k3-048	Baidu's chief executive said on stage (Apr. 2025) that DeepSeek makes things up fairly often and is slow and expensive. Criticism by a chief executive; Baidu kept using it.
+Baidu	Moonshot	FEUD	0	0	0	none	No suit, accusation, cut-off or criticism between the two in the facts.
+Alibaba	Baidu	FEUD	0	0	0	none	No suit, accusation, cut-off or criticism between the two in the facts.
+Baidu	MiniMax	FEUD	0	0	0	none	No suit, accusation, cut-off or criticism between the two in the facts.
+Baidu	Z.ai	FEUD	0	0	0	none	No suit, accusation, cut-off or criticism between the two in the facts.
+Baidu	StepFun	FEUD	0	0	0	none	No suit, accusation, cut-off or criticism between the two in the facts.
+Baidu	Tencent	FEUD	0	1	2	k3-080,k3-079	WeChat blocked sharing links of Baidu's assistant (Feb. 2026) under a general rule first applied to Tencent's own app. A limited block: 2 if any cut-off counts, 0 if neutral enforcement does not. Same score as Alibaba and Tencent.
+Baidu	ByteDance	FEUD	0	0	0	none	No suit, accusation, cut-off or criticism between the two in the facts.
+Baidu	Xiaomi	FEUD	0	0	0	none	No suit, accusation, cut-off or criticism between the two in the facts.
+OpenAI	Nvidia	NEEDS	2	3	3	h1-029,h1-030,h1-024	Own statement: its training fleet and most of its inference run on Nvidia; 5 GW Nvidia against 2 GW Trainium. Low 2 because Trainium capacity is committed for its own workloads.
+Anthropic	Nvidia	NEEDS	1	2	2	s0-013	Own filing names Nvidia GPUs as one of four chip families it uses, so other makers' chips are in use; share not printed.
+Google	Nvidia	NEEDS	1	1	2	h2-080,h2-079	Buys Nvidia systems to offer in its cloud, size unknown; it has its own TPUs and no fact shows its own models trained on Nvidia.
+SpaceX	Nvidia	NEEDS	2	3	3	h2-037,h2-036,h2-039	Musk is reported saying its AI computing is built exclusively on Nvidia; $51.3 billion of GPU equipment leased. Low 2: the filing does not name the maker.
+Meta	Nvidia	NEEDS	2	2	3	h3-072,h3-076,h2-067	Millions of Nvidia GPUs for its AI roadmap, beside an agreement for 6 GW of AMD and talks on Google TPUs. High 3: the alternatives are announced rather than shown in use.
+Microsoft	Nvidia	NEEDS	2	2	3	s1-008,s1-009	Own report: MAI-Thinking-1 developed on Nvidia H100, GB200 and GB300; the same model also runs on its own MAIA-200. High 3: training itself was all on Nvidia.
+Amazon	Nvidia	NEEDS	1	2	2	h3-033,h3-034,h3-035	Adding over a million Nvidia GPUs to its cloud, not slight, with its own chips as an alternative. Low 1: no fact shows its own models trained on Nvidia.
+Mistral	Nvidia	NEEDS	3	3	3	s0-042	Own report: its largest own model trained from scratch on 3,800 Nvidia chips; no other maker named.
+Cohere	Nvidia	NEEDS	2	3	3	s1-007	Own report: all its models trained on its Nvidia H100 cluster; no other maker named. Low 2: April 2025.
+Thinking Machines	Nvidia	NEEDS	2	3	3	s0-028	Committed to at least 1 GW of Nvidia systems, all of its known computing. Low 2: a commitment, no training report.
+Reflection	Nvidia	NEEDS	0	0	1	s0-025,s0-039	No fact states what chips it trains on. Nvidia is an investor and coalition partner, which is not a supply fact, so 0; high 1.
+DeepSeek	Nvidia	NEEDS	2	2	2	h4-033,s1-004,k2-045	Own statements: older flagship on Nvidia H800, newest trained on Nvidia and Huawei Ascend together. Another maker shown in use.
+Moonshot	Nvidia	NEEDS	2	3	3	s1-001,k2-046,h4-031	Own report: Kimi K2 trained on Nvidia H800, no other maker named; outside reading and the reported 20,000 rented chips agree for later models. Low 2: no own report for the newest.
+Alibaba	Nvidia	NEEDS	1	2	2	h4-035,k2-050,k2-029	Reported spending on Nvidia above $4.2 billion a year, with its own T-Head chips beside it; outside reading of its models as Nvidia-trained. Low 1: no own report.
+MiniMax	Nvidia	NEEDS	2	3	3	s1-003,k2-042	Own report: trained on 1,500 to 2,500 Nvidia H800; reported to use thousands of Blackwell chips remotely. Low 2: old model, and staff told to move to Huawei and Alibaba chips.
+Z.ai	Nvidia	NEEDS	1	1	2	k2-049,k2-044,h4-037	Only an outside reading has its newest models as Nvidia-trained; by its own word its image model was trained wholly on Huawei chips.
+StepFun	Nvidia	NEEDS	2	3	3	s1-002,k2-047	Own report: Step 3.5 Flash trained on 4,096 Nvidia H800, no other maker named; outside reading agrees. Low 2: no own report for Step 5.
+Tencent	Nvidia	NEEDS	1	2	2	h4-034,k2-051,k2-032	Reported plan of $4.2 billion of Nvidia chips for 2027, being cut by up to half, with Huawei as a large second supplier; outside reading as Nvidia-trained. Low 1: no own report.
+ByteDance	Nvidia	NEEDS	1	2	2	h4-036,k2-036,k2-037,k2-026	Reported access to 36,000 Nvidia B200 and large orders, beside its own, Huawei and Cambricon chips. Low 1: no own report.
+Xiaomi	Nvidia	NEEDS	1	1	1	k2-048	Only an outside reading of its weights as Nvidia-trained.
+ByteDance	Moonshot	FEUD	0	0	2	k3-076,k3-044,k3-070	Moonshot declined, under ByteDance's own opt-out protocol, to let its phone agent operate Kimi. Nothing Moonshot had granted was cut off, no accusation, and ByteDance sells Kimi. High 2 if a refusal counts as a cut-off.
+ByteDance	DeepSeek	FEUD	0	0	2	k3-077,k3-042	DeepSeek declined, under ByteDance's own opt-out protocol, to let its phone agent operate its app. No access it had granted was cut off, no accusation, and ByteDance sells DeepSeek. High 2 if a refusal counts as a cut-off.
+Alibaba	Tencent	FEUD	0	1	2	k3-079,k3-029	WeChat blocked the red-envelope codes of Qwen (Feb. 2026) after blocking Tencent's own app on the same rule; Tencent now sells Qwen4-Max. A limited block: 2 if any cut-off counts, 0 if neutral enforcement does not.
+ByteDance	Tencent	FEUD	1	2	2	k3-071,k3-072,k3-073,k3-078	WeChat forced offline users of ByteDance's phone agent (Dec. 2025), a cut-off in fact, and Tencent's chief publicly called such methods unsafe and irresponsible. Low 1: Tencent called it routine security. The older antitrust suit is from before the window.
+Alibaba	ByteDance	FEUD	1	2	2	k3-075,k3-074,k3-078	Alibaba shopping apps limited logins on ByteDance's agent phone, a cut-off, eased in Dec. 2025; 23 Alibaba apps refused the agent in Oct. 2026. Low 1: a truce, no accusation, and the agent is offline.
+Alibaba	DeepSeek	FEUD	0	0	2	k3-081,k3-035,k3-009	Alibaba dropped DeepSeek V4 Pro from its office agent in Aug. 2026 without a reason and took DeepSeek back in Nov. A shop's withdrawal, not DeepSeek or Alibaba losing access; failed investment talks are no feud. High 2 if delisting counts as a cut-off.
+Moonshot	Amazon	NEEDS	1	1	2	k2-081,s1-010,k4-089	Bedrock is a shop for Kimi, with a revenue share reported in place; size not printed. Other shops exist.
+StepFun	Tencent	NEEDS	1	2	3	k3-021,k3-030,k3-094	Announced: Tencent Cloud will supply the computing StepFun needs to train, tune and run models; the only supplier named. Size and other suppliers not printed, and the deal is tied to a car project, so between 1 and 3.
+Z.ai	Amazon	NEEDS	1	1	2	k2-085,k2-086,k4-090	Bedrock is a shop for GLM with a revenue share; rate and sum not disclosed. High 2: Z.ai's booked revenue is small.

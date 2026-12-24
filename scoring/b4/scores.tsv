@@ -1,0 +1,577 @@
+tester	target	var	lo	base	hi	facts	reason
+DeepSeek	Moonshot	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+DeepSeek	Alibaba	NEEDS	0	1	1	k3-035	Alibaba's office agent carries its model; no terms known
+DeepSeek	MiniMax	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+DeepSeek	Z.ai	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+DeepSeek	StepFun	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+DeepSeek	Tencent	NEEDS	1	1	2	k3-025,k3-046	Tencent's WorkBuddy carries its model and is reported as the largest single user
+DeepSeek	ByteDance	NEEDS	1	1	2	k3-040,k3-042,k3-046	ByteDance resells its model and was long its largest single user
+DeepSeek	Xiaomi	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+DeepSeek	OpenAI	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+DeepSeek	Anthropic	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+DeepSeek	Google	NEEDS	0	1	1	k2-094	Google sells its open model as a managed service; no payment shown
+DeepSeek	SpaceX	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+DeepSeek	Meta	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+DeepSeek	Microsoft	NEEDS	0	1	1	k2-090,k4-087	Microsoft sells its open models; no payment to it shown
+DeepSeek	Amazon	NEEDS	0	1	1	k2-083,k4-091	Bedrock sells its older open models; no payment to it shown
+DeepSeek	Nvidia	NEEDS	2	3	3	h4-033,k2-045	Own statement names Nvidia GPUs as training hardware, jointly with Huawei Ascend; size and route not disclosed
+DeepSeek	Mistral	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+DeepSeek	Cohere	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+DeepSeek	Thinking Machines	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+DeepSeek	Reflection	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Moonshot	DeepSeek	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Moonshot	Alibaba	NEEDS	2	3	3	h4-031,k3-019,k3-020	About 20,000 Nvidia chips from Alibaba are its only known live computing contract; also a shop for its models
+Moonshot	MiniMax	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Moonshot	Z.ai	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Moonshot	StepFun	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Moonshot	Tencent	NEEDS	1	1	2	k3-028,k3-046	Tencent's WorkBuddy carries its model and is reported as the largest single user
+Moonshot	ByteDance	NEEDS	1	1	2	k3-038,k3-044,k3-046	ByteDance resells its model and was long its largest single user
+Moonshot	Xiaomi	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Moonshot	OpenAI	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Moonshot	Anthropic	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Moonshot	Google	NEEDS	0	0	1	k2-089	Revenue share asked for; not in Google's managed list
+Moonshot	SpaceX	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Moonshot	Meta	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Moonshot	Microsoft	NEEDS	0	1	1	k2-087,k2-092	In Microsoft's shop through a partner; revenue share asked, not agreed
+Moonshot	Amazon	NEEDS	1	1	1	k2-081,k4-089	Amazon's Bedrock is a shop selling its models; terms not found
+Moonshot	Nvidia	NEEDS	1	2	3	h4-031,k2-040,k2-041,k2-046	All known computing is Nvidia chips (about 20,000) but rented from others; no direct contract or price known
+Moonshot	Mistral	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Moonshot	Cohere	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Moonshot	Thinking Machines	NEEDS	0	1	1	k2-070	Its open model is sold for fine-tuning in the Tinker shop; no payment shown
+Moonshot	Reflection	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Alibaba	DeepSeek	NEEDS	0	1	1	k3-035	One of several outside models in its office agent; own Qwen first
+Alibaba	Moonshot	NEEDS	0	1	1	k3-033,k3-020	One of several outside models in its office agent and cloud; own Qwen first
+Alibaba	MiniMax	NEEDS	0	1	1	k3-036,h4-029	Small purchases of model access; own Qwen first
+Alibaba	Z.ai	NEEDS	0	1	1	k3-034	One of several outside models in its office agent; own Qwen first
+Alibaba	StepFun	NEEDS	0	1	1	k3-037	One of several outside models in its office agent; own Qwen first
+Alibaba	Tencent	NEEDS	0	1	1	k3-029	Tencent's WorkBuddy carries Qwen4-Max; terms not disclosed
+Alibaba	ByteDance	NEEDS	0	1	1	k3-041,k3-024,k3-023	Doubao Work carries Qwen models; a 2025 GPU order was reported and denied
+Alibaba	Xiaomi	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Alibaba	OpenAI	NEEDS	0	1	1	k2-057,k4-051	Small staff use of GPT; access suspended for users affiliated with it
+Alibaba	Anthropic	NEEDS	0	0	1	k2-056,h5-167,k4-072	Small staff use of Claude, ended July 10, 2026
+Alibaba	Google	NEEDS	0	1	1	k2-058,k4-051,k4-055	Small staff use and Singapore access to Gemini; not known whether it goes on
+Alibaba	SpaceX	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Alibaba	Meta	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Alibaba	Microsoft	NEEDS	0	1	1	k2-091	Microsoft's shop offers an open Qwen for fine-tuning; no payment shown
+Alibaba	Amazon	NEEDS	0	1	1	k2-082,k4-093	Bedrock sells its older open models; no payment to it shown
+Alibaba	Nvidia	NEEDS	2	2	3	h4-035,k2-029,k2-031,k2-050	Planned Nvidia spending above Tencent's $4.2bn; own and domestic chips as alternatives; share of its computing unknown
+Alibaba	Mistral	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Alibaba	Cohere	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Alibaba	Thinking Machines	NEEDS	0	1	1	k2-071	Its open model is sold for fine-tuning in the Tinker shop; no payment shown
+Alibaba	Reflection	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+MiniMax	DeepSeek	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+MiniMax	Moonshot	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+MiniMax	Alibaba	NEEDS	2	3	3	h4-026,h4-027,h4-028,k3-015	Own filings name Alibaba Cloud as securing its core operations and as largest supplier (23.9% of purchases); alternatives exist
+MiniMax	Z.ai	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+MiniMax	StepFun	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+MiniMax	Tencent	NEEDS	0	1	1	k3-026	Tencent's WorkBuddy carries its model; no terms known
+MiniMax	ByteDance	NEEDS	0	0	1	k3-045	ByteDance's cloud sold its M3 but began to remove it in October 2026
+MiniMax	Xiaomi	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+MiniMax	OpenAI	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+MiniMax	Anthropic	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+MiniMax	Google	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+MiniMax	SpaceX	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+MiniMax	Meta	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+MiniMax	Microsoft	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+MiniMax	Amazon	NEEDS	0	1	1	k2-084,k4-092	Bedrock sells its older open models; no payment to it shown
+MiniMax	Nvidia	NEEDS	1	1	3	k2-042	Rents thousands of Nvidia chips in Australia; size not priced; moving to Huawei and Alibaba chips
+MiniMax	Mistral	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+MiniMax	Cohere	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+MiniMax	Thinking Machines	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+MiniMax	Reflection	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Z.ai	DeepSeek	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Z.ai	Moonshot	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Z.ai	Alibaba	NEEDS	1	1	2	k3-018,h4-037,k3-017,k3-034	Uses Alibaba Cloud, no amount; largest supplier unnamed; Alibaba also carries its models
+Z.ai	MiniMax	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Z.ai	StepFun	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Z.ai	Tencent	NEEDS	1	1	2	k3-027,k3-046	Tencent's WorkBuddy carries its model and is reported as the largest single user
+Z.ai	ByteDance	NEEDS	1	1	2	k3-039,k3-043,k3-046	ByteDance resells its model and was long its largest single user
+Z.ai	Xiaomi	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Z.ai	OpenAI	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Z.ai	Anthropic	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Z.ai	Google	NEEDS	0	1	1	k2-095	Google sells its open model as a managed service; no payment shown
+Z.ai	SpaceX	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Z.ai	Meta	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Z.ai	Microsoft	NEEDS	0	1	1	k2-093	In Microsoft's shop through a partner; no payment shown
+Z.ai	Amazon	NEEDS	1	1	1	k2-085,k2-086,k4-090	Bedrock sells its models with a revenue share; size not disclosed
+Z.ai	Nvidia	NEEDS	1	1	2	h4-037,k2-044,k2-049	Newest models read as trained on older Nvidia chips; Huawei in use; size unknown
+Z.ai	Mistral	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Z.ai	Cohere	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Z.ai	Thinking Machines	NEEDS	0	1	1	k2-072	Its open model is sold for fine-tuning in the Tinker shop; no payment shown
+Z.ai	Reflection	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+StepFun	DeepSeek	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+StepFun	Moonshot	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+StepFun	Alibaba	NEEDS	0	1	1	k3-037	Alibaba's office agent carries its model; no terms known
+StepFun	MiniMax	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+StepFun	Z.ai	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+StepFun	Tencent	NEEDS	1	2	3	k3-021,k3-094,k3-030	Tencent Cloud announced as provider of its training and running capacity; size not printed, other suppliers not named
+StepFun	ByteDance	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+StepFun	Xiaomi	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+StepFun	OpenAI	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+StepFun	Anthropic	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+StepFun	Google	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+StepFun	SpaceX	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+StepFun	Meta	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+StepFun	Microsoft	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+StepFun	Amazon	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+StepFun	Nvidia	NEEDS	1	1	2	k2-047	Newest model reads as trained on older Nvidia chips; size unknown
+StepFun	Mistral	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+StepFun	Cohere	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+StepFun	Thinking Machines	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+StepFun	Reflection	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Tencent	DeepSeek	NEEDS	1	1	2	k3-025,k3-031	DeepSeek built into Tencent products since 2025; own Hy4 and others beside it
+Tencent	Moonshot	NEEDS	0	1	1	k3-028	One of several outside models in WorkBuddy; own Hy4 beside it
+Tencent	Alibaba	NEEDS	0	1	1	k3-029	Qwen4-Max is a built-in model of WorkBuddy; own Hy4 and others beside it
+Tencent	MiniMax	NEEDS	0	1	1	k3-026	One of several outside models in WorkBuddy; own Hy4 beside it
+Tencent	Z.ai	NEEDS	0	1	1	k3-027	One of several outside models in WorkBuddy; own Hy4 beside it
+Tencent	StepFun	NEEDS	0	1	1	k3-030	One of several outside models in WorkBuddy; two-week free offer
+Tencent	ByteDance	NEEDS	0	0	1	k3-022,k3-023	GPU rental reported for one quarter of 2025 and denied; no later sign
+Tencent	Xiaomi	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Tencent	OpenAI	NEEDS	0	1	1	k4-051,k2-055	OpenAI reported selling access to its Singapore unit; size unknown, own models in use
+Tencent	Anthropic	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Tencent	Google	NEEDS	0	1	1	k4-051	Google reported selling access to its Singapore unit; size unknown, own models in use
+Tencent	SpaceX	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Tencent	Meta	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Tencent	Microsoft	NEEDS	1	1	2	k2-055	Significant buyer of AI models through Azure; size not printed
+Tencent	Amazon	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Tencent	Nvidia	NEEDS	2	2	3	h4-034,k2-032,k2-034,k2-051	$4.2bn planned for 2027, being cut; Huawei is an alternative; share of its computing unknown
+Tencent	Mistral	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Tencent	Cohere	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Tencent	Thinking Machines	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Tencent	Reflection	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+ByteDance	DeepSeek	NEEDS	1	1	2	k3-040,k3-042,k3-046	In Doubao Work, its cloud and TRAE; long the largest single user; own Doubao beside it
+ByteDance	Moonshot	NEEDS	1	1	2	k3-038,k3-044,k3-046	In Doubao Work, its cloud and TRAE; long the largest single user; own Doubao beside it
+ByteDance	Alibaba	NEEDS	0	1	1	k3-041	Qwen models are among several in Doubao Work; own Doubao beside them
+ByteDance	MiniMax	NEEDS	0	0	1	k3-045	Sold M3 on its coding plan, being withdrawn
+ByteDance	Z.ai	NEEDS	1	1	2	k3-039,k3-043,k3-046	In Doubao Work, its cloud and TRAE; long the largest single user; own Doubao beside it
+ByteDance	StepFun	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+ByteDance	Tencent	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+ByteDance	Xiaomi	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+ByteDance	OpenAI	NEEDS	1	1	2	k2-054	Much of its $1bn a year on Azure goes to OpenAI models; share not printed; own Doubao as alternative
+ByteDance	Anthropic	NEEDS	0	0	1	k4-073	Staff use of Claude restricted; no purchase shown
+ByteDance	Google	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+ByteDance	SpaceX	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+ByteDance	Meta	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+ByteDance	Microsoft	NEEDS	2	2	2	k2-052,k2-053,h1-079,k4-088	More than $1bn a year of Microsoft AI and cloud services, with alternatives in use
+ByteDance	Amazon	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+ByteDance	Nvidia	NEEDS	2	2	3	h4-036,k2-026,k2-028,k2-036,k2-037	Orders and rented Nvidia clusters above $1bn; own chips, Huawei and Cambricon as alternatives; share unknown
+ByteDance	Mistral	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+ByteDance	Cohere	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+ByteDance	Thinking Machines	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+ByteDance	Reflection	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Xiaomi	DeepSeek	NEEDS	0	0	1	k3-049	Phone assistant ran DeepSeek R1 in February 2025; own model since; current use not established
+Xiaomi	Moonshot	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Xiaomi	Alibaba	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Xiaomi	MiniMax	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Xiaomi	Z.ai	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Xiaomi	StepFun	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Xiaomi	Tencent	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Xiaomi	ByteDance	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Xiaomi	OpenAI	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Xiaomi	Anthropic	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Xiaomi	Google	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Xiaomi	SpaceX	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Xiaomi	Meta	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Xiaomi	Microsoft	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Xiaomi	Amazon	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Xiaomi	Nvidia	NEEDS	1	1	2	k2-048	Newest model reads as trained on older Nvidia chips; size unknown
+Xiaomi	Mistral	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Xiaomi	Cohere	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Xiaomi	Thinking Machines	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Xiaomi	Reflection	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+OpenAI	DeepSeek	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+OpenAI	Moonshot	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+OpenAI	Alibaba	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+OpenAI	MiniMax	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+OpenAI	Z.ai	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+OpenAI	StepFun	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+OpenAI	Tencent	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+OpenAI	ByteDance	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+OpenAI	Xiaomi	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Anthropic	DeepSeek	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Anthropic	Moonshot	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Anthropic	Alibaba	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Anthropic	MiniMax	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Anthropic	Z.ai	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Anthropic	StepFun	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Anthropic	Tencent	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Anthropic	ByteDance	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Anthropic	Xiaomi	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Google	DeepSeek	NEEDS	0	0	1	k2-094	Lists open DeepSeek among many models
+Google	Moonshot	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Google	Alibaba	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Google	MiniMax	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Google	Z.ai	NEEDS	0	0	1	k2-095	Lists open GLM among many models
+Google	StepFun	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Google	Tencent	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Google	ByteDance	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Google	Xiaomi	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+SpaceX	DeepSeek	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+SpaceX	Moonshot	NEEDS	1	2	3	k2-066,k2-067,k4-094	Cursor states its Composer is built on Kimi K2.5; successor trained from scratch, so ending; no payment
+SpaceX	Alibaba	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+SpaceX	MiniMax	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+SpaceX	Z.ai	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+SpaceX	StepFun	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+SpaceX	Tencent	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+SpaceX	ByteDance	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+SpaceX	Xiaomi	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Meta	DeepSeek	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Meta	Moonshot	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Meta	Alibaba	NEEDS	0	1	1	k2-073	Training data drew on open Qwen among others; no payment
+Meta	MiniMax	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Meta	Z.ai	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Meta	StepFun	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Meta	Tencent	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Meta	ByteDance	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Meta	Xiaomi	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Microsoft	DeepSeek	NEEDS	0	1	1	k2-090,k4-087	Sells DeepSeek itself and tests V4 for its Copilot Cowork product
+Microsoft	Moonshot	NEEDS	0	0	1	k2-092,k2-087	Kimi listed through a partner
+Microsoft	Alibaba	NEEDS	0	0	1	k2-091	Lists an open Qwen among many models
+Microsoft	MiniMax	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Microsoft	Z.ai	NEEDS	0	0	1	k2-093	GLM listed through a partner
+Microsoft	StepFun	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Microsoft	Tencent	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Microsoft	ByteDance	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Microsoft	Xiaomi	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Amazon	DeepSeek	NEEDS	0	0	1	k2-083,k4-091	Lists open DeepSeek among many models
+Amazon	Moonshot	NEEDS	0	0	1	k2-081,k2-088,k4-089	Lists Kimi among many models
+Amazon	Alibaba	NEEDS	0	0	1	k2-082,k4-093	Lists open Qwen among many models
+Amazon	MiniMax	NEEDS	0	0	1	k2-084,k4-092	Lists open MiniMax among many models
+Amazon	Z.ai	NEEDS	0	1	1	k2-085,k2-086,k4-090	Sells GLM among many models, with a revenue share
+Amazon	StepFun	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Amazon	Tencent	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Amazon	ByteDance	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Amazon	Xiaomi	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Nvidia	DeepSeek	NEEDS	0	0	1	k4-077	It tells investors that limits on DeepSeek would hurt sales; nothing bought or built on
+Nvidia	Moonshot	NEEDS	0	1	1	k2-077,k4-079	Kimi in its model shop; it tells investors that limits on Kimi would hurt sales
+Nvidia	Alibaba	NEEDS	1	1	1	k2-074,k4-078	Qwen wrote parts of the training data of its Nemotron model; no payment
+Nvidia	MiniMax	NEEDS	1	1	1	k2-075	MiniMax model used as teacher for its Nemotron model; no payment
+Nvidia	Z.ai	NEEDS	1	1	1	k2-076	GLM used as teacher for its Nemotron model; no payment
+Nvidia	StepFun	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Nvidia	Tencent	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Nvidia	ByteDance	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Nvidia	Xiaomi	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Mistral	DeepSeek	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Mistral	Moonshot	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Mistral	Alibaba	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Mistral	MiniMax	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Mistral	Z.ai	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Mistral	StepFun	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Mistral	Tencent	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Mistral	ByteDance	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Mistral	Xiaomi	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Cohere	DeepSeek	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Cohere	Moonshot	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Cohere	Alibaba	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Cohere	MiniMax	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Cohere	Z.ai	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Cohere	StepFun	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Cohere	Tencent	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Cohere	ByteDance	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Cohere	Xiaomi	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Thinking Machines	DeepSeek	NEEDS	0	0	1	k2-069	Follows a published design only; no weights or purchase
+Thinking Machines	Moonshot	NEEDS	1	1	2	k2-068,k2-070,k4-095	Kimi data bootstrapped its post-training, a small part; also sells Kimi for fine-tuning
+Thinking Machines	Alibaba	NEEDS	0	1	1	k2-071	Sells an open Qwen for fine-tuning among others
+Thinking Machines	MiniMax	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Thinking Machines	Z.ai	NEEDS	0	1	1	k2-072	Sells an open GLM for fine-tuning among others
+Thinking Machines	StepFun	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Thinking Machines	Tencent	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Thinking Machines	ByteDance	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Thinking Machines	Xiaomi	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Reflection	DeepSeek	NEEDS	0	0	1	k2-078	Follows a published design only
+Reflection	Moonshot	NEEDS	0	1	1	k2-079	Kimi sits on the jury grading its safety tests; small dependence
+Reflection	Alibaba	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Reflection	MiniMax	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Reflection	Z.ai	NEEDS	0	1	1	k2-080	GLM sits on the jury grading its safety tests; small dependence
+Reflection	StepFun	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Reflection	Tencent	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Reflection	ByteDance	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Reflection	Xiaomi	NEEDS	0	0	0	none	No supply, purchase or use of its models found
+Alibaba	Amazon	RIVAL	1	2	2	k2-082	Both run AI clouds; Amazon offers Qwen
+Alibaba	Anthropic	RIVAL	2	2	3	k4-038	Head-to-head scores; shared customers not shown and Anthropic bars China-owned firms
+Alibaba	ByteDance	RIVAL	3	3	3	k3-066,k3-050	Rival office agents and assistants for the same customers
+Alibaba	Cohere	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+Alibaba	DeepSeek	RIVAL	3	3	3	k3-068,k3-060	Rival assistants with the same users; named side by side in the MiniMax prospectus
+Alibaba	Google	RIVAL	2	2	3	k4-039	Head-to-head scores; shared customers not shown
+Alibaba	Meta	RIVAL	2	2	3	k4-046	Meta compares its open model with Qwen
+Alibaba	Microsoft	RIVAL	1	2	2	k2-091	Both run AI clouds; Microsoft offers Qwen
+Alibaba	MiniMax	RIVAL	2	3	3	k3-060,k3-036	MiniMax's filing lists both as makers of competing open models
+Alibaba	Mistral	RIVAL	2	2	3	k4-007	Mistral publishes head-to-heads of open models
+Alibaba	Moonshot	RIVAL	3	3	3	h4-032,k3-033	Reported as competitors; both sell top models in the same shops
+Alibaba	Nvidia	RIVAL	2	2	2	k4-001	Nvidia's filing names it a competitor in chips and AI computing, not in models
+Alibaba	OpenAI	RIVAL	2	2	3	k4-037	Head-to-head scores; both sell top models, but shared customers not shown and OpenAI does not sell in China
+Alibaba	Reflection	RIVAL	2	2	3	k4-004	Reflection measures its open model against Qwen
+Alibaba	SpaceX	RIVAL	1	2	3	none	No fact on this pair; both sell or release general models
+Alibaba	StepFun	RIVAL	2	3	3	k3-037	Both sold to the same customers in Alibaba's office agent
+Alibaba	Tencent	RIVAL	3	3	3	k3-065,k3-069,k3-050	Rival office agents and models for the same customers
+Alibaba	Thinking Machines	RIVAL	1	2	2	k4-145,k2-071	Outside reading of its model as an answer to Qwen; also sells Qwen
+Alibaba	Xiaomi	RIVAL	2	2	3	k3-050	Baidu's filing lists both as offering foundation models; Xiaomi's model is lower ranked
+Alibaba	Z.ai	RIVAL	2	3	3	k3-057,k3-034	Prospectus ranks an unnamed firm that fits Alibaba next to Z.ai; both sold in the same product
+Amazon	ByteDance	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+Amazon	DeepSeek	RIVAL	1	2	2	k2-083	Amazon sells the model in its AI shop beside its own offer
+Amazon	MiniMax	RIVAL	1	2	2	k2-084	Amazon sells the model in its AI shop beside its own offer
+Amazon	Moonshot	RIVAL	1	2	2	k2-081	Amazon sells the model in its AI shop beside its own offer
+Amazon	StepFun	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+Amazon	Tencent	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+Amazon	Xiaomi	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+Amazon	Z.ai	RIVAL	1	2	2	k2-085	Amazon sells the model in its AI shop beside its own offer
+Anthropic	ByteDance	RIVAL	1	2	2	none	No fact on this pair; both sell or release general models; its market is mainly China
+Anthropic	DeepSeek	RIVAL	2	3	3	k4-027,k4-014	Head-to-head scores; Anthropic's filing counts international open-weight models as competition, unnamed
+Anthropic	MiniMax	RIVAL	2	3	3	k4-034,k4-014	Head-to-head scores; Anthropic's filing counts international open-weight models as competition, unnamed
+Anthropic	Moonshot	RIVAL	2	3	3	k4-031,k4-032,k4-014	Head-to-head scores; Anthropic's filing counts international open-weight models as competition, unnamed
+Anthropic	StepFun	RIVAL	1	2	2	none	No fact on this pair; both sell or release general models; its market is mainly China
+Anthropic	Tencent	RIVAL	1	2	2	none	No fact on this pair; both sell or release general models; its market is mainly China
+Anthropic	Xiaomi	RIVAL	1	2	2	k4-036	Only a benchmark comparison; Xiaomi's model is lower ranked
+Anthropic	Z.ai	RIVAL	2	2	3	k4-014	Filing counts international open-weight models as competition, unnamed; Z.ai itself not named
+ByteDance	Cohere	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+ByteDance	DeepSeek	RIVAL	3	3	3	k3-067	Rival assistants with the same users
+ByteDance	Google	RIVAL	1	2	2	none	No fact on this pair; both sell or release general models; its market is mainly China
+ByteDance	Meta	RIVAL	1	2	2	none	No fact on this pair; both sell or release general models; its market is mainly China
+ByteDance	Microsoft	RIVAL	1	1	2	k2-052	Mainly customer and supplier; both sell AI services
+ByteDance	MiniMax	RIVAL	2	3	3	k3-062,k3-045	Prospectus ranks them first and second in video models; both have sold on ByteDance's coding plan
+ByteDance	Mistral	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models; its market is mainly China
+ByteDance	Moonshot	RIVAL	2	3	3	k3-070,k3-038	ByteDance treats Kimi as a rival; both sold in the same products
+ByteDance	Nvidia	RIVAL	1	1	2	h4-036	ByteDance makes chips for itself; mainly a customer
+ByteDance	OpenAI	RIVAL	1	2	2	k2-054	No fact of direct rivalry; both sell models and assistants, OpenAI not in China
+ByteDance	Reflection	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+ByteDance	SpaceX	RIVAL	1	2	2	none	No fact on this pair; both sell or release general models; its market is mainly China
+ByteDance	StepFun	RIVAL	2	2	3	k3-030,k3-064	Both sell general models and agents in China; no fact compares them directly
+ByteDance	Tencent	RIVAL	3	3	3	k3-064,k3-050	Rival office agents and models for the same customers
+ByteDance	Thinking Machines	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+ByteDance	Xiaomi	RIVAL	2	2	3	k3-052,k3-053	Baidu's filing lists both as offering foundation models; Xiaomi's model is lower ranked
+ByteDance	Z.ai	RIVAL	2	3	3	k3-039,k3-043	GLM and Doubao sold to the same customers in ByteDance's products
+Cohere	DeepSeek	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+Cohere	MiniMax	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+Cohere	Moonshot	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+Cohere	StepFun	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+Cohere	Tencent	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+Cohere	Xiaomi	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+Cohere	Z.ai	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+DeepSeek	Google	RIVAL	2	3	3	k2-094	Google sells DeepSeek beside its own models to the same customers
+DeepSeek	Meta	RIVAL	1	2	3	k4-043	Zuckerberg spoke of competing with Chinese open models; DeepSeek not in the quoted words
+DeepSeek	Microsoft	RIVAL	1	2	2	k2-090	Microsoft sells the model in its AI shop
+DeepSeek	MiniMax	RIVAL	2	3	3	k4-029,k3-061	MiniMax's filing lists both as makers of competing open models
+DeepSeek	Mistral	RIVAL	2	2	3	k4-006,k4-011	Mistral publishes head-to-heads of open models
+DeepSeek	Moonshot	RIVAL	2	3	3	k4-028,k3-038	Both sell top open models in the same shops; DeepSeek measures itself against Kimi
+DeepSeek	Nvidia	RIVAL	1	1	2	k4-001,k4-077	Named in Nvidia's filing only as a maker of models its customers run; Nvidia also releases open models
+DeepSeek	OpenAI	RIVAL	2	3	3	k4-026,k2-054,k2-090	Head-to-head scores; both sold to Azure's customers
+DeepSeek	Reflection	RIVAL	2	2	3	k4-005	Its open model is presented as competing with DeepSeek's
+DeepSeek	SpaceX	RIVAL	1	2	3	none	No fact on this pair; both sell or release general models
+DeepSeek	StepFun	RIVAL	2	3	3	k3-035,k3-037	Both sell top models in the same shop
+DeepSeek	Tencent	RIVAL	2	3	3	k3-025	Tencent sells Hy4 beside DeepSeek to the same customers
+DeepSeek	Thinking Machines	RIVAL	1	2	2	k1-053	It compares its open model with DeepSeek's on safety
+DeepSeek	Xiaomi	RIVAL	1	2	3	k3-049,h6-044	No direct fact of rivalry; both release general open models; Xiaomi's is lower ranked
+DeepSeek	Z.ai	RIVAL	2	3	3	k3-025,k3-027,k3-038	Both sell top open models in the same shops
+Google	MiniMax	RIVAL	1	2	3	k1-038	Both sell general models; only an old comparison table
+Google	Moonshot	RIVAL	2	2	3	k2-089	Both sell top general models; Kimi sought sale on Google Cloud; no direct comparison
+Google	StepFun	RIVAL	1	2	2	none	No fact on this pair; both sell or release general models; its market is mainly China
+Google	Tencent	RIVAL	1	2	2	none	No fact on this pair; both sell or release general models; its market is mainly China
+Google	Xiaomi	RIVAL	1	2	2	none	No fact on this pair; both sell or release general models; its market is mainly China
+Google	Z.ai	RIVAL	2	3	3	k2-095,k1-030	Google sells GLM beside its own models to the same customers
+Meta	MiniMax	RIVAL	1	2	2	none	No fact on this pair; both sell or release general models
+Meta	Moonshot	RIVAL	2	2	3	k4-045	Meta compares its open model with Kimi
+Meta	StepFun	RIVAL	1	2	2	none	No fact on this pair; both sell or release general models; its market is mainly China
+Meta	Tencent	RIVAL	1	2	2	none	No fact on this pair; both sell or release general models; its market is mainly China
+Meta	Xiaomi	RIVAL	1	2	2	none	No fact on this pair; both sell or release general models; its market is mainly China
+Meta	Z.ai	RIVAL	2	2	3	k4-044	Meta compares its open model with GLM
+Microsoft	MiniMax	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+Microsoft	Moonshot	RIVAL	1	2	2	k2-092	Kimi offered in Microsoft's AI shop through a partner
+Microsoft	StepFun	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+Microsoft	Tencent	RIVAL	1	1	2	k2-055	Mainly customer and supplier; both sell AI services
+Microsoft	Xiaomi	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+Microsoft	Z.ai	RIVAL	1	2	2	k2-093	GLM offered in Microsoft's AI shop through a partner
+MiniMax	Mistral	RIVAL	1	2	2	none	No fact on this pair; both sell or release general models
+MiniMax	Moonshot	RIVAL	2	3	3	k4-034,k3-026,k3-028	Both sell top models in the same shops
+MiniMax	Nvidia	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+MiniMax	OpenAI	RIVAL	2	3	3	k4-021,k4-022,k4-033	MiniMax's prospectus names both as leading players in voice models and agents (unchecked web copy)
+MiniMax	Reflection	RIVAL	1	2	2	none	No fact on this pair; both sell or release general models with open weights
+MiniMax	SpaceX	RIVAL	1	2	3	none	No fact on this pair; both sell or release general models
+MiniMax	StepFun	RIVAL	2	3	3	k3-036,k3-037	Both sell top models in the same shop
+MiniMax	Tencent	RIVAL	2	3	3	k3-026	Tencent sells Hy4 beside MiniMax to the same customers
+MiniMax	Thinking Machines	RIVAL	1	2	2	k4-145	Outside reading of its model as an answer to MiniMax
+MiniMax	Xiaomi	RIVAL	1	2	3	none	No fact on this pair; both sell or release general models in China; Xiaomi ranks lower
+MiniMax	Z.ai	RIVAL	2	3	3	k4-034,k3-026,k3-027	Both sell top models in the same shops
+Mistral	Moonshot	RIVAL	2	2	3	k4-008,k4-011	Mistral publishes head-to-heads of open models
+Mistral	StepFun	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models; its market is mainly China
+Mistral	Tencent	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models; its market is mainly China
+Mistral	Xiaomi	RIVAL	1	2	2	k4-010	Mistral publishes a head-to-head; Xiaomi's model is lower ranked
+Mistral	Z.ai	RIVAL	2	2	3	k4-009	Mistral publishes head-to-heads of open models
+Moonshot	Nvidia	RIVAL	1	1	2	k4-001,k4-079	Named in Nvidia's filing only as a maker of models its customers run; Nvidia also releases open models
+Moonshot	OpenAI	RIVAL	2	3	3	k4-030,k4-032,k2-054,k2-092	Head-to-head scores; both sold to Azure's customers
+Moonshot	Reflection	RIVAL	1	2	2	k2-079	Both release general open models; no direct comparison in the facts
+Moonshot	SpaceX	RIVAL	2	2	3	k4-047	Musk set his coming Grok against Kimi K3
+Moonshot	StepFun	RIVAL	2	3	3	k3-033,k3-037	Both sell top models in the same shop
+Moonshot	Tencent	RIVAL	2	3	3	k3-028	Tencent sells Hy4 beside Kimi to the same customers
+Moonshot	Thinking Machines	RIVAL	1	2	2	k4-145,k2-070	Outside reading of its model as an answer to Kimi; also sells Kimi
+Moonshot	Xiaomi	RIVAL	1	2	3	none	No fact on this pair; both sell or release general models in China; Xiaomi ranks lower
+Moonshot	Z.ai	RIVAL	2	3	3	k3-038,k3-039,k3-027	Both sell top open models in the same shops
+Nvidia	StepFun	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+Nvidia	Tencent	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+Nvidia	Xiaomi	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+Nvidia	Z.ai	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+OpenAI	StepFun	RIVAL	1	2	2	none	No fact on this pair; both sell or release general models; its market is mainly China
+OpenAI	Tencent	RIVAL	1	2	2	none	No fact on this pair; both sell or release general models; its market is mainly China
+OpenAI	Xiaomi	RIVAL	1	2	2	k4-035	Only a benchmark comparison; Xiaomi's model is lower ranked
+OpenAI	Z.ai	RIVAL	2	3	3	k4-012,k4-023,k2-054,k2-093	OpenAI wrote about Zhipu as China's answer; both sold to Azure's customers
+Reflection	StepFun	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+Reflection	Tencent	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+Reflection	Xiaomi	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+Reflection	Z.ai	RIVAL	2	2	3	k4-003	Reflection measures its open model against GLM
+SpaceX	StepFun	RIVAL	1	2	2	none	No fact on this pair; both sell or release general models; its market is mainly China
+SpaceX	Tencent	RIVAL	1	2	2	none	No fact on this pair; both sell or release general models; its market is mainly China
+SpaceX	Xiaomi	RIVAL	1	2	2	none	No fact on this pair; both sell or release general models; its market is mainly China
+SpaceX	Z.ai	RIVAL	1	2	3	none	No fact on this pair; both sell or release general models
+StepFun	Tencent	RIVAL	2	3	3	k3-030	Tencent sells its model beside StepFun's to the same customers
+StepFun	Thinking Machines	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+StepFun	Xiaomi	RIVAL	1	2	3	none	No fact on this pair; both sell or release general models in China; Xiaomi ranks lower
+StepFun	Z.ai	RIVAL	2	3	3	k3-034,k3-037	Both sell top models in the same shop
+Tencent	Thinking Machines	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+Tencent	Xiaomi	RIVAL	2	2	3	k3-051	Baidu's filing lists both as offering foundation models; Xiaomi's model is lower ranked
+Tencent	Z.ai	RIVAL	2	3	3	k3-027	Tencent sells Hy4 beside GLM to the same customers
+Thinking Machines	Xiaomi	RIVAL	1	1	2	none	No fact on this pair; both sell or release general models, but the shared market looks narrow
+Thinking Machines	Z.ai	RIVAL	1	2	2	k4-145,k1-053,k2-072	Outside reading of its model as an answer to GLM; also sells GLM
+Xiaomi	Z.ai	RIVAL	1	2	3	none	No fact on this pair; both sell or release general models in China; Xiaomi ranks lower
+Alibaba	Amazon	FEUD	0	0	0	k4-062	No accusation, suit or cut-off between them in the facts
+Alibaba	Anthropic	FEUD	2	2	2	h5-161,h5-167,k4-072	Formal public accusation; Alibaba then reported to bar Claude internally
+Alibaba	ByteDance	FEUD	1	2	2	k3-074,k3-075,k3-078	Alibaba apps refused ByteDance's agent; a truce in between and agent since withdrawn
+Alibaba	Cohere	FEUD	0	0	0	none	No accusation, suit or cut-off between them in the facts
+Alibaba	DeepSeek	FEUD	0	0	2	k3-081,k3-035	Alibaba dropped its model from sale without a reason and took it back; no accusation, not access denied to the rival
+Alibaba	Google	FEUD	0	0	0	k4-055	Google defended serving its units
+Alibaba	Meta	FEUD	0	0	0	k4-059	No accusation, suit or cut-off between them in the facts
+Alibaba	Microsoft	FEUD	0	0	0	k4-060	No accusation, suit or cut-off between them in the facts
+Alibaba	MiniMax	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+Alibaba	Mistral	FEUD	0	0	0	k4-063	No accusation, suit or cut-off between them in the facts
+Alibaba	Moonshot	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+Alibaba	Nvidia	FEUD	0	0	0	k4-078,k4-061	Nvidia opposes limits on it; no feud found
+Alibaba	OpenAI	FEUD	1	2	2	k4-051	Reported suspension of API access for users affiliated with Alibaba; one secondary report, and sales to its Singapore units
+Alibaba	Reflection	FEUD	0	0	0	k4-064	No accusation, suit or cut-off between them in the facts
+Alibaba	SpaceX	FEUD	0	0	0	k4-058	No accusation, suit or cut-off between them in the facts
+Alibaba	StepFun	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+Alibaba	Tencent	FEUD	0	2	2	k3-079,k3-080,k3-029	WeChat blocked Qwen's links and codes; low value because Tencent's own app was blocked first and it now carries Qwen
+Alibaba	Thinking Machines	FEUD	0	0	0	none	No accusation, suit or cut-off between them in the facts
+Alibaba	Xiaomi	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+Alibaba	Z.ai	FEUD	0	0	2	k3-082,k3-034	Alibaba dropped its model from sale without a reason and took it back; no accusation, not access denied to the rival
+Amazon	ByteDance	FEUD	0	0	0	k4-062	No accusation, suit or cut-off between them in the facts
+Amazon	DeepSeek	FEUD	0	0	0	k4-062	No accusation, suit or cut-off between them in the facts
+Amazon	MiniMax	FEUD	0	0	0	k4-062	No accusation, suit or cut-off between them in the facts
+Amazon	Moonshot	FEUD	0	0	0	k4-062	No accusation, suit or cut-off between them in the facts
+Amazon	StepFun	FEUD	0	0	0	k4-062	No accusation, suit or cut-off between them in the facts
+Amazon	Tencent	FEUD	0	0	0	k4-062	No accusation, suit or cut-off between them in the facts
+Amazon	Xiaomi	FEUD	0	0	0	k4-062	No accusation, suit or cut-off between them in the facts
+Amazon	Z.ai	FEUD	0	0	0	k4-062	No accusation, suit or cut-off between them in the facts
+Anthropic	ByteDance	FEUD	0	0	2	h4-061,k4-073	No accusation; staff limits are a security rule. High value: Anthropic's access ban covers it without naming it
+Anthropic	DeepSeek	FEUD	2	2	2	h5-158,h5-163	Formal public accusations of copying, February and September 2026
+Anthropic	MiniMax	FEUD	2	2	2	h5-160,h5-166	Formal public accusations, February and September 2026
+Anthropic	Moonshot	FEUD	2	2	2	h5-159,h5-162,k4-066	Formal public accusations of copying, February and September 2026; Moonshot denies distilling
+Anthropic	StepFun	FEUD	0	0	2	h4-061	No act naming it. High value: Anthropic's access ban on China-owned firms covers it without naming it
+Anthropic	Tencent	FEUD	0	0	2	h4-061	No act naming it. High value: Anthropic's access ban on China-owned firms covers it without naming it
+Anthropic	Xiaomi	FEUD	2	2	2	h5-165	Formal public accusation, September 2026
+Anthropic	Z.ai	FEUD	2	2	2	h5-164	Formal public accusation, September 2026
+ByteDance	Cohere	FEUD	0	0	0	none	No accusation, suit or cut-off between them in the facts
+ByteDance	DeepSeek	FEUD	1	2	2	k3-077,k3-078	DeepSeek's app refused ByteDance's agent; no accusation, still sells through ByteDance; agent since withdrawn
+ByteDance	Google	FEUD	0	0	0	k4-054	No accusation, suit or cut-off between them in the facts
+ByteDance	Meta	FEUD	0	0	0	k4-059	No accusation, suit or cut-off between them in the facts
+ByteDance	Microsoft	FEUD	0	0	0	k4-060	No accusation, suit or cut-off between them in the facts
+ByteDance	MiniMax	FEUD	0	0	0	k3-045	Routine retirement of an old model, not a feud
+ByteDance	Mistral	FEUD	0	0	0	k4-063	No accusation, suit or cut-off between them in the facts
+ByteDance	Moonshot	FEUD	1	2	2	k3-076,k3-078	Kimi's app refused ByteDance's agent; no accusation, still sells through ByteDance; agent since withdrawn
+ByteDance	Nvidia	FEUD	0	0	0	k4-061	No accusation, suit or cut-off between them in the facts
+ByteDance	OpenAI	FEUD	0	0	1	k4-074	ByteDance limits staff use of Codex; a security rule, not an accusation
+ByteDance	Reflection	FEUD	0	0	0	k4-064	No accusation, suit or cut-off between them in the facts
+ByteDance	SpaceX	FEUD	0	0	0	k4-058	No accusation, suit or cut-off between them in the facts
+ByteDance	StepFun	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+ByteDance	Tencent	FEUD	1	2	2	k3-069,k3-070,k3-073,k3-078	WeChat and Tencent apps refused ByteDance's agent, and Tencent's chief criticised it; agent since withdrawn
+ByteDance	Thinking Machines	FEUD	0	0	0	none	No accusation, suit or cut-off between them in the facts
+ByteDance	Xiaomi	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+ByteDance	Z.ai	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+Cohere	DeepSeek	FEUD	0	0	0	none	No accusation, suit or cut-off between them in the facts
+Cohere	MiniMax	FEUD	0	0	0	none	No accusation, suit or cut-off between them in the facts
+Cohere	Moonshot	FEUD	0	0	0	none	No accusation, suit or cut-off between them in the facts
+Cohere	StepFun	FEUD	0	0	0	none	No accusation, suit or cut-off between them in the facts
+Cohere	Tencent	FEUD	0	0	0	none	No accusation, suit or cut-off between them in the facts
+Cohere	Xiaomi	FEUD	0	0	0	none	No accusation, suit or cut-off between them in the facts
+Cohere	Z.ai	FEUD	0	0	0	none	No accusation, suit or cut-off between them in the facts
+DeepSeek	Google	FEUD	0	0	0	k4-054	No accusation, suit or cut-off between them in the facts
+DeepSeek	Meta	FEUD	0	0	0	k4-059	No accusation, suit or cut-off between them in the facts
+DeepSeek	Microsoft	FEUD	0	0	0	k4-060	No accusation, suit or cut-off between them in the facts
+DeepSeek	MiniMax	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+DeepSeek	Mistral	FEUD	0	0	0	k4-063	No accusation, suit or cut-off between them in the facts
+DeepSeek	Moonshot	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+DeepSeek	Nvidia	FEUD	0	0	0	k4-077,k4-061	Nvidia opposes limits on it; no feud found
+DeepSeek	OpenAI	FEUD	2	2	2	h5-168,k4-050,k4-067	Formal accusation in a memo to a House committee; DeepSeek denied copying
+DeepSeek	Reflection	FEUD	0	0	0	k4-064	No accusation, suit or cut-off between them in the facts
+DeepSeek	SpaceX	FEUD	0	0	0	k4-058	No accusation, suit or cut-off between them in the facts
+DeepSeek	StepFun	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+DeepSeek	Tencent	FEUD	0	0	0	k3-008	Refused a larger holding; a failed deal, not a feud
+DeepSeek	Thinking Machines	FEUD	0	0	0	none	No accusation, suit or cut-off between them in the facts
+DeepSeek	Xiaomi	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+DeepSeek	Z.ai	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+Google	MiniMax	FEUD	0	0	0	k4-054	No accusation, suit or cut-off between them in the facts
+Google	Moonshot	FEUD	0	0	0	k4-056,k4-054	Reported copying, but Google has accused nobody by name
+Google	StepFun	FEUD	0	0	0	k4-054	No accusation, suit or cut-off between them in the facts
+Google	Tencent	FEUD	0	0	0	k4-054	No accusation, suit or cut-off between them in the facts
+Google	Xiaomi	FEUD	0	0	0	k4-054	No accusation, suit or cut-off between them in the facts
+Google	Z.ai	FEUD	0	0	0	k4-054	No accusation, suit or cut-off between them in the facts
+Meta	MiniMax	FEUD	0	0	0	k4-059	No accusation, suit or cut-off between them in the facts
+Meta	Moonshot	FEUD	0	0	0	k4-057,k4-059	Reported copying, but Meta has accused nobody by name
+Meta	StepFun	FEUD	0	0	0	k4-059	No accusation, suit or cut-off between them in the facts
+Meta	Tencent	FEUD	0	0	0	k4-059	No accusation, suit or cut-off between them in the facts
+Meta	Xiaomi	FEUD	0	0	0	k4-059	No accusation, suit or cut-off between them in the facts
+Meta	Z.ai	FEUD	0	0	0	k4-059	No accusation, suit or cut-off between them in the facts
+Microsoft	MiniMax	FEUD	0	0	0	k4-060	No accusation, suit or cut-off between them in the facts
+Microsoft	Moonshot	FEUD	0	0	0	k4-060	No accusation, suit or cut-off between them in the facts
+Microsoft	StepFun	FEUD	0	0	0	k4-060	No accusation, suit or cut-off between them in the facts
+Microsoft	Tencent	FEUD	0	0	0	k4-060	No accusation, suit or cut-off between them in the facts
+Microsoft	Xiaomi	FEUD	0	0	0	k4-060	No accusation, suit or cut-off between them in the facts
+Microsoft	Z.ai	FEUD	0	0	0	k4-060	No accusation, suit or cut-off between them in the facts
+MiniMax	Mistral	FEUD	0	0	0	k4-063	No accusation, suit or cut-off between them in the facts
+MiniMax	Moonshot	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+MiniMax	Nvidia	FEUD	0	0	0	k4-061	No accusation, suit or cut-off between them in the facts
+MiniMax	OpenAI	FEUD	0	0	0	none	No accusation, suit or cut-off between them in the facts
+MiniMax	Reflection	FEUD	0	0	0	k4-064	No accusation, suit or cut-off between them in the facts
+MiniMax	SpaceX	FEUD	0	0	0	k4-058	No accusation, suit or cut-off between them in the facts
+MiniMax	StepFun	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+MiniMax	Tencent	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+MiniMax	Thinking Machines	FEUD	0	0	0	none	No accusation, suit or cut-off between them in the facts
+MiniMax	Xiaomi	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+MiniMax	Z.ai	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+Mistral	Moonshot	FEUD	0	0	0	k4-063	No accusation, suit or cut-off between them in the facts
+Mistral	StepFun	FEUD	0	0	0	k4-063	No accusation, suit or cut-off between them in the facts
+Mistral	Tencent	FEUD	0	0	0	k4-063	No accusation, suit or cut-off between them in the facts
+Mistral	Xiaomi	FEUD	0	0	0	k4-063	No accusation, suit or cut-off between them in the facts
+Mistral	Z.ai	FEUD	0	0	0	k4-063	No accusation, suit or cut-off between them in the facts
+Moonshot	Nvidia	FEUD	0	0	0	k4-076,k4-061	Huang praised Chinese models; no feud found
+Moonshot	OpenAI	FEUD	2	2	2	k4-048,k4-049	Public accusation naming Moonshot-linked individuals, September 2026
+Moonshot	Reflection	FEUD	0	0	0	k4-064	No accusation, suit or cut-off between them in the facts
+Moonshot	SpaceX	FEUD	0	0	0	k4-047,k4-058	Friendly rivalry; Musk praised Kimi
+Moonshot	StepFun	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+Moonshot	Tencent	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+Moonshot	Thinking Machines	FEUD	0	0	0	none	No accusation, suit or cut-off between them in the facts
+Moonshot	Xiaomi	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+Moonshot	Z.ai	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+Nvidia	StepFun	FEUD	0	0	0	k4-061	No accusation, suit or cut-off between them in the facts
+Nvidia	Tencent	FEUD	0	0	0	k4-061	No accusation, suit or cut-off between them in the facts
+Nvidia	Xiaomi	FEUD	0	0	0	k4-061	No accusation, suit or cut-off between them in the facts
+Nvidia	Z.ai	FEUD	0	0	0	k4-061	No accusation, suit or cut-off between them in the facts
+OpenAI	StepFun	FEUD	0	0	0	none	No accusation, suit or cut-off between them in the facts
+OpenAI	Tencent	FEUD	0	0	0	none	No accusation, suit or cut-off between them in the facts
+OpenAI	Xiaomi	FEUD	0	0	0	none	No accusation, suit or cut-off between them in the facts
+OpenAI	Z.ai	FEUD	0	0	1	k4-012	OpenAI wrote about Zhipu as China's answer; not printed as a criticism
+Reflection	StepFun	FEUD	0	0	0	k4-064	No accusation, suit or cut-off between them in the facts
+Reflection	Tencent	FEUD	0	0	0	k4-064	No accusation, suit or cut-off between them in the facts
+Reflection	Xiaomi	FEUD	0	0	0	k4-064	No accusation, suit or cut-off between them in the facts
+Reflection	Z.ai	FEUD	0	0	0	k4-064	No accusation, suit or cut-off between them in the facts
+SpaceX	StepFun	FEUD	0	0	0	k4-058	No accusation, suit or cut-off between them in the facts
+SpaceX	Tencent	FEUD	0	0	0	k4-058	No accusation, suit or cut-off between them in the facts
+SpaceX	Xiaomi	FEUD	0	0	0	k4-058	No accusation, suit or cut-off between them in the facts
+SpaceX	Z.ai	FEUD	0	0	0	k4-058	No accusation, suit or cut-off between them in the facts
+StepFun	Tencent	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+StepFun	Thinking Machines	FEUD	0	0	0	none	No accusation, suit or cut-off between them in the facts
+StepFun	Xiaomi	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+StepFun	Z.ai	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+Tencent	Thinking Machines	FEUD	0	0	0	none	No accusation, suit or cut-off between them in the facts
+Tencent	Xiaomi	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+Tencent	Z.ai	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none
+Thinking Machines	Xiaomi	FEUD	0	0	0	none	No accusation, suit or cut-off between them in the facts
+Thinking Machines	Z.ai	FEUD	0	0	0	none	No accusation, suit or cut-off between them in the facts
+Xiaomi	Z.ai	FEUD	0	0	0	none	No act or statement between them found; searches for suits and copying charges found none

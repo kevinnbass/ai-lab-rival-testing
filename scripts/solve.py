@@ -1,7 +1,8 @@
 """Rival testing: verdict on each pair and the assignment (METHOD.md sections 3 to 5). Pure Python, no installs.
 
   python3 -I scripts/solve.py [--data DIR] [--runs N] [--seed S]
-reads  DIR/labs.tsv    lab, name, group, release(open|closed), target(yes|no), tester(yes|no)
+reads  DIR/labs.tsv    lab, release, release_alt (open|closed), round (1 or 2 = targets, 0 = not tested), skill;
+                       optional: tester (no = never tests), home (its government, for --home)
        DIR/scores.tsv  tester, target, var, lo, base, hi, basis, facts
 writes DIR/pairs.tsv, DIR/assignment.tsv, DIR/robustness.json
 """
@@ -72,22 +73,24 @@ def solve(targets,testers,release,S,skill,w=None,load=LOAD,bonus=None,prior=(),m
 def main(argv=None):
     ap=argparse.ArgumentParser(); ap.add_argument('--data',default=str(Path(__file__).resolve().parents[1]/'data')); ap.add_argument('--scores',default='scores.tsv')
     ap.add_argument('--runs',type=int,default=4000); ap.add_argument('--seed',type=int,default=20261223); ap.add_argument('--shift',default='',help='LAB:+1 or LAB:-1 moves every money tie and FATE score of LAB')
-    ap.add_argument('--oldrule4',action='store_true'); ap.add_argument('--flat',action='store_true',help='draw every value of a range alike; default gives the base value half the draws'); ap.add_argument('--tag',default=''); a=ap.parse_args(argv); D=Path(a.data); labs=read(D/'labs.tsv'); L=[l['lab'] for l in labs]
+    ap.add_argument('--oldrule4',action='store_true'); ap.add_argument('--home',action='store_true',help='one point of FATE for every pair under the same home government'); ap.add_argument('--flat',action='store_true',help='draw every value of a range alike; default gives the base value half the draws'); ap.add_argument('--tag',default=''); a=ap.parse_args(argv); D=Path(a.data); labs=read(D/'labs.tsv'); L=[l['lab'] for l in labs]
     R1=[l['lab'] for l in labs if l['round']=='1']; R2=[l['lab'] for l in labs if l['round']=='2']
-    rel={l['lab']:l['release'] for l in labs}; alt={l['lab']:l['release_alt'] for l in labs}; B={}; K={}
+    home={l['lab']:l.get('home','') for l in labs}; MAY={l['lab'] for l in labs if l.get('tester','yes')!='no'}; rel={l['lab']:l['release'] for l in labs}; alt={l['lab']:l['release_alt'] for l in labs}; B={}; K={}
     sl,sd=(a.shift.split(':')[0],int(a.shift.split(':')[1])) if a.shift else ('',0)
     for r in read(D/a.scores):
         t=tuple(int(r[k]) for k in('lo','base','hi'))
         if not 0<=t[0]<=t[1]<=t[2]<=3: sys.exit(f'bad range {r}')
         if sl and sl in(r['tester'],r['target']) and r['var'] in MONEY+('FATE',): t=tuple(min(3,max(0,x+sd)) if (x or sd<0 or r['var']=='FATE') else 0 for x in t)   # a tie that does not exist is not invented
+        if a.home and r['var']=='FATE' and home[r['tester']] and home[r['tester']]==home[r['target']]: t=tuple(min(3,x+1) for x in t)
         if r['var']=='SKILL': K[r['tester']]=t
         else: B[r['tester'],r['target'],r['var']]=t
     miss=[(i,j,v) for i in L for j in L if i!=j for v in PAIRVARS if (i,j,v) not in B]+[i for i in L if i not in K]
     if miss: sys.exit(f'{len(miss)} scores missing, first {miss[:5]}')
     P=[(i,j) for i in L for j in L if i!=j]
     def both(S,k,rl,w=None,bonus=None):
-        E=[i for i in L if k[i]>=2]; A,n1,_,_=solve(R1,E,rl,S,k,w,bonus=bonus,mix=not a.oldrule4)
+        E=[i for i in L if k[i]>=2 and i in MAY]; A,n1,_,_=solve(R1,E,rl,S,k,w,bonus=bonus,mix=not a.oldrule4)
         if not A: return None,None,n1
+        if not R2: return A,None,n1
         arcs=[(i,j) for j,p in A.items() for i in p]; A2,n2,_,_=solve(R2,E,rl,S,k,w,bonus=bonus,prior=arcs,mix=not a.oldrule4); return A,A2,n1+['round 2: '+x for x in n2]
     draw=lambda x:rnd.choice(sorted(set(x))) if a.flat else rnd.choice((x[0],x[1],x[1],x[2]))
     S={p:{v:B[p[0],p[1],v][1] for v in PAIRVARS} for p in P}; k0={i:K[i][1] for i in L}; rnd=random.Random(a.seed); cnt={}; bar={}; ok=ok2=0; bent={}

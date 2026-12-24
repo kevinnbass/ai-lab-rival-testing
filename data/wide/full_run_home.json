@@ -1,0 +1,306 @@
+{
+ "mode": "full",
+ "runs": 1600,
+ "solved": 1599,
+ "seed": 20261223,
+ "total": 126.0,
+ "labs": 22,
+ "targets": 22,
+ "testers": [
+  "OpenAI",
+  "Anthropic",
+  "Google",
+  "SpaceX",
+  "Meta",
+  "Microsoft",
+  "Mistral",
+  "Thinking Machines",
+  "Reflection",
+  "DeepSeek",
+  "Moonshot",
+  "Alibaba",
+  "MiniMax",
+  "Z.ai"
+ ],
+ "seats": 44,
+ "fixed": 10,
+ "could_also_sit": [
+  [
+   "OpenAI",
+   "Anthropic"
+  ],
+  [
+   "OpenAI",
+   "SpaceX"
+  ],
+  [
+   "OpenAI",
+   "Cohere"
+  ],
+  [
+   "OpenAI",
+   "Thinking Machines"
+  ],
+  [
+   "OpenAI",
+   "Reflection"
+  ],
+  [
+   "OpenAI",
+   "Moonshot"
+  ],
+  [
+   "OpenAI",
+   "MiniMax"
+  ],
+  [
+   "OpenAI",
+   "Z.ai"
+  ],
+  [
+   "OpenAI",
+   "StepFun"
+  ],
+  [
+   "OpenAI",
+   "Baidu"
+  ],
+  [
+   "Anthropic",
+   "OpenAI"
+  ],
+  [
+   "Anthropic",
+   "DeepSeek"
+  ],
+  [
+   "Anthropic",
+   "Alibaba"
+  ],
+  [
+   "Google",
+   "Amazon"
+  ],
+  [
+   "Google",
+   "Z.ai"
+  ],
+  [
+   "Google",
+   "ByteDance"
+  ],
+  [
+   "Meta",
+   "Cohere"
+  ],
+  [
+   "Meta",
+   "Thinking Machines"
+  ],
+  [
+   "Meta",
+   "Reflection"
+  ],
+  [
+   "Meta",
+   "MiniMax"
+  ],
+  [
+   "Meta",
+   "StepFun"
+  ],
+  [
+   "Mistral",
+   "SpaceX"
+  ],
+  [
+   "Mistral",
+   "Meta"
+  ],
+  [
+   "Mistral",
+   "Cohere"
+  ],
+  [
+   "Mistral",
+   "Moonshot"
+  ],
+  [
+   "Mistral",
+   "MiniMax"
+  ],
+  [
+   "Mistral",
+   "Z.ai"
+  ],
+  [
+   "Mistral",
+   "StepFun"
+  ],
+  [
+   "Mistral",
+   "Tencent"
+  ],
+  [
+   "Mistral",
+   "ByteDance"
+  ],
+  [
+   "Mistral",
+   "Baidu"
+  ],
+  [
+   "Thinking Machines",
+   "DeepSeek"
+  ],
+  [
+   "Thinking Machines",
+   "MiniMax"
+  ],
+  [
+   "Thinking Machines",
+   "ByteDance"
+  ],
+  [
+   "Reflection",
+   "Cohere"
+  ],
+  [
+   "Reflection",
+   "DeepSeek"
+  ],
+  [
+   "Reflection",
+   "Alibaba"
+  ],
+  [
+   "Reflection",
+   "StepFun"
+  ],
+  [
+   "Reflection",
+   "Tencent"
+  ],
+  [
+   "Reflection",
+   "Baidu"
+  ],
+  [
+   "DeepSeek",
+   "OpenAI"
+  ],
+  [
+   "DeepSeek",
+   "Meta"
+  ],
+  [
+   "DeepSeek",
+   "Mistral"
+  ],
+  [
+   "DeepSeek",
+   "StepFun"
+  ],
+  [
+   "Moonshot",
+   "Anthropic"
+  ],
+  [
+   "Moonshot",
+   "SpaceX"
+  ],
+  [
+   "Moonshot",
+   "Meta"
+  ],
+  [
+   "Moonshot",
+   "Thinking Machines"
+  ],
+  [
+   "Moonshot",
+   "Reflection"
+  ],
+  [
+   "Moonshot",
+   "StepFun"
+  ],
+  [
+   "Moonshot",
+   "Baidu"
+  ],
+  [
+   "Alibaba",
+   "OpenAI"
+  ],
+  [
+   "Alibaba",
+   "SpaceX"
+  ],
+  [
+   "Alibaba",
+   "Amazon"
+  ],
+  [
+   "Alibaba",
+   "Nvidia"
+  ],
+  [
+   "Alibaba",
+   "Thinking Machines"
+  ],
+  [
+   "MiniMax",
+   "Anthropic"
+  ],
+  [
+   "MiniMax",
+   "SpaceX"
+  ],
+  [
+   "MiniMax",
+   "Meta"
+  ],
+  [
+   "MiniMax",
+   "Reflection"
+  ],
+  [
+   "Z.ai",
+   "SpaceX"
+  ],
+  [
+   "Z.ai",
+   "Mistral"
+  ],
+  [
+   "Z.ai",
+   "Thinking Machines"
+  ],
+  [
+   "Z.ai",
+   "Reflection"
+  ],
+  [
+   "Z.ai",
+   "StepFun"
+  ]
+ ],
+ "notes": [
+  "cap raised to 4"
+ ],
+ "bent_in_shaken_runs": {
+  "cap raised to 4": 0.796,
+  "Moonshot: rule 4 bent": 0.167,
+  "Anthropic: rule 4 bent": 0.159,
+  "Google: rule 4 bent": 0.146,
+  "DeepSeek: rule 4 bent": 0.139,
+  "OpenAI: rule 4 bent": 0.119,
+  "Z.ai: rule 4 bent": 0.105,
+  "Microsoft: rule 4 bent": 0.093,
+  "Baidu: rule 4 bent": 0.078,
+  "cap raised to 5": 0.074,
+  "Xiaomi: rule 4 bent": 0.063,
+  "Nvidia: rule 4 bent": 0.06
+ }
+}

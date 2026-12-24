@@ -1,0 +1,463 @@
+tester	target	verdict	value	OWN	PAID	NEEDS	FATE	RIVAL	FEUD	SKILL	role	bench_rank	bench_note	share_of_runs	barred_share
+Anthropic	OpenAI	CLEAR	3.5	0	0	0	2	3	2	3	rival		-	0.129	0.0
+Google	OpenAI	CLEAR	2.0	0	1	0	2	3	1	3	bench	10	-	0.006	0.0
+SpaceX	OpenAI	CLEAR	2.0	0	0	1	2	3	3	2	bench	8	-	0.303	0.0
+Meta	OpenAI	CLEAR	2.5	0	0	1	2	3	2	3	bench	7	-	0.088	0.0
+Microsoft	OpenAI	BARRED	-1.0	3	3	3	2	3	1	2	barred		-	0	1.0
+Amazon	OpenAI	BARRED	-2.0	2	2	1	2	2	0	1	barred		-	0	1.0
+Nvidia	OpenAI	BARRED	-2.5	2	3	0	1	1	0	1	barred		-	0	0.732
+Mistral	OpenAI	CLEAR	3.5	0	0	0	0	2	1	2	bench	3	swap: OpenAI tests it	0.108	0.0
+Cohere	OpenAI	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0	0.0
+Thinking Machines	OpenAI	CLEAR	3.0	0	0	0	0	2	0	2	bench	6	-	0.031	0.0
+Reflection	OpenAI	CLEAR	3.0	0	0	0	0	2	0	2	bench	5	-	0.034	0.0
+DeepSeek	OpenAI	CLEAR	4.5	0	0	0	0	3	2	2	bench	1	swap: OpenAI tests it	0.433	0.0
+Moonshot	OpenAI	CLEAR	4.5	0	0	0	0	3	2	2	bench	2	swap: OpenAI tests it	0.313	0.0
+Alibaba	OpenAI	CLEAR	3.0	0	0	0	1	2	2	2	bench	4	swap: OpenAI tests it	0.29	0.0
+MiniMax	OpenAI	CLEAR	2.0	0	0	0	1	2	0	2	bench	9	-	0.078	0.0
+Z.ai	OpenAI	CLEAR	3.5	0	0	0	0	3	0	2	outsider		-	0.163	0.0
+StepFun	OpenAI	CLEAR	0.0	0	0	0	1	2	0	0	not ready		-	0	0.0
+Tencent	OpenAI	CLEAR	1.0	0	0	1	0	2	0	1	not ready		-	0.004	0.0
+ByteDance	OpenAI	CLEAR	0.0	0	0	1	1	2	0	1	not ready		-	0.018	0.0
+Xiaomi	OpenAI	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0.003	0.0
+Baidu	OpenAI	CLEAR	1.0	0	0	1	0	2	2	0	not ready		-	0	0.0
+OpenAI	Anthropic	CLEAR	3.5	0	0	0	2	3	2	3	bench	3	swap: Anthropic tests it	0.28	0.0
+Google	Anthropic	BARRED	-0.5	3	2	0	2	3	0	3	barred		-	0	1.0
+SpaceX	Anthropic	BARRED	-0.5	0	3	0	2	3	2	2	barred		-	0	1.0
+Meta	Anthropic	FLAGGED	1.5	0	0	2	2	3	2	3	bench	8	-	0.021	0.0
+Microsoft	Anthropic	BARRED	0.0	2	2	2	2	3	1	2	barred		-	0	0.945
+Amazon	Anthropic	BARRED	-1.5	3	2	2	1	3	0	1	barred		-	0	1.0
+Nvidia	Anthropic	FLAGGED	-1.0	2	1	0	1	1	1	1	not ready		-	0	0.18
+Mistral	Anthropic	CLEAR	3.5	0	0	0	0	2	1	2	bench	4	-	0.069	0.0
+Cohere	Anthropic	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0	0.0
+Thinking Machines	Anthropic	CLEAR	3.0	0	0	0	0	2	0	2	bench	6	-	0.012	0.0
+Reflection	Anthropic	CLEAR	3.0	0	0	0	0	2	0	2	bench	7	-	0.009	0.0
+DeepSeek	Anthropic	CLEAR	4.5	0	0	0	0	3	2	2	outsider		-	0.404	0.0
+Moonshot	Anthropic	CLEAR	4.5	0	0	0	0	3	2	2	bench	1	-	0.313	0.0
+Alibaba	Anthropic	CLEAR	3.0	0	0	0	1	2	2	2	rival		-	0.365	0.0
+MiniMax	Anthropic	CLEAR	3.0	0	0	0	1	2	2	2	bench	5	swap: Anthropic tests it	0.186	0.0
+Z.ai	Anthropic	CLEAR	4.0	0	0	0	0	2	2	2	bench	2	swap: Anthropic tests it	0.29	0.0
+StepFun	Anthropic	CLEAR	0.0	0	0	0	1	2	0	0	not ready		-	0	0.0
+Tencent	Anthropic	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0.008	0.0
+ByteDance	Anthropic	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0.024	0.0
+Xiaomi	Anthropic	CLEAR	3.0	0	0	0	0	2	2	1	not ready		-	0.018	0.0
+Baidu	Anthropic	CLEAR	0.5	0	0	0	0	1	0	0	not ready		-	0	0.0
+OpenAI	Google	CLEAR	2.0	0	0	1	2	3	1	3	bench	5	-	0.047	0.262
+Anthropic	Google	BARRED	-0.5	3	0	3	2	3	0	3	barred		-	0	1.0
+SpaceX	Google	BARRED	-1.5	2	3	1	2	3	0	2	barred		-	0	1.0
+Meta	Google	FLAGGED	0.5	0	0	2	2	3	0	3	bench	9	-	0.008	0.0
+Microsoft	Google	CLEAR	1.5	0	0	0	2	3	0	2	bench	6	-	0.24	0.0
+Amazon	Google	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0.035	0.0
+Nvidia	Google	CLEAR	0.0	0	1	0	1	2	0	1	not ready		-	0	0.0
+Mistral	Google	CLEAR	2.0	0	0	1	0	2	0	2	bench	3	-	0.121	0.0
+Cohere	Google	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0	0.0
+Thinking Machines	Google	FLAGGED	1.0	0	0	2	0	2	0	2	bench	8	-	0.001	0.269
+Reflection	Google	CLEAR	2.0	0	0	1	0	2	0	2	bench	4	-	0.053	0.0
+DeepSeek	Google	CLEAR	2.5	0	0	1	0	3	0	2	bench	2	-	0.17	0.0
+Moonshot	Google	CLEAR	3.0	0	0	0	0	2	0	2	outsider		-	0.329	0.0
+Alibaba	Google	CLEAR	1.0	0	0	1	1	2	0	2	bench	7	barred from both seated testers	0.153	0.0
+MiniMax	Google	CLEAR	2.0	0	0	0	1	2	0	2	rival		-	0.323	0.0
+Z.ai	Google	CLEAR	2.5	0	0	1	0	3	0	2	bench	1	-	0.221	0.0
+StepFun	Google	CLEAR	0.0	0	0	0	1	2	0	0	not ready		-	0	0.0
+Tencent	Google	CLEAR	1.0	0	0	1	0	2	0	1	not ready		-	0.044	0.0
+ByteDance	Google	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0.147	0.0
+Xiaomi	Google	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0.108	0.0
+Baidu	Google	CLEAR	1.0	0	0	1	0	2	2	0	not ready		-	0	0.0
+OpenAI	SpaceX	CLEAR	3.0	0	1	1	2	3	3	3	bench	4	-	0.122	0.0
+Anthropic	SpaceX	BARRED	0.5	0	0	3	2	3	2	3	barred		-	0.001	0.744
+Google	SpaceX	BARRED	0.5	2	0	2	2	3	0	3	barred		-	0	1.0
+Meta	SpaceX	CLEAR	2.5	0	0	0	2	3	0	3	bench	6	-	0.101	0.0
+Microsoft	SpaceX	CLEAR	3.0	0	0	0	2	3	3	2	rival		-	0.578	0.0
+Amazon	SpaceX	CLEAR	2.0	0	0	0	1	2	2	1	not ready		-	0.088	0.0
+Nvidia	SpaceX	FLAGGED	-1.5	1	2	0	1	1	0	1	not ready		-	0	0.387
+Mistral	SpaceX	CLEAR	3.0	0	0	0	0	2	0	2	bench	5	-	0.094	0.0
+Cohere	SpaceX	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0	0.0
+Thinking Machines	SpaceX	CLEAR	3.0	0	0	0	0	2	0	2	outsider		-	0.154	0.0
+Reflection	SpaceX	BARRED	0.0	0	0	3	0	2	0	2	barred		-	0	1.0
+DeepSeek	SpaceX	CLEAR	3.0	0	0	0	0	2	0	2	bench	2	-	0.201	0.0
+Moonshot	SpaceX	CLEAR	3.0	0	0	0	0	2	0	2	bench	3	-	0.131	0.0
+Alibaba	SpaceX	CLEAR	2.0	0	0	0	1	2	0	2	bench	7	-	0.085	0.0
+MiniMax	SpaceX	CLEAR	2.0	0	0	0	1	2	0	2	bench	8	-	0.075	0.0
+Z.ai	SpaceX	CLEAR	3.0	0	0	0	0	2	0	2	bench	1	-	0.23	0.0
+StepFun	SpaceX	CLEAR	0.0	0	0	0	1	2	0	0	not ready		-	0	0.0
+Tencent	SpaceX	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0.071	0.0
+ByteDance	SpaceX	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0.033	0.0
+Xiaomi	SpaceX	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0.035	0.0
+Baidu	SpaceX	CLEAR	0.5	0	0	0	0	1	0	0	not ready		-	0	0.0
+OpenAI	Meta	CLEAR	2.5	0	1	0	2	3	2	3	bench	6	-	0.16	0.0
+Anthropic	Meta	FLAGGED	1.5	0	2	0	2	3	2	3	bench	11	-	0.009	0.0
+Google	Meta	CLEAR	1.5	0	1	0	2	3	0	3	bench	10	-	0.014	0.0
+SpaceX	Meta	CLEAR	1.5	0	0	0	2	3	0	2	bench	8	-	0.224	0.0
+Microsoft	Meta	CLEAR	1.5	0	1	0	2	3	2	2	bench	9	swap: Meta tests it	0.073	0.0
+Amazon	Meta	CLEAR	1.0	0	1	0	1	2	2	1	not ready		-	0.018	0.0
+Nvidia	Meta	CLEAR	-0.5	1	1	0	1	1	0	1	not ready		-	0	0.0
+Mistral	Meta	CLEAR	3.0	0	0	0	0	2	0	2	outsider		-	0.169	0.0
+Cohere	Meta	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0	0.0
+Thinking Machines	Meta	CLEAR	3.0	0	0	0	0	2	0	2	bench	2	swap: Meta tests it	0.162	0.0
+Reflection	Meta	CLEAR	3.0	0	0	0	0	2	0	2	bench	1	swap: Meta tests it	0.173	0.0
+DeepSeek	Meta	CLEAR	3.0	0	0	0	0	2	0	2	bench	5	-	0.136	0.0
+Moonshot	Meta	CLEAR	3.0	0	0	0	0	2	0	2	bench	3	-	0.144	0.0
+Alibaba	Meta	CLEAR	2.0	0	0	0	1	2	0	2	rival		-	0.259	0.0
+MiniMax	Meta	CLEAR	2.0	0	0	0	1	2	0	2	bench	7	-	0.144	0.0
+Z.ai	Meta	CLEAR	3.0	0	0	0	0	2	0	2	bench	4	-	0.144	0.0
+StepFun	Meta	CLEAR	0.0	0	0	0	1	2	0	0	not ready		-	0	0.0
+Tencent	Meta	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0.04	0.0
+ByteDance	Meta	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0.094	0.0
+Xiaomi	Meta	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0.036	0.0
+Baidu	Meta	CLEAR	0.5	0	0	0	0	1	0	0	not ready		-	0	0.0
+OpenAI	Microsoft	BARRED	0.0	3	0	3	2	3	1	3	barred		-	0	1.0
+Anthropic	Microsoft	BARRED	0.0	2	1	3	2	3	1	3	barred		-	0	1.0
+Google	Microsoft	CLEAR	2.5	0	0	0	2	3	0	3	bench	4	-	0.178	0.0
+SpaceX	Microsoft	CLEAR	2.0	0	0	1	2	3	3	2	bench	6	swap: Microsoft tests it	0.122	0.0
+Meta	Microsoft	CLEAR	2.5	0	0	1	2	3	2	3	rival		-	0.292	0.0
+Amazon	Microsoft	CLEAR	0.5	0	0	1	1	3	0	1	not ready		-	0.006	0.0
+Nvidia	Microsoft	CLEAR	0.0	0	1	0	1	2	0	1	not ready		-	0	0.0
+Mistral	Microsoft	BARRED	0.0	1	3	1	0	2	0	2	barred		-	0	0.823
+Cohere	Microsoft	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0	0.0
+Thinking Machines	Microsoft	CLEAR	3.0	0	0	0	0	2	0	2	bench	1	-	0.335	0.0
+Reflection	Microsoft	CLEAR	3.0	0	0	0	0	2	0	2	outsider		-	0.41	0.0
+DeepSeek	Microsoft	CLEAR	2.0	0	0	1	0	2	0	2	bench	7	-	0.031	0.0
+Moonshot	Microsoft	CLEAR	3.0	0	0	0	0	2	0	2	bench	3	-	0.067	0.0
+Alibaba	Microsoft	CLEAR	2.0	0	0	0	1	2	0	2	bench	5	-	0.203	0.0
+MiniMax	Microsoft	CLEAR	1.5	0	0	0	1	1	0	2	bench	8	-	0.127	0.0
+Z.ai	Microsoft	CLEAR	3.0	0	0	0	0	2	0	2	bench	2	-	0.199	0.0
+StepFun	Microsoft	CLEAR	-0.5	0	0	0	1	1	0	0	not ready		-	0	0.0
+Tencent	Microsoft	CLEAR	0.5	0	0	1	0	1	0	1	not ready		-	0.002	0.0
+ByteDance	Microsoft	FLAGGED	-1.5	0	0	2	1	1	0	1	not ready		-	0.001	0.0
+Xiaomi	Microsoft	CLEAR	1.5	0	0	0	0	1	0	1	not ready		-	0.027	0.0
+Baidu	Microsoft	CLEAR	0.5	0	0	0	0	1	0	0	not ready		-	0	0.0
+OpenAI	Amazon	BARRED	0.0	2	1	2	2	2	0	3	barred		-	0	1.0
+Anthropic	Amazon	BARRED	0.5	3	1	3	1	3	0	3	barred		-	0	1.0
+Google	Amazon	CLEAR	3.0	0	0	0	1	2	0	3	bench	1	-	0.264	0.0
+SpaceX	Amazon	CLEAR	2.0	0	1	1	1	2	2	2	bench	6	-	0.097	0.0
+Meta	Amazon	FLAGGED	2.0	0	0	2	1	2	2	3	bench	7	-	0.018	0.0
+Microsoft	Amazon	CLEAR	2.5	0	0	0	1	3	0	2	outsider		-	0.358	0.0
+Nvidia	Amazon	CLEAR	-1.0	0	1	1	2	2	0	1	not ready		-	0	0.05
+Mistral	Amazon	CLEAR	2.0	0	0	0	1	2	0	2	bench	3	-	0.18	0.0
+Cohere	Amazon	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0	0.0
+Thinking Machines	Amazon	CLEAR	2.0	0	0	0	1	2	0	2	bench	2	-	0.277	0.0
+Reflection	Amazon	CLEAR	2.0	0	0	0	1	2	0	2	rival		-	0.393	0.0
+DeepSeek	Amazon	CLEAR	1.0	0	0	1	1	2	0	2	bench	8	-	0.011	0.0
+Moonshot	Amazon	CLEAR	1.0	0	1	1	1	2	0	2	bench	9	-	0	0.066
+Alibaba	Amazon	CLEAR	2.0	0	0	1	0	2	0	2	bench	4	-	0.126	0.0
+MiniMax	Amazon	CLEAR	2.0	0	0	1	0	2	0	2	bench	5	-	0.099	0.0
+Z.ai	Amazon	CLEAR	1.0	0	1	1	1	2	0	2	bench	10	-	0	0.076
+StepFun	Amazon	CLEAR	0.5	0	0	0	0	1	0	0	not ready		-	0	0.0
+Tencent	Amazon	CLEAR	0.5	0	0	0	1	1	0	1	not ready		-	0.036	0.0
+ByteDance	Amazon	CLEAR	1.5	0	0	0	0	1	0	1	not ready		-	0.124	0.0
+Xiaomi	Amazon	CLEAR	0.5	0	0	0	1	1	0	1	not ready		-	0.018	0.0
+Baidu	Amazon	CLEAR	-0.5	0	0	0	1	1	0	0	not ready		-	0	0.0
+OpenAI	Nvidia	BARRED	0.5	2	0	2	1	1	0	3	barred		-	0	1.0
+Anthropic	Nvidia	BARRED	1.0	2	0	2	1	1	1	3	barred		-	0.029	0.631
+Google	Nvidia	CLEAR	2.0	0	0	1	1	2	0	3	outsider		-	0.682	0.0
+SpaceX	Nvidia	BARRED	-1.5	1	0	3	1	1	0	2	barred		-	0.005	0.818
+Meta	Nvidia	FLAGGED	0.5	1	0	2	1	1	0	3	bench	3	-	0.064	0.258
+Microsoft	Nvidia	FLAGGED	0.0	0	0	2	1	2	0	2	bench	4	-	0.044	0.259
+Amazon	Nvidia	CLEAR	-1.0	0	1	1	2	2	0	1	not ready		-	0.081	0.072
+Mistral	Nvidia	BARRED	-2.5	2	0	3	2	1	0	2	barred		-	0	0.939
+Cohere	Nvidia	BARRED	-2.5	2	0	3	1	1	0	1	barred		-	0	0.939
+Thinking Machines	Nvidia	BARRED	-2.5	2	0	3	2	1	0	2	barred		-	0.003	0.941
+Reflection	Nvidia	BARRED	-2.5	2	0	3	2	1	0	2	barred		-	0	1.0
+DeepSeek	Nvidia	FLAGGED	-0.5	0	0	2	1	1	0	2	bench	5	-	0.063	0.236
+Moonshot	Nvidia	FLAGGED	-0.5	0	0	2	1	1	0	2	bench	6	-	0.043	0.241
+Alibaba	Nvidia	FLAGGED	1.0	0	0	2	0	2	0	2	bench	1	-	0.197	0.267
+MiniMax	Nvidia	FLAGGED	0.5	0	0	2	0	1	0	2	bench	2	-	0.156	0.242
+Z.ai	Nvidia	CLEAR	0.5	0	0	1	1	1	0	2	rival		-	0.426	0.229
+StepFun	Nvidia	BARRED	-2.5	0	0	3	0	1	0	0	barred		-	0	0.739
+Tencent	Nvidia	FLAGGED	-1.5	0	0	2	1	1	0	1	not ready		-	0.066	0.247
+ByteDance	Nvidia	FLAGGED	-0.5	0	0	2	0	1	0	1	not ready		-	0.048	0.242
+Xiaomi	Nvidia	CLEAR	-0.5	0	0	1	1	1	0	1	not ready		-	0.094	0.232
+Baidu	Nvidia	FLAGGED	-2.0	0	0	2	1	2	0	0	not ready		-	0	0.0
+OpenAI	Mistral	CLEAR	4.5	0	0	0	0	2	1	3	outsider		-	0.499	0.0
+Anthropic	Mistral	CLEAR	4.5	0	0	0	0	2	1	3	bench	1	-	0.246	0.0
+Google	Mistral	CLEAR	3.0	0	1	0	0	2	0	3	bench	6	-	0.052	0.0
+SpaceX	Mistral	CLEAR	3.0	0	0	0	0	2	0	2	bench	4	-	0.087	0.0
+Meta	Mistral	CLEAR	4.0	0	0	0	0	2	0	3	bench	2	swap: Mistral tests it	0.256	0.0
+Microsoft	Mistral	FLAGGED	1.0	1	0	2	0	2	0	2	bench	11	-	0.001	0.0
+Amazon	Mistral	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0.029	0.0
+Nvidia	Mistral	FLAGGED	-2.5	2	1	0	2	1	0	1	not ready		-	0	0.361
+Cohere	Mistral	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0	0.0
+Thinking Machines	Mistral	CLEAR	1.0	0	0	0	2	2	0	2	bench	10	-	0.042	0.0
+Reflection	Mistral	CLEAR	1.0	0	0	0	2	2	0	2	bench	9	-	0.052	0.0
+DeepSeek	Mistral	CLEAR	2.0	0	0	0	1	2	0	2	rival		-	0.119	0.0
+Moonshot	Mistral	CLEAR	2.0	0	0	0	1	2	0	2	bench	8	-	0.145	0.0
+Alibaba	Mistral	CLEAR	3.0	0	0	0	0	2	0	2	bench	5	-	0.081	0.0
+MiniMax	Mistral	CLEAR	3.0	0	0	0	0	2	0	2	bench	3	-	0.169	0.0
+Z.ai	Mistral	CLEAR	2.0	0	0	0	1	2	0	2	bench	7	swap: Mistral tests it	0.173	0.0
+StepFun	Mistral	CLEAR	0.5	0	0	0	0	1	0	0	not ready		-	0	0.0
+Tencent	Mistral	CLEAR	0.5	0	0	0	1	1	0	1	not ready		-	0.016	0.0
+ByteDance	Mistral	CLEAR	1.5	0	0	0	0	1	0	1	not ready		-	0.011	0.0
+Xiaomi	Mistral	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0.021	0.0
+Baidu	Mistral	CLEAR	-0.5	0	0	0	1	1	0	0	not ready		-	0	0.0
+OpenAI	Cohere	CLEAR	4.0	0	0	0	0	2	0	3	bench	2	-	0.053	0.0
+Anthropic	Cohere	CLEAR	4.0	0	0	0	0	2	0	3	bench	3	-	0.009	0.0
+Google	Cohere	CLEAR	4.0	0	0	0	0	2	0	3	outsider		-	0.488	0.0
+SpaceX	Cohere	CLEAR	3.0	0	0	0	0	2	0	2	bench	4	-	0.159	0.0
+Meta	Cohere	CLEAR	4.0	0	0	0	0	2	0	3	bench	1	-	0.318	0.0
+Microsoft	Cohere	CLEAR	3.0	0	0	0	0	2	0	2	bench	5	-	0.151	0.0
+Amazon	Cohere	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0.042	0.0
+Nvidia	Cohere	FLAGGED	-1.5	2	1	0	1	1	0	1	not ready		-	0	0.252
+Mistral	Cohere	CLEAR	2.0	0	0	0	1	2	0	2	rival		-	0.24	0.0
+Thinking Machines	Cohere	CLEAR	2.0	0	0	0	1	2	0	2	bench	9	-	0.14	0.0
+Reflection	Cohere	CLEAR	2.0	0	0	0	1	2	0	2	bench	8	-	0.171	0.0
+DeepSeek	Cohere	CLEAR	1.5	0	0	0	1	1	0	2	bench	11	-	0.01	0.0
+Moonshot	Cohere	CLEAR	1.5	0	0	0	1	1	0	2	bench	12	-	0.009	0.0
+Alibaba	Cohere	CLEAR	2.5	0	0	0	0	1	0	2	bench	7	-	0.019	0.0
+MiniMax	Cohere	CLEAR	2.5	0	0	0	0	1	0	2	bench	6	-	0.128	0.0
+Z.ai	Cohere	CLEAR	1.5	0	0	0	1	1	0	2	bench	10	-	0.015	0.0
+StepFun	Cohere	CLEAR	0.5	0	0	0	0	1	0	0	not ready		-	0	0.0
+Tencent	Cohere	CLEAR	0.5	0	0	0	1	1	0	1	not ready		-	0.018	0.0
+ByteDance	Cohere	CLEAR	1.5	0	0	0	0	1	0	1	not ready		-	0.023	0.0
+Xiaomi	Cohere	CLEAR	0.5	0	0	0	1	1	0	1	not ready		-	0.007	0.0
+Baidu	Cohere	CLEAR	-0.5	0	0	0	1	1	0	0	not ready		-	0	0.0
+OpenAI	Thinking Machines	CLEAR	4.0	0	0	0	0	2	0	3	bench	1	-	0.236	0.0
+Anthropic	Thinking Machines	CLEAR	4.0	0	0	0	0	2	0	3	bench	2	-	0.046	0.0
+Google	Thinking Machines	CLEAR	3.0	0	1	0	0	2	0	3	bench	7	-	0.016	0.0
+SpaceX	Thinking Machines	CLEAR	3.0	0	0	0	0	2	0	2	bench	5	swap: Thinking Machines tests it	0.189	0.0
+Meta	Thinking Machines	CLEAR	4.0	0	0	0	0	2	0	3	outsider		-	0.352	0.0
+Microsoft	Thinking Machines	CLEAR	3.0	0	0	0	0	2	0	2	bench	4	-	0.233	0.0
+Amazon	Thinking Machines	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0.064	0.0
+Nvidia	Thinking Machines	FLAGGED	-2.5	2	1	0	2	1	0	1	not ready		-	0	0.381
+Mistral	Thinking Machines	CLEAR	1.0	0	0	0	2	2	0	2	bench	11	-	0.049	0.0
+Cohere	Thinking Machines	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0	0.0
+Reflection	Thinking Machines	CLEAR	1.0	0	0	0	2	2	0	2	bench	10	-	0.076	0.0
+DeepSeek	Thinking Machines	CLEAR	2.0	0	0	0	1	2	0	2	rival		-	0.118	0.0
+Moonshot	Thinking Machines	CLEAR	2.0	0	0	0	1	2	0	2	bench	9	-	0.066	0.0
+Alibaba	Thinking Machines	CLEAR	3.0	0	0	0	0	2	0	2	bench	6	-	0.113	0.0
+MiniMax	Thinking Machines	CLEAR	3.0	0	0	0	0	2	0	2	bench	3	-	0.247	0.0
+Z.ai	Thinking Machines	CLEAR	2.0	0	0	0	1	2	0	2	bench	8	-	0.122	0.0
+StepFun	Thinking Machines	CLEAR	0.5	0	0	0	0	1	0	0	not ready		-	0	0.0
+Tencent	Thinking Machines	CLEAR	0.5	0	0	0	1	1	0	1	not ready		-	0.029	0.0
+ByteDance	Thinking Machines	CLEAR	1.5	0	0	0	0	1	0	1	not ready		-	0.028	0.0
+Xiaomi	Thinking Machines	CLEAR	0.5	0	0	0	1	1	0	1	not ready		-	0.016	0.0
+Baidu	Thinking Machines	CLEAR	-0.5	0	0	0	1	1	0	0	not ready		-	0	0.0
+OpenAI	Reflection	CLEAR	4.0	0	0	0	0	2	0	3	bench	1	-	0.295	0.0
+Anthropic	Reflection	CLEAR	4.0	0	0	0	0	2	0	3	bench	2	-	0.059	0.0
+Google	Reflection	CLEAR	3.0	0	1	0	0	2	0	3	bench	6	-	0.019	0.0
+SpaceX	Reflection	FLAGGED	1.0	0	2	0	0	2	0	2	bench	11	-	0.001	0.0
+Meta	Reflection	CLEAR	4.0	0	0	0	0	2	0	3	outsider		-	0.348	0.0
+Microsoft	Reflection	CLEAR	3.0	0	0	0	0	2	0	2	bench	3	swap: Reflection tests it	0.216	0.0
+Amazon	Reflection	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0.048	0.0
+Nvidia	Reflection	FLAGGED	-2.5	2	1	0	2	1	0	1	not ready		-	0	0.244
+Mistral	Reflection	CLEAR	1.0	0	0	0	2	2	0	2	bench	10	-	0.032	0.0
+Cohere	Reflection	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0	0.0
+Thinking Machines	Reflection	CLEAR	1.0	0	0	0	2	2	0	2	bench	9	-	0.044	0.0
+DeepSeek	Reflection	CLEAR	2.0	0	0	0	1	2	0	2	rival		-	0.199	0.0
+Moonshot	Reflection	CLEAR	2.0	0	0	0	1	2	0	2	bench	8	-	0.054	0.0
+Alibaba	Reflection	CLEAR	3.0	0	0	0	0	2	0	2	bench	4	swap: Reflection tests it	0.214	0.0
+MiniMax	Reflection	CLEAR	3.0	0	0	0	0	2	0	2	bench	5	-	0.185	0.0
+Z.ai	Reflection	CLEAR	2.0	0	0	0	1	2	0	2	bench	7	-	0.225	0.0
+StepFun	Reflection	CLEAR	0.5	0	0	0	0	1	0	0	not ready		-	0	0.0
+Tencent	Reflection	CLEAR	0.5	0	0	0	1	1	0	1	not ready		-	0.024	0.0
+ByteDance	Reflection	CLEAR	1.5	0	0	0	0	1	0	1	not ready		-	0.025	0.0
+Xiaomi	Reflection	CLEAR	0.5	0	0	0	1	1	0	1	not ready		-	0.013	0.0
+Baidu	Reflection	CLEAR	-0.5	0	0	0	1	1	0	0	not ready		-	0	0.0
+OpenAI	DeepSeek	CLEAR	5.5	0	0	0	0	3	2	3	outsider		-	0.512	0.0
+Anthropic	DeepSeek	CLEAR	5.5	0	0	0	0	3	2	3	bench	1	swap: DeepSeek tests it	0.403	0.0
+Google	DeepSeek	CLEAR	4.5	0	0	0	0	3	0	3	bench	2	-	0.176	0.0
+SpaceX	DeepSeek	CLEAR	3.0	0	0	0	0	2	0	2	bench	4	-	0.014	0.0
+Meta	DeepSeek	CLEAR	4.0	0	0	0	0	2	0	3	bench	3	-	0.184	0.0
+Microsoft	DeepSeek	CLEAR	2.0	0	0	1	0	2	0	2	bench	9	-	0.001	0.0
+Amazon	DeepSeek	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0.008	0.0
+Nvidia	DeepSeek	CLEAR	-0.5	0	1	0	1	1	0	1	not ready		-	0	0.0
+Mistral	DeepSeek	CLEAR	2.0	0	0	0	1	2	0	2	bench	6	swap: DeepSeek tests it	0.172	0.0
+Cohere	DeepSeek	CLEAR	0.5	0	0	0	1	1	0	1	not ready		-	0	0.0
+Thinking Machines	DeepSeek	CLEAR	2.0	0	0	0	1	2	0	2	bench	8	swap: DeepSeek tests it	0.057	0.0
+Reflection	DeepSeek	CLEAR	2.0	0	0	0	1	2	0	2	bench	7	swap: DeepSeek tests it	0.159	0.0
+Moonshot	DeepSeek	CLEAR	2.5	0	0	0	1	3	0	2	rival		-	0.149	0.0
+Alibaba	DeepSeek	CLEAR	1.5	0	0	1	1	3	0	2	bench	11	-	0.011	0.0
+MiniMax	DeepSeek	CLEAR	2.5	0	0	0	1	3	0	2	bench	5	-	0.087	0.0
+Z.ai	DeepSeek	CLEAR	1.5	0	0	0	2	3	0	2	bench	10	-	0.048	0.0
+StepFun	DeepSeek	CLEAR	1.5	0	0	0	0	3	0	0	not ready		-	0	0.0
+Tencent	DeepSeek	FLAGGED	-1.5	2	0	1	2	3	0	1	not ready		-	0	0.239
+ByteDance	DeepSeek	CLEAR	0.5	0	0	1	1	3	0	1	not ready		-	0.011	0.0
+Xiaomi	DeepSeek	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0.008	0.0
+Baidu	DeepSeek	CLEAR	-1.0	0	0	1	2	3	1	0	not ready		-	0	0.0
+OpenAI	Moonshot	CLEAR	5.5	0	0	0	0	3	2	3	outsider		-	0.611	0.0
+Anthropic	Moonshot	CLEAR	5.5	0	0	0	0	3	2	3	bench	1	-	0.427	0.0
+Google	Moonshot	CLEAR	4.0	0	0	0	0	2	0	3	bench	3	swap: Moonshot tests it	0.079	0.0
+SpaceX	Moonshot	CLEAR	2.0	0	0	1	0	2	0	2	bench	9	-	0	0.253
+Meta	Moonshot	CLEAR	4.0	0	0	0	0	2	0	3	bench	2	-	0.191	0.0
+Microsoft	Moonshot	CLEAR	3.0	0	0	0	0	2	0	2	bench	5	-	0.003	0.0
+Amazon	Moonshot	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0.005	0.0
+Nvidia	Moonshot	CLEAR	-0.5	0	1	1	1	1	0	1	not ready		-	0	0.0
+Mistral	Moonshot	CLEAR	2.0	0	0	0	1	2	0	2	bench	7	-	0.131	0.0
+Cohere	Moonshot	CLEAR	0.5	0	0	0	1	1	0	1	not ready		-	0	0.0
+Thinking Machines	Moonshot	CLEAR	1.0	0	0	1	1	2	0	2	bench	10	-	0.016	0.0
+Reflection	Moonshot	CLEAR	2.0	0	0	0	1	2	0	2	bench	8	-	0.05	0.0
+DeepSeek	Moonshot	CLEAR	2.5	0	0	0	1	3	0	2	bench	6	swap: Moonshot tests it	0.1	0.0
+Alibaba	Moonshot	BARRED	0.5	3	1	1	0	3	0	2	barred		-	0	0.792
+MiniMax	Moonshot	CLEAR	3.5	0	0	0	0	3	0	2	bench	4	swap: Moonshot tests it	0.196	0.0
+Z.ai	Moonshot	CLEAR	2.5	0	0	0	1	3	0	2	rival		-	0.153	0.0
+StepFun	Moonshot	CLEAR	1.5	0	0	0	0	3	0	0	not ready		-	0	0.0
+Tencent	Moonshot	FLAGGED	-0.5	2	0	1	1	3	0	1	not ready		-	0.001	0.251
+ByteDance	Moonshot	CLEAR	1.5	0	0	1	0	3	0	1	not ready		-	0.021	0.0
+Xiaomi	Moonshot	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0.016	0.0
+Baidu	Moonshot	CLEAR	0.5	0	0	0	1	3	0	0	not ready		-	0	0.0
+OpenAI	Alibaba	CLEAR	3.0	0	1	0	1	2	2	3	rival		-	0.314	0.0
+Anthropic	Alibaba	CLEAR	3.0	0	1	0	1	2	2	3	bench	2	swap: Alibaba tests it	0.217	0.0
+Google	Alibaba	CLEAR	2.0	0	1	0	1	2	0	3	bench	4	-	0.108	0.0
+SpaceX	Alibaba	CLEAR	2.0	0	0	0	1	2	0	2	bench	3	-	0.163	0.0
+Meta	Alibaba	CLEAR	2.0	0	0	1	1	2	0	3	bench	6	swap: Alibaba tests it	0.051	0.0
+Microsoft	Alibaba	CLEAR	2.0	0	0	0	1	2	0	2	bench	5	-	0.061	0.0
+Amazon	Alibaba	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0.029	0.0
+Nvidia	Alibaba	CLEAR	1.0	0	1	1	0	2	0	1	not ready		-	0	0.059
+Mistral	Alibaba	CLEAR	3.0	0	0	0	0	2	0	2	bench	1	-	0.383	0.0
+Cohere	Alibaba	CLEAR	1.5	0	0	0	0	1	0	1	not ready		-	0	0.0
+Thinking Machines	Alibaba	CLEAR	2.0	0	0	1	0	2	0	2	bench	7	-	0.044	0.0
+Reflection	Alibaba	CLEAR	3.0	0	0	0	0	2	0	2	outsider		-	0.44	0.0
+DeepSeek	Alibaba	CLEAR	1.5	0	0	1	1	3	0	2	bench	9	-	0.072	0.0
+Moonshot	Alibaba	BARRED	0.5	3	1	3	0	3	0	2	barred		-	0	1.0
+MiniMax	Alibaba	BARRED	-1.5	3	1	3	2	3	0	2	barred		-	0	1.0
+Z.ai	Alibaba	CLEAR	2.0	1	0	1	1	3	1	2	bench	8	-	0.008	0.049
+StepFun	Alibaba	CLEAR	-0.5	0	0	1	1	3	0	0	not ready		-	0	0.0
+Tencent	Alibaba	CLEAR	1.0	0	0	1	1	3	1	1	not ready		-	0.031	0.0
+ByteDance	Alibaba	CLEAR	0.5	0	0	1	2	3	2	1	not ready		-	0.037	0.0
+Xiaomi	Alibaba	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0.044	0.0
+Baidu	Alibaba	CLEAR	0.5	0	0	0	1	3	0	0	not ready		-	0	0.0
+OpenAI	MiniMax	CLEAR	3.0	0	0	0	1	2	0	3	bench	4	-	0.128	0.0
+Anthropic	MiniMax	CLEAR	4.0	0	0	0	1	2	2	3	rival		-	0.523	0.0
+Google	MiniMax	CLEAR	3.0	0	0	0	1	2	0	3	bench	5	swap: MiniMax tests it	0.11	0.0
+SpaceX	MiniMax	CLEAR	2.0	0	0	0	1	2	0	2	bench	9	-	0.115	0.0
+Meta	MiniMax	CLEAR	3.0	0	0	0	1	2	0	3	bench	6	-	0.094	0.0
+Microsoft	MiniMax	CLEAR	1.5	0	0	0	1	1	0	2	bench	10	-	0.033	0.0
+Amazon	MiniMax	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0.032	0.0
+Nvidia	MiniMax	CLEAR	0.5	0	1	1	0	1	0	1	not ready		-	0	0.0
+Mistral	MiniMax	CLEAR	3.0	0	0	0	0	2	0	2	bench	3	-	0.129	0.0
+Cohere	MiniMax	CLEAR	1.5	0	0	0	0	1	0	1	not ready		-	0	0.0
+Thinking Machines	MiniMax	CLEAR	3.0	0	0	0	0	2	0	2	bench	2	-	0.152	0.0
+Reflection	MiniMax	CLEAR	3.0	0	0	0	0	2	0	2	bench	1	-	0.231	0.0
+DeepSeek	MiniMax	CLEAR	2.5	0	0	0	1	3	0	2	bench	7	-	0.087	0.0
+Moonshot	MiniMax	CLEAR	3.5	0	0	0	0	3	0	2	outsider		-	0.276	0.0
+Alibaba	MiniMax	BARRED	-1.5	3	1	1	2	3	0	2	barred		-	0	1.0
+Z.ai	MiniMax	CLEAR	2.5	0	0	0	1	3	0	2	bench	8	-	0.028	0.0
+StepFun	MiniMax	CLEAR	0.5	0	0	0	1	3	0	0	not ready		-	0	0.0
+Tencent	MiniMax	FLAGGED	-0.5	2	0	1	1	3	0	1	not ready		-	0	0.0
+ByteDance	MiniMax	CLEAR	0.5	0	0	0	2	3	0	1	not ready		-	0.008	0.0
+Xiaomi	MiniMax	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0.055	0.0
+Baidu	MiniMax	CLEAR	0.0	0	0	0	1	2	0	0	not ready		-	0	0.0
+OpenAI	Z.ai	CLEAR	4.5	0	0	0	0	3	0	3	bench	2	swap: Z.ai tests it	0.234	0.0
+Anthropic	Z.ai	CLEAR	5.0	0	0	0	0	2	2	3	outsider		-	0.478	0.0
+Google	Z.ai	CLEAR	4.5	0	0	0	0	3	0	3	bench	1	-	0.281	0.0
+SpaceX	Z.ai	CLEAR	3.0	0	0	0	0	2	0	2	bench	4	-	0.031	0.0
+Meta	Z.ai	CLEAR	4.0	0	0	0	0	2	0	3	bench	3	-	0.228	0.0
+Microsoft	Z.ai	CLEAR	3.0	0	0	0	0	2	0	2	bench	5	barred from both seated testers	0.014	0.0
+Amazon	Z.ai	CLEAR	0.0	0	0	1	1	2	0	1	not ready		-	0.008	0.0
+Nvidia	Z.ai	CLEAR	-0.5	0	1	1	1	1	0	1	not ready		-	0	0.0
+Mistral	Z.ai	CLEAR	2.0	0	0	0	1	2	0	2	rival		-	0.196	0.0
+Cohere	Z.ai	CLEAR	0.5	0	0	0	1	1	0	1	not ready		-	0	0.0
+Thinking Machines	Z.ai	CLEAR	1.0	0	0	1	1	2	0	2	bench	11	-	0.022	0.0
+Reflection	Z.ai	CLEAR	2.0	0	0	0	1	2	0	2	bench	8	-	0.235	0.0
+DeepSeek	Z.ai	CLEAR	1.5	0	0	0	2	3	0	2	bench	10	-	0.054	0.0
+Moonshot	Z.ai	CLEAR	2.5	0	0	0	1	3	0	2	bench	6	swap: Z.ai tests it	0.167	0.0
+Alibaba	Z.ai	CLEAR	2.0	1	1	1	1	3	1	2	bench	9	-	0.001	0.051
+MiniMax	Z.ai	CLEAR	2.5	0	0	0	1	3	0	2	bench	7	-	0.035	0.0
+StepFun	Z.ai	CLEAR	1.5	0	0	0	0	3	0	0	not ready		-	0	0.0
+Tencent	Z.ai	FLAGGED	-1.5	2	0	1	2	3	0	1	not ready		-	0	0.0
+ByteDance	Z.ai	CLEAR	0.5	0	0	1	1	3	0	1	not ready		-	0.001	0.0
+Xiaomi	Z.ai	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0.018	0.0
+Baidu	Z.ai	CLEAR	-0.5	0	0	0	2	3	0	0	not ready		-	0	0.0
+OpenAI	StepFun	CLEAR	3.0	0	0	0	1	2	0	3	bench	5	-	0.105	0.0
+Anthropic	StepFun	CLEAR	3.0	0	0	0	1	2	0	3	bench	4	-	0.168	0.0
+Google	StepFun	CLEAR	3.0	0	0	0	1	2	0	3	bench	3	-	0.238	0.0
+SpaceX	StepFun	CLEAR	2.0	0	0	0	1	2	0	2	bench	10	-	0.119	0.0
+Meta	StepFun	CLEAR	3.0	0	0	0	1	2	0	3	bench	6	-	0.086	0.0
+Microsoft	StepFun	CLEAR	1.5	0	0	0	1	1	0	2	bench	11	-	0.062	0.0
+Amazon	StepFun	CLEAR	1.5	0	0	0	0	1	0	1	not ready		-	0.013	0.0
+Nvidia	StepFun	CLEAR	0.5	0	1	0	0	1	0	1	not ready		-	0	0.0
+Mistral	StepFun	CLEAR	2.5	0	0	0	0	1	0	2	bench	9	-	0.029	0.0
+Cohere	StepFun	CLEAR	1.5	0	0	0	0	1	0	1	not ready		-	0	0.0
+Thinking Machines	StepFun	CLEAR	2.5	0	0	0	0	1	0	2	bench	8	-	0.049	0.0
+Reflection	StepFun	CLEAR	2.5	0	0	0	0	1	0	2	bench	7	-	0.056	0.0
+DeepSeek	StepFun	CLEAR	3.5	0	0	0	0	3	0	2	bench	1	-	0.263	0.0
+Moonshot	StepFun	CLEAR	3.5	0	0	0	0	3	0	2	bench	2	-	0.233	0.0
+Alibaba	StepFun	CLEAR	1.5	0	0	1	1	3	0	2	bench	12	-	0.039	0.0
+MiniMax	StepFun	CLEAR	2.5	0	0	0	1	3	0	2	rival		-	0.124	0.0
+Z.ai	StepFun	CLEAR	3.5	0	0	0	0	3	0	2	outsider		-	0.321	0.0
+Tencent	StepFun	FLAGGED	0.5	2	1	1	0	3	0	1	not ready		-	0.003	0.359
+ByteDance	StepFun	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0.047	0.0
+Xiaomi	StepFun	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0.044	0.0
+Baidu	StepFun	CLEAR	1.0	0	0	0	0	2	0	0	not ready		-	0	0.0
+OpenAI	Tencent	CLEAR	3.0	0	1	0	0	2	0	3	bench	4	-	0.058	0.0
+Anthropic	Tencent	CLEAR	4.0	0	0	0	0	2	0	3	bench	1	-	0.288	0.0
+Google	Tencent	CLEAR	3.0	0	1	0	0	2	0	3	bench	3	-	0.118	0.0
+SpaceX	Tencent	CLEAR	3.0	0	0	0	0	2	0	2	bench	2	-	0.237	0.0
+Meta	Tencent	CLEAR	4.0	0	0	0	0	2	0	3	outsider		-	0.384	0.0
+Microsoft	Tencent	CLEAR	1.5	0	1	0	0	1	0	2	bench	8	-	0.003	0.0
+Amazon	Tencent	CLEAR	0.5	0	0	0	1	1	0	1	not ready		-	0.047	0.0
+Nvidia	Tencent	CLEAR	-0.5	0	1	0	1	1	0	1	not ready		-	0	0.0
+Mistral	Tencent	CLEAR	1.5	0	0	0	1	1	0	2	bench	7	-	0.171	0.0
+Cohere	Tencent	CLEAR	0.5	0	0	0	1	1	0	1	not ready		-	0	0.0
+Thinking Machines	Tencent	CLEAR	1.5	0	0	0	1	1	0	2	rival		-	0.176	0.0
+Reflection	Tencent	CLEAR	1.5	0	0	0	1	1	0	2	bench	6	-	0.196	0.0
+DeepSeek	Tencent	FLAGGED	-0.5	2	1	1	2	3	0	2	bench	11	-	0	0.449
+Moonshot	Tencent	FLAGGED	0.5	2	1	1	1	3	0	2	bench	9	-	0.007	0.528
+Alibaba	Tencent	CLEAR	2.0	0	0	1	1	3	1	2	bench	5	-	0.098	0.0
+MiniMax	Tencent	FLAGGED	0.5	2	0	1	1	3	0	2	bench	10	-	0.001	0.0
+Z.ai	Tencent	FLAGGED	-0.5	2	1	1	2	3	0	2	bench	12	-	0	0.442
+StepFun	Tencent	BARRED	-0.5	2	0	2	0	3	0	0	barred		-	0	0.677
+ByteDance	Tencent	CLEAR	2.5	0	0	0	1	3	2	1	not ready		-	0.133	0.0
+Xiaomi	Tencent	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0.086	0.0
+Baidu	Tencent	CLEAR	0.0	0	0	0	2	3	1	0	not ready		-	0	0.0
+OpenAI	ByteDance	CLEAR	2.0	0	1	0	1	2	0	3	bench	7	-	0.053	0.0
+Anthropic	ByteDance	CLEAR	3.0	0	0	0	1	2	0	3	bench	1	-	0.193	0.0
+Google	ByteDance	CLEAR	3.0	0	0	0	1	2	0	3	rival		-	0.347	0.0
+SpaceX	ByteDance	CLEAR	2.0	0	0	0	1	2	0	2	bench	6	barred from both seated testers	0.088	0.0
+Meta	ByteDance	CLEAR	3.0	0	0	0	1	2	0	3	bench	2	-	0.183	0.0
+Microsoft	ByteDance	CLEAR	0.5	0	1	0	1	1	0	2	bench	12	-	0.001	0.0
+Amazon	ByteDance	CLEAR	1.5	0	0	0	0	1	0	1	not ready		-	0.049	0.0
+Nvidia	ByteDance	CLEAR	0.5	0	1	0	0	1	0	1	not ready		-	0	0.0
+Mistral	ByteDance	CLEAR	2.5	0	0	0	0	1	0	2	bench	4	-	0.176	0.0
+Cohere	ByteDance	CLEAR	1.5	0	0	0	0	1	0	1	not ready		-	0	0.0
+Thinking Machines	ByteDance	CLEAR	2.5	0	0	0	0	1	0	2	bench	3	-	0.188	0.0
+Reflection	ByteDance	CLEAR	2.5	0	0	0	0	1	0	2	outsider		-	0.261	0.0
+DeepSeek	ByteDance	CLEAR	1.5	0	1	1	1	3	0	2	bench	9	-	0.035	0.225
+Moonshot	ByteDance	CLEAR	2.5	0	1	1	0	3	0	2	bench	5	-	0.055	0.264
+Alibaba	ByteDance	CLEAR	1.5	0	0	1	2	3	2	2	bench	8	-	0.103	0.0
+MiniMax	ByteDance	CLEAR	1.5	0	0	0	2	3	0	2	bench	10	-	0.024	0.0
+Z.ai	ByteDance	CLEAR	1.5	0	1	1	1	3	0	2	bench	11	-	0.001	0.233
+StepFun	ByteDance	CLEAR	0.0	0	0	0	1	2	0	0	not ready		-	0	0.0
+Tencent	ByteDance	CLEAR	2.5	0	0	0	1	3	2	1	not ready		-	0.151	0.0
+Xiaomi	ByteDance	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0.094	0.0
+Baidu	ByteDance	CLEAR	0.5	0	0	0	1	3	0	0	not ready		-	0	0.0
+OpenAI	Xiaomi	CLEAR	4.0	0	0	0	0	2	0	3	bench	3	-	0.024	0.0
+Anthropic	Xiaomi	CLEAR	5.0	0	0	0	0	2	2	3	outsider		-	0.672	0.0
+Google	Xiaomi	CLEAR	4.0	0	0	0	0	2	0	3	bench	2	-	0.126	0.0
+SpaceX	Xiaomi	CLEAR	3.0	0	0	0	0	2	0	2	bench	5	-	0.056	0.0
+Meta	Xiaomi	CLEAR	4.0	0	0	0	0	2	0	3	bench	1	-	0.219	0.0
+Microsoft	Xiaomi	CLEAR	2.5	0	0	0	0	1	0	2	bench	7	barred from both seated testers	0.018	0.0
+Amazon	Xiaomi	CLEAR	0.5	0	0	0	1	1	0	1	not ready		-	0.009	0.0
+Nvidia	Xiaomi	CLEAR	-0.5	0	1	0	1	1	0	1	not ready		-	0	0.0
+Mistral	Xiaomi	CLEAR	2.0	0	0	0	1	2	0	2	rival		-	0.153	0.0
+Cohere	Xiaomi	CLEAR	0.5	0	0	0	1	1	0	1	not ready		-	0	0.0
+Thinking Machines	Xiaomi	CLEAR	1.5	0	0	0	1	1	0	2	bench	12	-	0.056	0.0
+Reflection	Xiaomi	CLEAR	1.5	0	0	0	1	1	0	2	bench	11	-	0.062	0.0
+DeepSeek	Xiaomi	CLEAR	2.0	0	0	0	1	2	0	2	bench	8	-	0.088	0.0
+Moonshot	Xiaomi	CLEAR	2.0	0	0	0	1	2	0	2	bench	10	-	0.077	0.0
+Alibaba	Xiaomi	CLEAR	3.0	0	0	0	0	2	0	2	bench	6	-	0.04	0.0
+MiniMax	Xiaomi	CLEAR	3.0	0	0	0	0	2	0	2	bench	4	-	0.216	0.0
+Z.ai	Xiaomi	CLEAR	2.0	0	0	0	1	2	0	2	bench	9	-	0.082	0.0
+StepFun	Xiaomi	CLEAR	1.0	0	0	0	0	2	0	0	not ready		-	0	0.0
+Tencent	Xiaomi	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0.063	0.0
+ByteDance	Xiaomi	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0.039	0.0
+Baidu	Xiaomi	CLEAR	0.5	0	0	0	1	3	0	0	not ready		-	0	0.0
+OpenAI	Baidu	CLEAR	4.0	0	1	0	0	2	2	3	bench	1	-	0.238	0.0
+Anthropic	Baidu	CLEAR	3.5	0	0	0	0	1	0	3	bench	3	-	0.074	0.0
+Google	Baidu	CLEAR	4.0	0	1	0	0	2	2	3	outsider		-	0.548	0.0
+SpaceX	Baidu	CLEAR	2.5	0	0	0	0	1	0	2	bench	5	-	0.058	0.0
+Meta	Baidu	CLEAR	3.5	0	0	0	0	1	0	3	bench	2	-	0.139	0.0
+Microsoft	Baidu	CLEAR	2.5	0	0	0	0	1	0	2	bench	4	-	0.061	0.0
+Amazon	Baidu	CLEAR	0.5	0	0	0	1	1	0	1	not ready		-	0.021	0.0
+Nvidia	Baidu	CLEAR	0.0	0	1	0	1	2	0	1	not ready		-	0	0.0
+Mistral	Baidu	CLEAR	1.5	0	0	0	1	1	0	2	bench	11	-	0.047	0.0
+Cohere	Baidu	CLEAR	0.5	0	0	0	1	1	0	1	not ready		-	0	0.0
+Thinking Machines	Baidu	CLEAR	1.5	0	0	0	1	1	0	2	bench	10	-	0.058	0.0
+Reflection	Baidu	CLEAR	1.5	0	0	0	1	1	0	2	bench	9	-	0.074	0.0
+DeepSeek	Baidu	CLEAR	2.0	0	0	0	2	3	1	2	bench	7	-	0.208	0.0
+Moonshot	Baidu	CLEAR	2.5	0	0	0	1	3	0	2	rival		-	0.251	0.0
+Alibaba	Baidu	CLEAR	2.5	0	0	0	1	3	0	2	bench	6	-	0.018	0.0
+MiniMax	Baidu	CLEAR	2.0	0	0	0	1	2	0	2	bench	8	-	0.016	0.0
+Z.ai	Baidu	CLEAR	1.5	0	0	0	2	3	0	2	bench	12	-	0.006	0.0
+StepFun	Baidu	CLEAR	1.0	0	0	0	0	2	0	0	not ready		-	0	0.0
+Tencent	Baidu	CLEAR	1.0	0	0	0	2	3	1	1	not ready		-	0.075	0.0
+ByteDance	Baidu	CLEAR	1.5	0	0	0	1	3	0	1	not ready		-	0.01	0.0
+Xiaomi	Baidu	CLEAR	1.5	0	0	0	1	3	0	1	not ready		-	0.098	0.0

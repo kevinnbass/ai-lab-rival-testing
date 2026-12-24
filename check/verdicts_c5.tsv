@@ -1,0 +1,74 @@
+item	verdict	source	correction
+1 c3-W3/W1 one barred pair, "1 of the 108"	CONFIRMED WITH A QUALIFICATION	Map feet say 3 of 120 and name the three; page/index.html Sources still prints "The one barred pair across the Pacific is DeepSeek testing Nvidia" (from figure/claims_wide.tsv W3)	Taken up on the maps: YES. On the page: NO. Rewrite claims_wide.tsv and rebuild the page
+1 c3-W2 worst case 12, not 11	CONFIRMED	own count, hi column: 12 of 120, 21 of 66	YES
+1 c3-W4 Baidu left out	CONFIRMED	METHOD 1.9 (2); s1-015; labs.tsv has ten China-based labs	YES
+1 c3-W6 Tencent licence limits	NOT SUPPORTED	k4-128: "a model-as-a-service business above $50 million needs a written licence before ANY use" (collector’s note); k4-129; nothing in METHOD; Meta still tests Tencent; foot: "can be tested today without its maker"	NO, and no reason given. Add the licence limit or give the reason in METHOD
+1 c3-W7 agreement of governments, too broad	CONFIRMED WITH A QUALIFICATION	Foot now says "motive, not permission"; page Sources still prints "would need the two governments to agree"; METHOD 1.6 (3) unchanged	PARTLY
+1 c3-W10 Moonshot-Alibaba on old or unnamed sources	CONFIRMED WITH A QUALIFICATION	Basis says "today’s share unknown"; not on the figure or in METHOD 1.9/1.10; page Sources says "about 36% of Moonshot by March 2024"	PARTLY
+1 c3 score Moonshot-Nvidia 3	CONFIRMED	scores.tsv 2,3,3	YES (but see item 2, MiniMax and Moonshot)
+1 c3 score StepFun-Nvidia 3	CONFIRMED	scores.tsv 2,3,3	YES
+1 c3 score MiniMax-Nvidia 2	CONFIRMED WITH A QUALIFICATION	c3 asked for 2; stored 1,3,3; METHOD 1.10 (1) gives the median, not why c3’s reason (Huawei and Alibaba chips) fails	NO; the reason is not answered
+1 c3 Moonshot-Amazon PAID 1,1,2 and NEEDS 1,1,2	CONFIRMED	scores.tsv both 1,1,2; s1-010	YES
+1 c3 OpenAI/Google-Tencent PAID 0,1,1	CONFIRMED	scores.tsv PAID 0,1,1	YES
+1 METHOD 1.9 (4) for NEEDS of Tencent towards OpenAI and Google	WRONG	1.9 (4) covers "PAID and NEEDS" and "units of Tencent and Baidu": 1, low 0. Stored: Baidu 0,1,1 but Tencent 0,0,1, on the same sentence of the same page	Tencent NEEDS OpenAI and Google 0,1,1. Tencent does not test, so no seat moves
+1 c3 score StepFun-Tencent NEEDS 1	CONFIRMED WITH A QUALIFICATION	stored 1,2,3; both blind scorers (b5, b6) gave 2 again; METHOD does not mention it	NO; rescored and refused without a reason in METHOD
+1 c3 FEUD Moonshot-ByteDance, DeepSeek-ByteDance 0; Alibaba-Tencent 1	CONFIRMED	base values 0, 0 and 1 in scores.tsv; METHOD 1.9 (3)	YES
+1 c3 Moonshot’s and Alibaba’s denials left out	CONFIRMED WITH A QUALIFICATION	Foot: "Moonshot denies it"; Alibaba’s reported denial absent	PARTLY
+1 c4-S4 substitutes have no room	CONFIRMED	"A substitute may first have to give up a seat"; full map: 10 of 14 testers hold four	YES
+1 c4-S5 barred column omits unfit labs	CONFIRMED	"Barred lists name only labs fit to test"; METHOD 1.9 (5). Amazon still does not show in Anthropic’s row	YES, by a footnote
+1 c4-S1/S2 two testers of one kind	CONFIRMED	full map now has none; west foot names Nvidia, Mistral, Reflection	YES
+1 c4-S7 bare counts mislead	CONFIRMED	page: "Ties move seats too, so a low count doesn’t always mean the change mattered"	YES
+1 c4 look: foot too wide, pale orange not in legend	CONFIRMED	both PNGs: foot inside the table; legend "Pale, either color"	YES
+2 NEEDS MiniMax-Nvidia 3	WRONG	METHOD 1.9 (1): 2 when another maker’s chips are "shown in use for its own models". helpers/k2/pages/mm-aus.txt: M4 "runs on Huawei Ascend 950DT"; "inference stack is optimized for the Huawei 950DT and Alibaba’s Zhenwu M890"; helpers/h4/pages/mm-m4ci.txt has the 950DT speed "per the technical report". No fact row holds this; b5 wrote "Nothing in the facts shows another maker’s chips in use". Own basis text: "Nvidia chips, others beside them"	2 (range 1 to 3), as Microsoft gets for running its model on its own chip
+2 NEEDS Moonshot-Nvidia 3	WRONG	helpers/h6/pages/kimi32.txt, Moonshot’s own blog: K3.2 Flash "adapted and optimized on a variety of chips (including Huawei Ascend 950DT and T-Head Zhenwu M890)". No fact row; basis says "no other maker known"	2 (range 2 to 3) on the reading used for Microsoft
+2 NEEDS Microsoft-Nvidia 2	CONFIRMED WITH A QUALIFICATION	s1-008: developed on Nvidia systems; s1-009: runs on MAIA-200. The 2 rests on running, not training. Basis printed in the page pop-up is stale: "runs Nvidia computing for others; no figure"	Holds only if MiniMax and Moonshot also get 2. If only training counts, Microsoft is 3 and barred (17 of 66). Fix the basis
+2 NEEDS Meta-Nvidia 2	CONFIRMED WITH A QUALIFICATION	h3-076: AMD shipments "expected to begin in 2H 2026"; TPU rental reported for training (helpers/h2/pages/siliconangle_meta.html.txt, anonymous sources); no page I read shows them in use; b5 and b6 say the same	2 is lenient by the letter of 1.9; at 3 Meta could not test Nvidia on the west map
+2 NEEDS Amazon-Nvidia 2, Google-Nvidia 1	CONFIRMED WITH A QUALIFICATION	Same evidence: Nvidia chips bought for the cloud, own chips, no own model shown on Nvidia. b5 gave both 1	One value for both; 1 fits 1.9. No seat changes: Amazon does not test
+2 NEEDS OpenAI-Nvidia 3	CONFIRMED	h1-029 "training fleet and the majority of our inference stack". If other chips for the rest count, 2; barred either way by other ties	-
+2 NEEDS Anthropic-Nvidia 2	CONFIRMED	s0-013: one of four chip families it uses; still barred (OWN 2 and NEEDS 2)	-
+2 NEEDS SpaceX-Nvidia 3	CONFIRMED	h2-037, press relay of Musk: "exclusively"	-
+2 NEEDS Mistral-Nvidia 3	CONFIRMED	s0-042 "trained from scratch on 3,800 NVIDIA Grace Blackwell GPUs"	-
+2 NEEDS Cohere-Nvidia 3	CONFIRMED WITH A QUALIFICATION	s1-007 "We train all our models on our NVIDIA H100 GPU cluster"; basis still says "no figure read"	Score right; fix the basis
+2 NEEDS Thinking Machines-Nvidia 3	CONFIRMED	s0-028; also its own page, helpers/k1/pages/inkling.txt: "68 hours on NVIDIA GB300 NVL72 racks"	-
+2 NEEDS Reflection-Nvidia 3	CONFIRMED	s1-016; both blind scorers had 0 for want of the fact, overridden and disclosed in 1.10 (1)	-
+2 NEEDS StepFun-Nvidia 3	CONFIRMED	s1-002; no other maker found for it in the saved pages I scanned	-
+2 NEEDS DeepSeek-Nvidia 2	CONFIRMED	h4-033 "jointly trained on NVIDIA and Ascend 950DT"	-
+2 NEEDS Alibaba, Tencent, ByteDance-Nvidia 2	CONFIRMED WITH A QUALIFICATION	h4-034 to h4-036, k2-029, k2-036: large reported buying, no own report on training; b5 and b6 note that a strict reading of 1.9 gives 1	Defensible as known computing
+2 NEEDS Z.ai, Xiaomi-Nvidia 1	CONFIRMED	k2-048, k2-049: outside reading only	-
+2 NEEDS Baidu-Nvidia 2	CONFIRMED WITH A QUALIFICATION	s1-005 is a helper model on 192 chips; s1-006 own cluster of 30,000; b6 gave 1	1 or 2; no seat depends on it
+2 one reading applied alike to Western and Chinese labs	WRONG	Running a model on another chip lowers Microsoft to 2 but not MiniMax or Moonshot	See those three rows
+2 Baidu PAID (from the view of OpenAI, Google, Nvidia) 1	CONFIRMED	s1-013, s1-014, k2-035; low 0	-
+2 Baidu NEEDS OpenAI, Google, DeepSeek 1	CONFIRMED	k4-052, k4-053, k3-047, k3-048	-
+2 Baidu FATE, all pairs above 0	CONFIRMED	open weights h6-091; pledge k1-062, k1-064, k1-066	-
+2 Baidu RIVAL 3 with Alibaba, Tencent, ByteDance, Xiaomi	CONFIRMED	k3-050 to k3-053, Competition section, "as well as foundation models"	-
+2 Baidu RIVAL 3 with DeepSeek, Moonshot, Z.ai; 2 with Google	CONFIRMED WITH A QUALIFICATION	k3-054, k3-055 and k4-024 are the same sentence of the risk factors, naming Gemini, Kimi and DeepSeek alike; Z.ai’s prospectus has only "Company D"	The 3s need the "same customers" limb; say so in the basis
+2 Baidu RIVAL 2 with OpenAI, Nvidia, MiniMax, StepFun; 1 with nine Western labs	CONFIRMED	k4-025, k4-002, k4-020; the 1s are judgement, range 0 to 2	-
+2 Baidu FEUD OpenAI 2, Google 2, DeepSeek 1	CONFIRMED	k4-052, k4-053 (models removed), k3-083	-
+2 Baidu-Tencent FEUD 1	CONFIRMED WITH A QUALIFICATION	k3-080: a block of links; the scale defines 1 as criticism by a chief executive; b6 calls its 1 "a compromise"	0 or 2 by the letter; range 0 to 2 covers it
+2 SKILL Baidu 0,0,1	CONFIRMED	h6-042: 28.9, below half of 64.8; k1-021, k1-050 none found; k1-020 one outside count, so high 1	-
+2 facts s1-001 to s1-016	CONFIRMED	All sixteen statements read in the saved pages (s1-003 failed my machine match and was found by reading mm01.txt, section 3)	s1-010 is a user upload on Ifeng; s1-011 to s1-014 relay the Financial Times
+2 METHOD 1.10 (2): the ten barred signer pairs stand, none added	CONFIRMED	own count: ten barred pairs among the eight signers	-
+3 full map: 3 of the 120	CONFIRMED WITH A QUALIFICATION	own count on stored scores: 3	1 (StepFun) if MiniMax and Moonshot are scored like Microsoft. The headline gets stronger, not weaker
+3 both maps: 16 of 66	CONFIRMED WITH A QUALIFICATION	own count on stored scores: 16	17 if Microsoft is scored on training alone
+3 full map: 12 of the 120 and 21 of the 66 at worst	CONFIRMED	own count, hi column	unchanged by the corrections
+3 full map: MiniMax, Moonshot, StepFun testing Nvidia, "whose chips they say they trained on"	CONFIRMED WITH A QUALIFICATION	s1-001 to s1-003: true, for models of 2025 and early 2026	MiniMax and Moonshot should leave the list
+3 full map: 22 labs, two testers each, limit four, 8 of 44 fixed	CONFIRMED	own run: 134.5, 8 fixed, limit three impossible, no barred pair, swap or barred tester pair	-
+3 full map: Nvidia row, "8 labs, OpenAI and Anthropic among them"	CONFIRMED WITH A QUALIFICATION	OpenAI, Anthropic, SpaceX, Mistral, Thinking Machines, Reflection, Moonshot, MiniMax	6 after the correction
+3 both maps: testers, substitutes, barred lists	CONFIRMED	every row of both PNGs compared by eye with the pairs files	-
+3 both maps: white box, "can be tested today without its maker"	CONFIRMED WITH A QUALIFICATION	k4-128 (Tencent). Baidu: h6-091 "Whether a larger closed ERNIE 5.5 exists was not settled"	Add the licence limit
+3 full map: Anthropic bars, OpenAI does not list China	CONFIRMED	h4-061, k4-135, k4-134	-
+3 full map: accused six of ten; Moonshot denies it	CONFIRMED	h5-158 to h5-161, h5-164, h5-165; k4-066 (July 2026)	-
+3 west map: 5 of 24, limit three, three labs with two testers of one kind	CONFIRMED	own run: 67.0, 5 fixed, three is the least possible	-
+3 west map: "Nvidia’s two testers, Google and Meta, are also its customers"	CONFIRMED WITH A QUALIFICATION	h2-080, h3-072. True, but the legend dashes "Also a customer or investor" and only Meta’s arrow is dashed	Dash Google too, or say that dashed means a large customer
+3 page: paragraph under the first figure	CONFIRMED	own run: at least 1, 2 and 1 Chinese testers (OpenAI, Google, Anthropic) in every top line-up; 134.0 without one for OpenAI or Anthropic; the stress tests agree; unchanged by the corrections	Google’s cost is a full point (133.5)
+3 page: tested but don’t test	CONFIRMED WITH A QUALIFICATION	own run: 67.0, drawn line-up legal and best; six of ten open	Moonshot gets two testers of one kind, unsaid; Tencent "Yes" needs the licence limit
+3 page: eight signers, 14 of 16 the same	CONFIRMED WITH A QUALIFICATION	14 of 16. The page does not say that map keeps older scores (METHOD 1.10 (2))	Add it
+3 page: what would change the map, both wide tables	CONFIRMED	all seats kept, fixed seats kept and newly barred recounted from the files; 3,994 and 3,831 as in the run files	-
+3 page: what would change the map, eight signers	CONFIRMED	32%, 37%, 40%; 11 fixed seats hold in 5 of 7 tests; pairings kept all match; 3,570 and 42 as in the data files	-
+3 page Limits: Chinese labs, all scorers within one step	CONFIRMED	first scorer against b3, b4 and against b5, b6: no gap above 1 on the scores in force in each wave	The one wide gap is Western: Reflection-Nvidia 3, 0, 0
+3 page Limits: 7 of the 16 jobs	CONFIRMED	recount: 7	-
+3 page Limits: "most stakes and payments there carry no figure"	CONFIRMED WITH A QUALIFICATION	Within China 10 of 12 payments have none, but 6 of 8 stakes do have one (Moonshot’s is old)	"most payments and some stakes"
+3 page Limits: field experiment, pact, exaggeration, consent, Anthropic a party	CONFIRMED	h7-001, h7-004, h6-157, h6-158, h7-020, k4-135	-
+3 page Sources: "one barred pair ... DeepSeek"	WRONG	scores.tsv: DeepSeek-Nvidia NEEDS 2, not barred	Contradicts the map above it; rewrite
+3 page Sources: "six of these nine"; white-box list without Baidu	WRONG	the set is ten; Baidu is drawn white	ten; add Baidu
+3 page How pairs were scored: "at most three targets per tester"	WRONG	full_run.json: "cap raised to 4"; ten testers hold four	three, or four with China’s labs in

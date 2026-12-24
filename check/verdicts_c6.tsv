@@ -1,0 +1,21 @@
+item	verdict	source	correction
+Full map foot: "Moonshot denies it" (it = copying Anthropic's models)	CONFIRMED WITH A QUALIFICATION	k4-066; helpers/k4/pages/guandian.txt; helpers/k4/pages/decode.txt	The denial of July 23, 2026 covers Kimi K3 and copying "any existing model". It answers online rumours, a day after a White House adviser said K3 was distilled from Anthropic's Fable. It does not answer Anthropic's own reports of February and September. Say: "Moonshot said in July that its Kimi K3 is not a distilled copy of any model"
+Full map: three pairs "whose chips they say they trained on"	CONFIRMED WITH A QUALIFICATION	s1-001, s1-002, s1-003, k2-042	True, but the reports are of July 2025 (Moonshot), February 2026 (StepFun) and January 2025 (MiniMax, an old model). Say "in reports on earlier models" or give the dates
+Score basis text, MiniMax needs Nvidia ("Nvidia chips, others beside them")	WRONG	data/wide/scores.tsv; METHOD 1.9 (1); k2-042; scoring/b5, b6	By 1.9 other makers' chips shown in use would mean 2, not 3. The facts show only an order to move to Huawei and Alibaba chips, so 3 can stand (both blind scorers gave 3, low 2). Change the text. If it were 2: 2 of 120 pairs barred, total still 134.5, drawn map still a top one
+Substitutes, in order: can each step in?	CONFIRMED WITH A QUALIFICATION	sub6.py; METHOD 1.4, 1.7 (2)	Order is right. But 4 of 66 (full) and 2 of 27 (west) could replace neither tester under rules 3 and 4: Moonshot for Anthropic and for Meta, Mistral for Amazon, SpaceX for Alibaba; west: Reflection for OpenAI, Mistral for SpaceX. For 17 seats (full) and 6 (west) no printed substitute fits. Say that a substitute may not fit both seats
+SpaceX on the full map	CONFIRMED WITH A QUALIFICATION	full_seats.tsv; full_run.json; svg6.txt	Qualified, but holds no seat and is missing from the left column without a word. Add "SpaceX is fit to test but gets no seat"
+Full map foot: "For closed US models this map shows motive, not permission"	CONFIRMED WITH A QUALIFICATION	labs.tsv; METHOD 1.6 (3), (4)	The same holds for the four closed Chinese labs (Alibaba, MiniMax, StepFun, ByteDance). Say "For closed models"
+Full map: smallest limit, one-sided targets, best total	CONFIRMED	m6.txt	Four; 0; 134.5
+West map: the same	CONFIRMED	m6.txt	Three; 3; 67.0
+Tested only: the same	CONFIRMED	m6.txt	Three; 1; 67.0
+Seats in every top line-up	CONFIRMED	m6.txt	8 of 44, 5 of 24, 9 of 20, same seats as the files; the could_also_sit lists match too (63, 32, 19)
+Drawn line-ups against every rule	CONFIRMED	m6.txt	No barred pair, swap, or two testers barred from each other; limits kept; all 18 stress line-ups legal too
+Lists of barred labs	CONFIRMED	svg6.txt	Both figures. The 8 for Nvidia on the full map are right
+Arrows, names, colors, boxes, dashes, lists	CONFIRMED	svg6.txt	No difference in 44 and 24 arrows
+Counts 3 of 120, 16 of 66, 12 of 120, 21 of 66	CONFIRMED	m6.txt	Not printed: 3 of 45 inside China
+NEEDS towards Nvidia as listed in METHOD 1.10	CONFIRMED	scores.tsv	All 21 match
+Six of the ten Chinese labs accused by Anthropic	CONFIRMED	h5-158 to h5-166	DeepSeek, Moonshot, MiniMax, Alibaba, Z.ai, Xiaomi
+Look of the PNG files	CONFIRMED	both PNG files opened	No clipped or colliding words
+Page: Google two Chinese testers in every top line-up, OpenAI and Anthropic at least one; all six tests the same	CONFIRMED	m6.txt; leaders.json	Holds across every tie of the base map and of each test, not only the drawn line-ups
+Page: a line-up without a Chinese tester for OpenAI, or for Anthropic, scores half a point less	CONFIRMED	m6.txt	134.0 against 134.5 on the base map; Google 133.5. In the tests the gap is 0.5 to 1.5
+Stress tests: totals, fixed seats	CONFIRMED	m6.txt	All 18 reproduced

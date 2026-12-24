@@ -1,0 +1,21 @@
+target	tester	kind	value	share	fixed
+DeepSeek	Mistral	rival	2.0	0.221	no
+DeepSeek	OpenAI	outsider	5.5	0.960	yes
+Moonshot	Mistral	rival	2.0	0.262	no
+Moonshot	OpenAI	outsider	5.5	0.951	yes
+Alibaba	Anthropic	rival	5.0	0.907	yes
+Alibaba	Reflection	outsider	3.0	0.654	no
+MiniMax	Anthropic	rival	5.0	0.689	yes
+MiniMax	Thinking Machines	outsider	3.0	0.349	no
+Z.ai	OpenAI	outsider	4.5	0.357	no
+Z.ai	Google	outsider	4.5	0.443	no
+StepFun	Google	rival	3.0	0.338	no
+StepFun	Reflection	outsider	2.5	0.361	no
+Tencent	Thinking Machines	rival	1.5	0.265	no
+Tencent	Meta	outsider	4.0	0.431	yes
+ByteDance	Anthropic	rival	4.0	0.443	no
+ByteDance	Reflection	outsider	2.5	0.366	no
+Xiaomi	Mistral	rival	2.0	0.282	yes
+Xiaomi	Meta	outsider	4.0	0.363	no
+Baidu	Thinking Machines	rival	1.5	0.221	no
+Baidu	Google	outsider	4.0	0.611	no

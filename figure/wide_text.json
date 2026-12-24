@@ -1,0 +1,30 @@
+{
+ "wide_full": {
+  "title": "Money rarely stands between Western and Chinese labs",
+  "sub": [
+   "It rules out 1 of the 120 pairings between them, or 12 if every doubtful score is read at its worst. Among the",
+   "Western labs alone it rules out 16 of 66, or 21. Two testers for each of 22 labs, with substitutes."
+  ],
+  "foot": [
+   "White box: its strongest model’s weights are public, so it can be tested today without its maker; Tencent’s license limits what large cloud sellers may publish. Black:",
+   "closed. For closed models the map shows motive, not permission: Anthropic bars companies owned from China, and OpenAI does not list China as served. A lab tests at most",
+   "four others. SpaceX is fit to test but gets no seat. Many line-ups tie for the top score: 8 of the 44 seats are the same in all, pale ones could go to another lab. A",
+   "substitute may first have to give up a seat, and may fit only one of the two, or neither. Barred lists name only labs fit to test. The 1 is StepFun testing Nvidia; of the",
+   "12, 9 involve Nvidia, whose chips most Chinese labs use. Money ties of private companies often go undisclosed. Sources: filings, labs’ reports, press to Dec. 23, 2026. Made",
+   "and checked with Claude, by Anthropic, which has publicly accused six of these ten Chinese labs of copying its models. Moonshot says its Kimi K3 is no such copy."
+  ]
+ },
+ "wide_west": {
+  "title": "Who should test whom: twelve labs, with substitutes",
+  "sub": [
+   "The eight labs that signed the White House accord and four smaller ones, all placed at once. Each gets two",
+   "testers, with substitutes behind them. Money rules out 16 of their 66 possible pairings."
+  ],
+  "foot": [
+   "White box: its strongest model’s weights are public, so it can be tested today without its maker. Black: closed. A lab tests at most three others. Many line-ups tie for the",
+   "top score: 5 of the 24 seats are the same in all, pale ones could go to another lab. A substitute may first have to give up a seat, and may fit only one of the two, or",
+   "neither. Nvidia, Mistral and Reflection get two outsiders. Barred lists name only labs fit to test. Nvidia’s two testers, Google and Meta, both buy its chips. Sources:",
+   "filings, court records, labs’ reports, press to Dec. 23, 2026. Made and checked with Claude, by Anthropic."
+  ]
+ }
+}

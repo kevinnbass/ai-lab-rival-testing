@@ -1,0 +1,136 @@
+{
+ "mode": "tested",
+ "runs": 1600,
+ "solved": 1600,
+ "seed": 20261223,
+ "total": 64.0,
+ "labs": 22,
+ "targets": 10,
+ "testers": [
+  "OpenAI",
+  "Anthropic",
+  "Google",
+  "SpaceX",
+  "Meta",
+  "Microsoft",
+  "Mistral",
+  "Thinking Machines",
+  "Reflection"
+ ],
+ "seats": 20,
+ "fixed": 7,
+ "could_also_sit": [
+  [
+   "Anthropic",
+   "Moonshot"
+  ],
+  [
+   "Google",
+   "DeepSeek"
+  ],
+  [
+   "Google",
+   "MiniMax"
+  ],
+  [
+   "Google",
+   "StepFun"
+  ],
+  [
+   "Google",
+   "Xiaomi"
+  ],
+  [
+   "Meta",
+   "MiniMax"
+  ],
+  [
+   "Meta",
+   "ByteDance"
+  ],
+  [
+   "Meta",
+   "Xiaomi"
+  ],
+  [
+   "Mistral",
+   "DeepSeek"
+  ],
+  [
+   "Mistral",
+   "Alibaba"
+  ],
+  [
+   "Mistral",
+   "MiniMax"
+  ],
+  [
+   "Mistral",
+   "StepFun"
+  ],
+  [
+   "Mistral",
+   "Tencent"
+  ],
+  [
+   "Mistral",
+   "ByteDance"
+  ],
+  [
+   "Mistral",
+   "Baidu"
+  ],
+  [
+   "Thinking Machines",
+   "DeepSeek"
+  ],
+  [
+   "Thinking Machines",
+   "StepFun"
+  ],
+  [
+   "Thinking Machines",
+   "ByteDance"
+  ],
+  [
+   "Reflection",
+   "DeepSeek"
+  ],
+  [
+   "Reflection",
+   "Moonshot"
+  ],
+  [
+   "Reflection",
+   "MiniMax"
+  ],
+  [
+   "Reflection",
+   "Z.ai"
+  ],
+  [
+   "Reflection",
+   "Tencent"
+  ],
+  [
+   "Reflection",
+   "Baidu"
+  ]
+ ],
+ "notes": [
+  "DeepSeek: rule 4 bent"
+ ],
+ "bent_in_shaken_runs": {
+  "Moonshot: rule 4 bent": 0.367,
+  "DeepSeek: rule 4 bent": 0.297,
+  "Baidu: rule 4 bent": 0.158,
+  "Z.ai: rule 4 bent": 0.144,
+  "Xiaomi: rule 4 bent": 0.107,
+  "Tencent: rule 4 bent": 0.069,
+  "cap raised to 4": 0.037,
+  "StepFun: rule 4 bent": 0.023,
+  "MiniMax: rule 4 bent": 0.014,
+  "Alibaba: rule 4 bent": 0.012,
+  "ByteDance: rule 4 bent": 0.01
+ }
+}

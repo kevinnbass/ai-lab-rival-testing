@@ -1,0 +1,13 @@
+claim_id	claim	facts_or_data
+W1	Money rules out 1 of the 120 pairings between a Western and a Chinese lab, StepFun testing Nvidia, against 16 of the 66 among the Western labs	s1-002, s1-019, h4-033; data/wide/scores.tsv
+W2	With every doubtful score read at its worst, money rules out 12 of the 120 and 21 of the 66; most of the 12 are Chinese labs that use Nvidia’s chips	s1-002, s1-003, k2-042, h4-034; data/wide/scores.tsv, column hi
+W3	Moonshot and MiniMax trained on Nvidia’s chips but run models on other makers’ chips too, so they may test Nvidia	s1-001, s1-003, s1-017, s1-018; METHOD.md 1.11
+W4	The ten Chinese labs in the map are among the twelve best on an independent index, or put at least a billion dollars a year into AI	h6-032 to h6-038, k1-075, k1-078, k1-080, s1-015; METHOD.md 1.6, 1.9
+W5	Six of the ten publish the weights of their strongest model: DeepSeek, Moonshot, Z.ai, Tencent, Xiaomi and Baidu	h4-040 to h4-045, h6-091
+W6	Published weights can be tested without the maker. Tencent’s license limits what large cloud sellers may publish	k4-124 to k4-129; METHOD.md
+W7	Anthropic bars companies owned from China, and OpenAI does not list China as served	k4-134, k4-135, h4-061; METHOD.md
+W8	Anthropic has publicly accused six of these ten labs of copying its models; Moonshot says its Kimi K3 is no such copy	h5-158 to h5-166, k4-066; METHOD.md
+W9	Five of the ten have published tests of rivals’ models and qualify as testers: DeepSeek, Moonshot, Alibaba, MiniMax and Z.ai	k1-025, k1-028, k1-030, k1-036, k1-040; METHOD.md 1.8
+W10	Alibaba held 11.36% of MiniMax in August 2026 and had bought about 36% of Moonshot by March 2024; its cloud was MiniMax’s largest supplier in the first nine months of 2025	h4-001, h4-016, k3-015; data/wide/scores.tsv
+W11	No stake between a Chinese lab of the set and a Western lab was found	k2-006 to k2-017; data/wide/scores.tsv
+W12	Moonshot and StepFun have no public prospectus, and Moonshot’s revenue shares carry no figure	k3-013, k3-014, k3-020; METHOD.md
