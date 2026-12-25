@@ -8,6 +8,8 @@ If a government made AI labs test each other's models, which rival would look ha
 
 One of 42 line-ups that tie for the top score. `figure/build_proposal.py` draws it from the same data as the detailed card below. The EU ordered Meta in June 2026 to reopen WhatsApp to rival assistants. Musk's suit against Microsoft was lost at trial.
 
+> **Being corrected (Dec. 24, 2026, 10:55 PM CST).** A further check found that a table of competitors in MiniMax's prospectus had been read less strictly than the same kind of table in Z.ai's. Read alike, at least one arrow on the map with the Chinese labs will probably move, so the line-up drawn below is no longer a top-scoring one. The filings of all labs are being read again for this, and both maps solved again (METHOD.md 2.9). The Western map does not include MiniMax and may stay as it is.
+
 ## Every Western lab that passes one entry test
 
 ![Two testers for each of fifteen Western labs, with substitutes and the labs money rules out](figure/all_west.png)

@@ -1,0 +1,23 @@
+item	verdict	source	correction
+fact s1-023	CONFIRMED	helpers/k3/pages/zppros.txt lines 5555-5620: "Company C, founded in 2014 in Hong Kong ... primarily adopting computer vision technology", rank 4, 6.1%, in the table with A 9.4%, B 6.4%, D 4.7%; helpers/n15/pages/tmtzp.txt reads C as SenseTime. The name is inferred, and the note says so.	
+fact s1-024	CONFIRMED	helpers/n7/pages/jd-dou.txt line 12 has the sentence word for word: Douyin sues JD.com purchasing staff, the court has filed the case, JD.com backs them with legal support and pushes a countersuit.	
+row SenseTime / Z.ai RIVAL 3 (2-3)	CONFIRMED	Section 2, RIVAL 3 as already read for Companies A, B and D (k3-057, k3-058, n15-070). Both directions in scores.tsv.	
+row SenseTime / JD.com RIVAL 2 (1-2)	CONFIRMED	JD.com is 2 with all 17 other Chinese labs. Both directions in scores.tsv.	
+row iFlytek / JD.com RIVAL 2 (1-2)	CONFIRMED	As above.	
+row SenseTime / StepFun RIVAL 2 (2-3)	CONFIRMED	Same range as SenseTime with the seven other labs left at 2. Both directions in scores.tsv.	
+row iFlytek / StepFun RIVAL 2 (2-3)	CONFIRMED	As above, for iFlytek.	
+row China Mobile / Moonshot OWN 1 (1-2)	CONFIRMED	mo_sina0509.txt: about $2 billion at over $20 billion after the money; n5-014: the lead alone put in just over $200 million, about 1%. Both directions in scores.tsv.	
+row China Mobile / StepFun OWN 0 (0-1)	CONFIRMED WITH A QUALIFICATION	helpers/n10/pages/st_cv.txt: first tranche of RMB 2 to 3 billion at about $4 billion before the money, led by one operator. The tranche is about 7 to 10%, so its lead most likely holds 1 to under 10%, a 2 by section 2. Base 0 is right: the operator is unnamed.	0, range 0 to 2, both directions
+row China Telecom / StepFun OWN 0 (0-1)	CONFIRMED WITH A QUALIFICATION	As above.	0, range 0 to 2, both directions
+row ByteDance / JD.com FEUD 2 (2-3)	CONFIRMED	The suit is against staff, not JD.com, so 3 is not shown; a formal accusation with JD.com backing its staff gives 2, high 3. Both directions in scores.tsv.	
+same reading: small buyers of one round	CONFIRMED	All OWN rows above 0 read. China Mobile / Moonshot and IBM / Mistral are both 1 (1-2). The other undisclosed holdings are repeat buyers, a round's lead or a stake called significant.	
+same reading: coded companies in Z.ai's prospectus	CONFIRMED	Companies A to D are 3 (2-3). E and F (line 5668, fit OpenAI and Google) are 3 (2-3) too, on other facts.	
+same reading: coded companies in MiniMax's prospectus	WRONG	helpers/n14/pages/mmpros.txt lines 8030-8133, "Competitive ranking" of model makers by revenue: descriptions fit OpenAI (A), Google (B), Microsoft (C), Anthropic (D), Amazon (F), Meta (G), Alibaba (H), X, now SpaceX (I), Baidu (K), iFlytek (N). Only Alibaba has 3. Microsoft is 1 (1-2), Amazon 2 (1-2), the rest 2. The iFlytek row says "not named as direct competitor in a filing".	By the reading of 2.8 (1): 3, range 2 to 3, for all nine, both directions; or say why this table counts for less than Z.ai's. Then solve the full map again.
+same reading: rivals among Chinese labs	CONFIRMED WITH A QUALIFICATION	The two added labs are 2 where 33 of 36 pairs among the nine are 3, partly on the same stated basis (StepFun / Z.ai: "both sell general models in China"). 2.8 (3) says so and high 3 carries it.	None beyond 2.8 (3)
+METHOD 2.8 heading	CONFIRMED WITH A QUALIFICATION	c13 and c14 both open with those words; c13 has one wrong score and no seat moved. c14 also found two wrong statements, on the page only.	Add: "and two statements on the page wrong (c14)"
+METHOD 2.8 (1)	CONFIRMED	As row SenseTime / Z.ai.	
+METHOD 2.8 (2)	CONFIRMED WITH A QUALIFICATION	The reading of small buyers is true and even. High 1 for the two telecom operators is too low: they would be the lead, not a buyer behind it.	"0, high 2"
+METHOD 2.8 (3)	CONFIRMED WITH A QUALIFICATION	scores.tsv: both labs are 3 with Z.ai, so they stay at 2 with eight, not nine. The nine are 3 with one another in 33 of 36 pairs (not Baidu / MiniMax, Baidu / StepFun, ByteDance / StepFun). No index score: n12-062, n14-063, n15-078. Half a point: check/c13/alt13.txt, 192.5 against 192.0.	"With the eight others of the nine Chinese labs that are nearly all 3 to one another they stay at 2"
+METHOD 2.8 (4)	CONFIRMED	n12-039: $1.06 billion; c13 verdicts: about $0.87 billion without the double count; SenseTime $1.01 billion (n12-021).	
+METHOD 2.8 (5)	CONFIRMED	scripts/merge_all.py line 19 names the four scores; all four cite n7 facts in scores.tsv.	
+METHOD 2.8 (6)	CONFIRMED	scoring/METHOD_wave6.md lines 224-226 hold the rule; the brief in scripts/brief_wave6.py says the script applies it.	

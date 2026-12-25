@@ -272,3 +272,10 @@ Version 2.8, 2026-12-24, after the check of the map of 33 labs (check/c13, c14: 
 4. IFLYTEK is in at the line: $1.06 billion is the widest of its own measures and counts some research twice; without that about $0.9 billion. SENSETIME stands at about $1.01 billion for 2025.
 5. RE-SCORED EARLIER, recorded here: the needs and payments between Z.ai and Tencent and between Z.ai and Alibaba were scored again by b7 to b9 on facts n7 (named in scripts/merge_all.py).
 6. The scorers b10 to b12 had read the app-store rule, which a script applies, not they.
+
+Version 2.9, 2026-12-25 (UTC), after a further check of version 2.8 (check/c15, c16) and before the evidence it asks for was collected. The map of 33 labs published on Dec. 24 is NOT a top-scoring line-up once this is applied; a corrected one follows under a new name.
+1. WHAT WAS UNEVEN: Z.ai's prospectus gives its rivals coded names ("Company A"), and those the description fits had RIVAL 3. MiniMax's prospectus has the same kind of table, and of the ten labs of these maps that its descriptions fit only Alibaba had 3.
+2. ONE READING FOR EVERY FILING. The competition section and every ranking of sellers of AI models in each lab's own latest annual report, prospectus or listing document is read (facts r1 to r8). RIVAL is 3 for a pair if either filing NAMES the other there as a competitor in AI models or assistants, or in a ranking of their sellers (range 3 to 3);
+   3, range 2 to 3, if the other is there under a coded name whose description fits it and no other known company. Being named as a competitor in another business only (cloud, chips, phones, shops) changes nothing by itself.
+3. The rule only raises: a pair that has 3 on the other ground of section 2 (both sell top-tier models to the same customers) keeps it. It is applied by script (scripts/rivals.py) to all pairs of both maps, Western ones too.
+4. CHINA MOBILE AND CHINA TELECOM / STEPFUN, OWN 0, high 2, not 1: the unnamed operator was to lead a tranche of about 7 to 10%. In 2.8 (3) read "eight Chinese labs", not nine: both added labs have 3 with Z.ai.
