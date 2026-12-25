@@ -20,6 +20,8 @@ Fifteen American, Canadian and European labs, all placed at once. In: a general 
 
 An option, solved again from scratch with the 18 Chinese labs that pass the same test. Money rules out 1 of the 270 pairings between Western and Chinese labs, 18 of the 105 among Western labs and 7 of the 153 among Chinese ones. For closed models it shows who has the motive to look hard, not what terms and law allow today.
 
+The same line-up as two cards that fit a screen: [who tests the 15 Western labs](figure/all_full_1of2_dec25.png), [who tests the 18 Chinese labs](figure/all_full_2of2_dec25.png).
+
 ## Earlier versions of these two maps
 
 - Dec. 24: [Western labs](figure/all_west.png), [with the Chinese labs](figure/all_full.png). Replaced because some labs had been searched harder than others and one prospectus read less strictly than another. Every lab was then put to the same six questions, which added testers and lawsuits and changed both maps (METHOD.md 2.9 to 2.15).
@@ -40,7 +42,7 @@ An option, solved again from scratch with the 18 Chinese labs that pass the same
 - `data/scores.tsv`: every score with its range and fact ids. `data/pairs.tsv`: the verdict on each ordered pair. `data/assignment.tsv`: the answer drawn, one of 42 that tie for the top score. `data/ties.json`: the 11 seats that are the same in all of them. `data/assignment_*.tsv` and `data/tests/`: the stress tests.
 - `data/all/`: the two comprehensive maps. `scores.tsv`, `labs.tsv`, then for each version (`west`, `full`, and `tested` with the Chinese labs tested but not testing) its pairs, seats and run record, and eight stress tests for the first two. `scores_b7.tsv`, `_b8`, `_b9` hold the added pairs as one blind scorer of each group alone scored them. `data/all_corrections.tsv`, `data/all_corrections2.tsv`: scores corrected by hand, each with its reason (the second file, 30 rows, after the last blind scoring); three more, on needs for Nvidia, are explained in METHOD.md 1.10 and 1.11. `data/all_joint_wave7.json`: which scores the last three blind scorers replaced.
 - `data/wide/`: the earlier maps of twelve and 22 labs. `scores.tsv`, `labs.tsv`, then for each version (`full` with the Chinese labs, `west` without, `tested` with the Chinese labs tested but not testing) its pairs, seats, run record and six stress tests. `leaders.json`: who tests OpenAI, Google and Anthropic in every top-scoring line-up.
-- `scoring/`: blind second scorings, two for each round (b1 and b2 the first map, b3 and b4 the Chinese labs, b5 and b6 the corrections), then three for each group of added labs (b7 to b9, b10 to b12), then three for everything the search of all 33 labs questioned (b13 to b15, each in four parts). `check/`: verdicts of the independent checks. Each round found errors that were then corrected (METHOD.md 1.3, 1.9, 1.11, 1.12, 2.5, 2.6, 2.8 to 2.15). After the maps of Dec. 24 were published, one more reader found evidence read unevenly (c15); every lab was then searched again and both maps solved again. The last checks are c17 (scores), c18A (solution), c18B (page), c18C and c18D (drawings and words), c18E (corrected words) and c19 (the last changes); page_c20_p1 to p5 are readings of the page in five parts.
+- `scoring/`: blind second scorings, two for each round (b1 and b2 the first map, b3 and b4 the Chinese labs, b5 and b6 the corrections), then three for each group of added labs (b7 to b9, b10 to b12), then three for everything the search of all 33 labs questioned (b13 to b15, each in four parts). `check/`: verdicts of the independent checks. Each round found errors that were then corrected (METHOD.md 1.3, 1.9, 1.11, 1.12, 2.5, 2.6, 2.8 to 2.15). After the maps of Dec. 24 were published, one more reader found evidence read unevenly (c15); every lab was then searched again and both maps solved again. The last checks are c17 (scores), c18A (solution), c18B (page), c18C and c18D (drawings and words), c18E (corrected words) c19 (the last changes), and c21 and c22 (the 33-lab map as two cards); page_c20_p1 to p5 are readings of the page in five parts.
 - `figure/`, `page/`: the two cards and a page with every pairing. `figure/claims.tsv` lists each printed statement and its facts.
 
 ## Reproduce
@@ -69,6 +71,7 @@ The two comprehensive maps:
     bash scripts/run_comprehensive.sh data/all west && bash scripts/run_comprehensive.sh data/all full
     python3 scripts/leaders.py data/all && python3 scripts/wide_stats.py data/all
     python3 figure/all_text.py && python3 figure/build_wide.py west data/all all_west_dec25 && python3 figure/build_wide.py full data/all all_full_dec25
+    python3 figure/build_wide.py full data/all all_full_1of2_dec25 west && python3 figure/build_wide.py full data/all all_full_2of2_dec25 china
 
 ## Limits
 - The author and all scorers and checkers are Claude models, made by Anthropic, one of the labs scored.

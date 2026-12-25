@@ -1,5 +1,5 @@
 """The wide map: testers on the left, tested labs on the right, substitutes and labs kept out by money beside each. Data: DIR/<mode>_pairs.tsv, _seats.tsv, _run.json.
-python3 -I figure/build_wide.py MODE [DIR] [NAME]  -> figure/NAME.svg, NAME.html ; prints the size for figure/render.sh"""
+python3 -I figure/build_wide.py MODE [DIR] [NAME] [west|china]  (the last draws only the seats whose tested lab is from there: half of the same map)  -> figure/NAME.svg, NAME.html ; prints the size for figure/render.sh"""
 import base64,csv,json,sys
 from pathlib import Path
 F=Path(__file__).resolve().parent; src=(F/'build.py').read_text().split("W,H=1600,1980;")[0]; g={'__file__':str(F/'build.py'),'__name__':'x'}; exec(compile(src,'build.py','exec'),g)
@@ -7,14 +7,16 @@ T,TL,esc,defs,PAPER,INK,INK2,MUTE,LINE,SOFT,ACC,BLUE,FONT=(g[k] for k in 'T TL e
 mode=sys.argv[1]; D=Path(sys.argv[2]) if len(sys.argv)>2 else F.parent/'data/wide'; NAME=sys.argv[3] if len(sys.argv)>3 else f'wide_{mode}'
 rd=lambda p:list(csv.DictReader(open(p,newline=''),delimiter='\t')); labs={l['lab']:l for l in rd(D/'labs.tsv')}; P={(r['tester'],r['target']):r for r in rd(D/f'{mode}_pairs.tsv')}; ST=rd(D/f'{mode}_seats.tsv'); RUN=json.load(open(D/f'{mode}_run.json'))
 NEW=NAME.startswith('all')   # the comprehensive maps: clearer legend
-BIG=len({s['target'] for s in ST})>24   # more than 24 rows: smaller rows, China's labs in two groups
+PART=sys.argv[4] if len(sys.argv)>4 else ''; assert PART in('','west','china')
+if PART: ST=[s for s in ST if (labs[s['target']]['home']=='China')==(PART=='china')]
+BIG=bool(PART) or len({s['target'] for s in ST})>24   # more than 24 rows: smaller rows, China's labs in two groups
 def grp(l):
     h,c=labs[l]['home'],labs[l]['release']=='closed'
     return ('China' if not BIG else 'China, closed models' if c else 'China, open models') if h=='China' else 'Europe and Canada' if h!='US' else 'US, closed models' if c else 'US, open models'
 ORDER=['US, closed models','US, open models','Europe and Canada','China','China, closed models','China, open models']; seq=list(labs)
 targets=[l for q in ORDER for l in seq if grp(l)==q and any(s['target']==l for s in ST)]; testers=[l for q in ORDER for l in seq if grp(l)==q and any(s['tester']==l for s in ST)]
 idle=[l for l in RUN['testers'] if l not in testers]
-W=1600; TOP=360; RH=56 if BIG else 60 if mode=="full" else 65; GG=42; BW=204; BH=44 if BIG else 46; XL=72; XR=596; XS=822; XB=1046; XM=1314
+W=1600; TOP=360; RH=60 if PART=='china' else 64 if PART else 56 if BIG else 60 if mode=="full" else 65; GG=42; BW=204; BH=44 if BIG else 46; XL=72; XR=596; XS=822; XB=1046; XM=1314
 def rows(L,rh,gap):
     y=TOP; pos={}; heads=[]; last=None
     for l in L:
@@ -22,8 +24,8 @@ def rows(L,rh,gap):
             y+=gap if last is None else gap+8; heads.append((grp(l),y-BH/2-14)); last=grp(l)
         pos[l]=y; y+=rh
     return pos,heads,y-rh/2
-py,ph,bot=rows(targets,RH,GG); n=len(testers); ng=len({grp(l) for l in testers}); testers.sort(key=lambda i:(ORDER.index(grp(i)),sum(py[s['target']] for s in ST if s['tester']==i)/sum(s['tester']==i for s in ST))); rh=(bot-TOP-GG-(ng-1)*(GG+8)-RH/2)/max(n-1,1); ty,th,_=rows(testers,rh,GG)
-def box(x,y,l,sub=''):
+py,ph,bot=rows(targets,RH,GG); n=len(testers); ng=len({grp(l) for l in testers}); testers.sort(key=lambda i:(ORDER.index(grp(i)),sum(py[s['target']] for s in ST if s['tester']==i)/sum(s['tester']==i for s in ST))); rh=(bot-TOP-GG-(ng-1)*(GG+8)-RH/2)/max(n-1,1); ty,th,_=rows(testers,rh,GG); TBH=min(BH,rh-6) if PART else BH   # testers may stand closer than the labs they test
+def box(x,y,l,sub='',BH=BH):
     c=labs[l]['release']=='closed'; return f'<g class="node" data-lab="{esc(l)}"><rect x="{x}" y="{y-BH/2:.1f}" width="{BW}" height="{BH}" rx="11" fill="{INK if c else PAPER}" stroke="{INK}" stroke-width="3"/>'+T(x+16,round(y+8.5,1),l,24 if len(l)<14 else 19.5,700,'#ffffff' if c else INK)+(T(x+BW-14,round(y+8,1),sub,20,600,'#cfcbc0' if c else MUTE,'end') if sub else '')+'</g>'
 E=''; out={i:sorted([s['target'] for s in ST if s['tester']==i],key=lambda j:py[j]) for i in testers}
 draw=sorted(ST,key=lambda s:s['fixed']=='yes')
@@ -59,7 +61,7 @@ for j in targets:
 hd=lambda x,t:T(x,TOP-44,t,21,700); heads=hd(XL,'These labs test')+hd(XR,'these labs')+hd(XS,'Its two testers')+hd(XB,'Substitutes, in order')+hd(XM,'Barred by money')
 for (t,y) in th: heads+=T(XL,round(y,1),t,18,600,MUTE)
 for (t,y) in ph: heads+=T(XR,round(y,1),t,18,600,MUTE)
-boxes=''.join(box(XL,ty[l],l) for l in testers)+''.join(box(XR,py[l],l) for l in targets)
+boxes=''.join(box(XL,ty[l],l,BH=TBH) for l in testers)+''.join(box(XR,py[l],l) for l in targets)
 def legend(y):
     s=''; x=XL
     for c,m,d,o,l,w in((ACC,'ma','',1,*(('Rival: same release style',368) if NEW else ('Rival: same kind of lab',330))),(BLUE,'mb','',1,*(('Outsider: the other style',368) if NEW else ('Outsider: other kind',300))),*([(BLUE,'mb',' stroke-dasharray="13 8"',1,'Money tie short of the bar',376 if NEW else 330)] if any(P[s['tester'],s['target']]['verdict']=='FLAGGED' for s in ST) else []),(BLUE,'mbp','',.5,'Pale, either color: seat could swap',0)):

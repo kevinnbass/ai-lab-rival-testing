@@ -41,5 +41,52 @@
    "and Google, both use its chips. With every doubtful score read at its worst, money rules out 32. Sources: filings, court records, labs’ reports, press to Dec. 24, 2026.",
    "Scored and checked with Claude, by Anthropic, one of the labs on this map."
   ]
+ },
+ "all_full_1of2_dec25": {
+  "title": "With China’s labs in: who tests the 15 Western labs",
+  "sub": [
+   "Two testers for each lab, with substitutes. Money rules out 18 of the 105 pairings among",
+   "Western labs, but only 1 of the 270 between Western and Chinese ones."
+  ],
+  "foot": [
+   "First half of one map of 33 labs, solved at once; the other half shows who tests the eighteen Chinese labs. In: every lab with its own general language model, a new one within",
+   "a year, and a top-twelve place on the Artificial Analysis index or about $1 billion a year for AI (likely, no AI figure printed: Apple, IBM, Thinking Machines and, among the",
+   "testers, Ant Group). White box, open: its strongest model’s weights are public, so it can be tested today without its maker, though Amazon’s license may bar jailbreaks. Black",
+   "box: closed. For closed models the map shows motive, not permission: Anthropic bars companies owned from China, and OpenAI does not list China as served. The US has put",
+   "Huawei, iFlytek, Z.ai and a unit of SenseTime on its Entity List. A lab tests at most three others on both halves together. The bar for testers is low, two points of three; 9",
+   "of the 33 labs are not yet fit to test. Of the 24 that are, only OpenAI, Anthropic, Google, Meta, Thinking Machines and Reflection clear it beyond doubt; the rest, eight",
+   "Western and ten Chinese, pass on narrow, small or older tests. Many line-ups tie for the top score: 14 of these 30 seats are the same in all, and pale ones could go to another",
+   "lab. Of the ties, this one stays closest to our first proposal, for the eight signers of the White House accord, but keeps only 2 of its 16 pairings. Some single readings",
+   "would put another line-up ahead: Meta read as open, by 2.5 points, or SenseTime and iFlytek read as direct rivals of the leading Chinese labs, by 1. Substitutes are ranked by",
+   "score alone: one may first have to give up a seat or fit neither. Barred lists name only labs fit to test, and a lab barred from testing another may still be tested by it.",
+   "With every doubtful score read at its worst, money rules out 32 of the 105 and 18 of the 270. Money ties of private companies often go undisclosed. Sources: filings, labs’",
+   "reports, press to Dec. 24, 2026. Scored and checked with Claude, by Anthropic, a lab on this map that has publicly accused seven of the eighteen Chinese labs of copying its",
+   "models, which counts here as a feud. Two of them, MiniMax and Moonshot, are drawn testing it; without that feud another line-up would lead by 1.5 points. In July Moonshot",
+   "denied the White House’s charge that its Kimi K3 is such a copy."
+  ]
+ },
+ "all_full_2of2_dec25": {
+  "title": "With China’s labs in: who tests the 18 Chinese labs",
+  "sub": [
+   "Two testers for each lab, with substitutes. Money rules out 7 of the 153 pairings among",
+   "Chinese labs, but only 1 of the 270 between Western and Chinese ones."
+  ],
+  "foot": [
+   "Second half of one map of 33 labs, solved at once; the other half shows who tests the fifteen Western labs. In: every lab with its own general language model, a new one within",
+   "a year, and a top-twelve place on the Artificial Analysis index or about $1 billion a year for AI (likely, no AI figure printed: Huawei, Ant Group, JD.com and, among the",
+   "testers, Apple, IBM and Thinking Machines; for SenseTime and iFlytek all research is counted as AI). White box, open: its strongest model’s weights are public, so it can be",
+   "tested today without its maker, though Tencent’s license may limit publishing tests. Black box: closed. For closed models the map shows motive, not permission: Anthropic bars",
+   "companies owned from China, and OpenAI does not list China as served. The US has put Huawei, iFlytek, Z.ai and a unit of SenseTime on its Entity List. A lab tests at most",
+   "three others on both halves together. The bar for testers is low, two points of three; 9 of the 33 labs are not yet fit to test. Of the 24 that are, only OpenAI, Anthropic,",
+   "Google, Meta, Thinking Machines and Reflection clear it beyond doubt; the rest, eight Western and ten Chinese, pass on narrow, small or older tests. Many line-ups tie for the",
+   "top score: 11 of these 36 seats are the same in all, and pale ones could go to another lab. Of the ties, this one stays closest to our first proposal, for the eight signers of",
+   "the White House accord, but keeps only 2 of its 16 pairings. Some single readings would put another line-up ahead: Meta read as open, by 2.5 points, or SenseTime and iFlytek",
+   "read as direct rivals of the leading Chinese labs, by 1. Substitutes are ranked by score alone: one may first have to give up a seat or fit neither. Barred lists name only",
+   "labs fit to test, and a lab barred from testing another may still be tested by it. With every doubtful score read at its worst, money rules out 23 of the 153 and 18 of the",
+   "270. Money ties of private companies often go undisclosed. Sources: filings, labs’ reports, press to Dec. 24, 2026. Scored and checked with Claude, by Anthropic, a lab on this",
+   "map that has publicly accused seven of the eighteen Chinese labs of copying its models, which counts here as a feud. It is drawn testing three of them, DeepSeek, Z.ai and",
+   "SenseTime, and on the other half two others, MiniMax and Moonshot, test it; without that feud another line-up would lead by 1.5 points. In July Moonshot denied the White",
+   "House’s charge that its Kimi K3 is such a copy."
+  ]
  }
 }
