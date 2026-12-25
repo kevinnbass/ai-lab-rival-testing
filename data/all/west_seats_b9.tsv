@@ -1,31 +1,31 @@
 target	tester	kind	value	share	fixed
-OpenAI	SpaceX	rival	2.0	0.380	yes
-OpenAI	Mistral	outsider	3.5	0.431	no
-Anthropic	OpenAI	rival	3.5	0.831	yes
-Anthropic	Mistral	outsider	3.5	0.356	no
-Google	Microsoft	rival	1.5	0.494	yes
-Google	Reflection	outsider	2.0	0.321	no
-SpaceX	Microsoft	rival	3.0	0.407	yes
-SpaceX	Thinking Machines	outsider	3.0	0.331	yes
-Meta	Apple	rival	2.0	0.431	yes
-Meta	Thinking Machines	outsider	3.0	0.277	no
-Microsoft	Apple	rival	2.0	0.335	yes
-Microsoft	Reflection	outsider	3.0	0.537	no
-Amazon	Reflection	rival	2.0	0.432	no
-Amazon	Google	outsider	3.0	0.654	yes
-Nvidia	IBM	rival	0.0	0.410	yes
-Nvidia	Google	outsider	2.0	0.623	yes
-Mistral	Meta	outsider	4.0	0.441	no
-Mistral	SpaceX	outsider	3.0	0.135	no
-Cohere	Anthropic	outsider	4.0	0.422	no
-Cohere	Meta	outsider	4.0	0.367	no
-Thinking Machines	OpenAI	outsider	4.0	0.225	no
-Thinking Machines	Anthropic	outsider	4.0	0.597	no
+OpenAI	SpaceX	rival	2.0	0.331	no
+OpenAI	Mistral	outsider	3.5	0.604	yes
+Anthropic	OpenAI	rival	3.5	0.838	yes
+Anthropic	Mistral	outsider	3.5	0.174	no
+Google	Microsoft	rival	1.5	0.511	yes
+Google	Reflection	outsider	2.0	0.290	no
+SpaceX	Meta	rival	3.0	0.328	no
+SpaceX	Thinking Machines	outsider	3.0	0.292	no
+Meta	Apple	rival	2.5	0.622	yes
+Meta	Thinking Machines	outsider	3.0	0.229	no
+Microsoft	Apple	rival	2.0	0.302	no
+Microsoft	Reflection	outsider	3.0	0.341	no
+Amazon	Thinking Machines	rival	2.0	0.625	yes
+Amazon	Google	outsider	3.0	0.573	yes
+Nvidia	Amazon	rival	0.0	0.541	no
+Nvidia	Google	outsider	2.0	0.685	yes
+Mistral	Cohere	rival	1.0	0.123	no
+Mistral	Meta	outsider	4.0	0.456	no
+Cohere	Reflection	rival	2.0	0.202	no
+Cohere	Anthropic	outsider	4.5	0.360	no
+Thinking Machines	IBM	rival	2.0	0.282	no
+Thinking Machines	OpenAI	outsider	4.0	0.207	no
 Reflection	IBM	rival	2.0	0.336	no
-Reflection	Anthropic	outsider	4.0	0.615	no
-Subquadratic	Google	rival	3.5	0.494	no
-Subquadratic	IBM	outsider	3.0	0.253	no
-Apple	OpenAI	rival	3.5	0.663	yes
-Apple	Mistral	outsider	2.5	0.370	no
-IBM	Thinking Machines	rival	2.0	0.134	no
-IBM	Meta	outsider	4.0	0.513	no
+Reflection	Anthropic	outsider	4.0	0.525	no
+Subquadratic	Anthropic	rival	4.0	0.383	no
+Subquadratic	IBM	outsider	3.0	0.175	no
+Apple	OpenAI	rival	3.5	0.518	yes
+Apple	Mistral	outsider	2.5	0.325	no
+IBM	Cohere	rival	2.0	0.165	no
+IBM	Meta	outsider	4.0	0.468	yes

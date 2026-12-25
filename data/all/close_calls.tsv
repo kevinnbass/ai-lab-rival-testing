@@ -1,0 +1,25 @@
+map	read_the_other_way	scores_moved	best_total	drawn_total	result	notes
+west	as drawn	0	82.0	82.0	keeps the top score	
+west	IBM’s software rivals (Google, Amazon, Microsoft) at RIVAL 3	6	82.5	82.0	another line-up leads by 0.5	
+west	app stores named in a filing at NEEDS 3	5	82.0	82.0	keeps the top score	
+west	Amazon not fit to test	1	82.0	-	drawn line-up not allowed: Amazon testing Nvidia	
+west	Nvidia needs Mistral at 2 (joint base model)	1	82.0	82.0	keeps the top score	
+west	SKILL of Anthropic at its low, 2	1	80.5	79.0	another line-up leads by 1.5	
+west	SKILL of OpenAI at its low, 2	1	80.0	79.0	another line-up leads by 1	
+west	Meta’s strongest model read as open, shared fate moved with it	28	84.0	81.0	another line-up leads by 3; drawn, 3 labs have two testers of one kind (SpaceX, Mistral, IBM)	
+full	as drawn	0	194.5	194.5	keeps the top score	
+full	IBM’s software rivals (Google, Amazon, Microsoft) at RIVAL 3	6	194.5	194.5	keeps the top score	
+full	app stores named in a filing at NEEDS 3	10	194.5	194.5	keeps the top score	
+full	Amazon not fit to test	1	194.5	-	drawn line-up not allowed: Amazon testing Ant Group, Amazon testing China Mobile	
+full	Tencent not fit to test	1	194.0	-	drawn line-up not allowed: Tencent testing ByteDance, Tencent testing Xiaomi, Tencent testing Baidu	
+full	China Mobile not fit to test	1	196.0	-	drawn line-up not allowed: China Mobile testing Google, China Mobile testing Nvidia, China Mobile testing Meituan	Google: rule 4 bent; StepFun: rule 4 bent; China Mobile: rule 4 bent
+full	Huawei and iFlytek fit to test	2	194.5	194.5	keeps the top score	
+full	Nvidia needs Mistral at 2 (joint base model)	1	194.5	194.5	keeps the top score	
+full	Tencent pays 2 to four Chinese labs it holds shares in (DeepSeek, Moonshot, MiniMax, Z.ai)	4	194.5	194.5	keeps the top score	
+full	Anthropic’s accusations of seven Chinese labs not counted (FEUD 0)	14	191.0	189.5	another line-up leads by 1.5	
+full	Baidu / Xiaomi lawsuit ended (FEUD 1)	2	194.5	194.5	keeps the top score	
+full	Alibaba / Meituan complaint not counted (FEUD 0)	2	194.5	194.5	keeps the top score	
+full	SKILL of Anthropic at its low, 2	1	191.5	191.5	keeps the top score	
+full	SKILL of OpenAI at its low, 2	1	191.5	191.5	keeps the top score	
+full	SenseTime and iFlytek at RIVAL 3 with every Chinese lab where 3 is in range	32	195.5	194.5	another line-up leads by 1	
+full	Meta’s strongest model read as open, shared fate moved with it	64	198.0	195.5	another line-up leads by 2.5	Google: rule 4 bent; Alibaba: rule 4 bent; Huawei: rule 4 bent

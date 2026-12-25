@@ -1,211 +1,211 @@
 tester	target	verdict	value	OWN	PAID	NEEDS	FATE	RIVAL	FEUD	SKILL	role	bench_rank	bench_note	share_of_runs	barred_share
-Anthropic	OpenAI	CLEAR	3.5	0	0	0	2	3	2	3	bench	1	swap: OpenAI tests it	0.159	0.0
-Google	OpenAI	CLEAR	2.0	0	1	0	2	3	1	3	bench	7	-	0.092	0.0
-SpaceX	OpenAI	CLEAR	2.0	0	0	1	2	3	3	2	rival		-	0.405	0.0
-Meta	OpenAI	CLEAR	2.5	0	0	1	2	3	2	3	bench	5	-	0.159	0.0
+Anthropic	OpenAI	CLEAR	3.5	0	0	0	2	3	2	3	bench	1	swap: OpenAI tests it	0.13	0.0
+Google	OpenAI	CLEAR	1.5	0	1	1	2	3	0	3	bench	8	-	0.101	0.0
+SpaceX	OpenAI	CLEAR	2.0	0	0	1	2	3	3	2	rival		-	0.32	0.0
+Meta	OpenAI	CLEAR	2.0	0	0	1	2	3	1	3	bench	5	-	0.155	0.0
 Microsoft	OpenAI	BARRED	-1.0	3	3	3	2	3	1	2	barred		-	0	1.0
-Amazon	OpenAI	BARRED	-2.0	2	2	1	2	2	0	1	barred		-	0	1.0
-Nvidia	OpenAI	BARRED	-2.5	2	3	0	1	1	0	1	barred		-	0	0.751
-Mistral	OpenAI	CLEAR	3.5	0	0	0	0	2	1	2	outsider		-	0.407	0.0
-Cohere	OpenAI	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0	0.0
-Thinking Machines	OpenAI	CLEAR	3.0	0	0	0	0	2	0	2	bench	3	swap: OpenAI tests it	0.25	0.0
-Reflection	OpenAI	CLEAR	3.0	0	0	0	0	2	0	2	bench	2	-	0.253	0.0
-Subquadratic	OpenAI	CLEAR	0.5	0	0	0	1	3	0	0	not ready		-	0	0.0
-Apple	OpenAI	CLEAR	2.5	0	1	1	1	2	3	2	bench	4	swap: OpenAI tests it	0.233	0.0
-IBM	OpenAI	CLEAR	2.5	0	0	1	0	2	1	2	bench	6	-	0.042	0.0
-OpenAI	Anthropic	CLEAR	3.5	0	0	0	2	3	2	3	rival		-	0.834	0.0
-Google	Anthropic	BARRED	-0.5	3	2	0	2	3	0	3	barred		-	0	1.0
-SpaceX	Anthropic	BARRED	-0.5	0	3	0	2	3	2	2	barred		-	0	1.0
-Meta	Anthropic	FLAGGED	1.5	0	0	2	2	3	2	3	bench	4	-	0.107	0.0
-Microsoft	Anthropic	BARRED	0.0	2	2	2	2	3	1	2	barred		-	0	0.929
-Amazon	Anthropic	BARRED	-1.5	3	2	2	1	3	0	1	barred		-	0	1.0
-Nvidia	Anthropic	FLAGGED	-1.0	2	1	0	1	1	1	1	not ready		-	0	0.181
-Mistral	Anthropic	CLEAR	3.5	0	0	0	0	2	1	2	outsider		-	0.355	0.0
-Cohere	Anthropic	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0	0.0
-Thinking Machines	Anthropic	CLEAR	3.0	0	0	0	0	2	0	2	bench	2	swap: Anthropic tests it	0.28	0.0
-Reflection	Anthropic	CLEAR	3.0	0	0	0	0	2	0	2	bench	1	swap: Anthropic tests it	0.297	0.0
-Subquadratic	Anthropic	CLEAR	0.5	0	0	0	1	3	0	0	not ready		-	0	0.0
-Apple	Anthropic	CLEAR	1.0	0	1	1	1	2	0	2	bench	5	-	0.064	0.0
-IBM	Anthropic	CLEAR	2.0	0	0	1	0	2	0	2	bench	3	-	0.063	0.0
-OpenAI	Google	CLEAR	2.0	0	0	1	2	3	1	3	bench	1	-	0.403	0.264
+Amazon	OpenAI	BARRED	-1.0	2	2	1	2	2	0	2	barred		-	0	1.0
+Nvidia	OpenAI	BARRED	-1.5	2	3	1	1	1	0	2	barred		-	0.003	0.822
+Mistral	OpenAI	CLEAR	3.5	0	0	0	0	2	1	2	outsider		-	0.601	0.0
+Cohere	OpenAI	CLEAR	2.0	0	0	1	0	2	0	2	bench	6	-	0.078	0.0
+Thinking Machines	OpenAI	CLEAR	2.0	0	0	1	0	2	0	2	bench	7	swap: OpenAI tests it	0.013	0.0
+Reflection	OpenAI	CLEAR	3.0	0	0	0	0	2	0	2	bench	2	-	0.241	0.0
+Subquadratic	OpenAI	CLEAR	1.0	0	0	0	1	3	1	0	not ready		-	0	0.0
+Apple	OpenAI	CLEAR	2.5	0	1	1	1	2	3	2	bench	3	swap: OpenAI tests it	0.308	0.0
+IBM	OpenAI	CLEAR	2.5	0	0	1	0	2	1	2	bench	4	-	0.051	0.0
+OpenAI	Anthropic	CLEAR	3.5	0	0	0	2	3	2	3	rival		-	0.857	0.0
+Google	Anthropic	BARRED	-0.5	3	2	1	2	3	0	3	barred		-	0	1.0
+SpaceX	Anthropic	BARRED	-0.5	0	3	1	2	3	2	2	barred		-	0	1.0
+Meta	Anthropic	FLAGGED	1.5	0	0	2	2	3	2	3	bench	5	-	0.074	0.0
+Microsoft	Anthropic	BARRED	0.0	2	2	2	2	3	1	2	barred		-	0.001	0.929
+Amazon	Anthropic	BARRED	-0.5	3	2	2	1	3	0	2	barred		-	0	1.0
+Nvidia	Anthropic	FLAGGED	0.0	2	1	1	1	1	1	2	bench	7	barred from both seated testers	0.006	0.181
+Mistral	Anthropic	CLEAR	3.5	0	0	0	0	2	1	2	outsider		-	0.174	0.0
+Cohere	Anthropic	CLEAR	3.5	0	0	0	0	2	1	2	bench	1	swap: Anthropic tests it	0.472	0.0
+Thinking Machines	Anthropic	CLEAR	3.0	0	0	0	0	2	0	2	bench	2	-	0.205	0.0
+Reflection	Anthropic	CLEAR	3.0	0	0	0	0	2	0	2	bench	3	swap: Anthropic tests it	0.18	0.0
+Subquadratic	Anthropic	CLEAR	1.0	0	0	0	1	3	1	0	not ready		-	0	0.0
+Apple	Anthropic	CLEAR	1.0	0	1	1	1	2	0	2	bench	6	-	0.024	0.0
+IBM	Anthropic	CLEAR	2.0	0	0	1	0	2	0	2	bench	4	-	0.009	0.0
+OpenAI	Google	FLAGGED	0.5	0	0	2	2	3	0	3	bench	7	-	0.269	0.264
 Anthropic	Google	BARRED	-0.5	3	0	3	2	3	0	3	barred		-	0	1.0
-SpaceX	Google	BARRED	-1.5	2	3	2	2	3	0	2	barred		-	0	1.0
-Meta	Google	FLAGGED	0.5	0	0	2	2	3	0	3	bench	5	-	0.051	0.247
-Microsoft	Google	CLEAR	1.5	0	0	0	2	3	0	2	rival		-	0.499	0.0
-Amazon	Google	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0.067	0.0
-Nvidia	Google	CLEAR	0.0	0	1	0	1	2	0	1	not ready		-	0	0.0
-Mistral	Google	CLEAR	2.0	0	0	1	0	2	0	2	bench	3	-	0.252	0.0
-Cohere	Google	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0	0.0
-Thinking Machines	Google	FLAGGED	1.0	0	0	2	0	2	0	2	bench	4	-	0.008	0.242
-Reflection	Google	CLEAR	2.0	0	0	1	0	2	0	2	bench	2	-	0.359	0.0
+SpaceX	Google	BARRED	-1.0	2	3	2	2	3	1	2	barred		-	0	1.0
+Meta	Google	FLAGGED	0.5	0	0	2	2	3	0	3	bench	8	-	0.133	0.247
+Microsoft	Google	CLEAR	1.5	0	0	1	2	3	2	2	rival		-	0.52	0.0
+Amazon	Google	CLEAR	1.0	0	0	1	1	2	0	2	bench	3	swap: Google tests it	0.115	0.0
+Nvidia	Google	CLEAR	1.0	0	1	1	1	2	0	2	bench	5	swap: Google tests it	0.033	0.0
+Mistral	Google	CLEAR	2.0	0	0	1	0	2	0	2	bench	2	-	0.197	0.0
+Cohere	Google	FLAGGED	1.0	0	0	2	0	2	0	2	bench	4	-	0.034	0.224
+Thinking Machines	Google	FLAGGED	1.0	0	0	2	0	2	0	2	bench	6	-	0.006	0.242
+Reflection	Google	CLEAR	2.0	0	0	1	0	2	0	2	outsider		-	0.317	0.0
 Subquadratic	Google	CLEAR	0.5	0	0	0	1	3	0	0	not ready		-	0	0.0
 Apple	Google	BARRED	-2.0	0	2	3	2	2	0	2	barred		-	0	1.0
-IBM	Google	CLEAR	2.0	0	0	1	0	2	0	2	outsider		-	0.361	0.0
-OpenAI	SpaceX	CLEAR	3.0	0	1	1	2	3	3	3	bench	2	swap: SpaceX tests it	0.191	0.0
-Anthropic	SpaceX	BARRED	0.5	0	0	3	2	3	2	3	barred		-	0.013	0.752
-Google	SpaceX	BARRED	0.5	2	0	2	2	3	0	3	barred		-	0	1.0
-Meta	SpaceX	CLEAR	2.5	0	0	0	2	3	0	3	bench	5	-	0.152	0.0
-Microsoft	SpaceX	CLEAR	3.0	0	0	0	2	3	3	2	rival		-	0.42	0.0
-Amazon	SpaceX	CLEAR	2.0	0	0	0	1	2	2	1	not ready		-	0.122	0.0
-Nvidia	SpaceX	FLAGGED	-1.5	1	2	0	1	1	0	1	not ready		-	0	0.371
-Mistral	SpaceX	CLEAR	3.0	0	0	0	0	2	0	2	bench	1	swap: SpaceX tests it	0.197	0.0
-Cohere	SpaceX	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0	0.0
-Thinking Machines	SpaceX	CLEAR	3.0	0	0	0	0	2	0	2	outsider		-	0.344	0.0
+IBM	Google	CLEAR	2.0	0	0	1	0	2	0	2	bench	1	-	0.376	0.0
+OpenAI	SpaceX	CLEAR	3.0	0	1	1	2	3	3	3	bench	1	swap: SpaceX tests it	0.29	0.0
+Anthropic	SpaceX	BARRED	0.5	0	0	3	2	3	2	3	barred		-	0.014	0.752
+Google	SpaceX	BARRED	1.0	2	0	2	2	3	1	3	barred		-	0	1.0
+Meta	SpaceX	CLEAR	3.0	0	0	0	2	3	1	3	rival		-	0.337	0.0
+Microsoft	SpaceX	CLEAR	2.0	0	0	1	2	3	3	2	bench	6	-	0.146	0.0
+Amazon	SpaceX	CLEAR	2.0	0	0	1	1	2	2	2	bench	7	-	0.068	0.0
+Nvidia	SpaceX	FLAGGED	-0.5	1	2	1	1	1	0	2	bench	8	-	0.006	0.478
+Mistral	SpaceX	CLEAR	3.0	0	0	0	0	2	0	2	bench	3	-	0.186	0.0
+Cohere	SpaceX	CLEAR	3.0	0	0	0	0	2	0	2	bench	2	-	0.267	0.0
+Thinking Machines	SpaceX	CLEAR	3.0	0	0	0	0	2	0	2	outsider		-	0.333	0.0
 Reflection	SpaceX	BARRED	0.0	0	0	3	0	2	0	2	barred		-	0	1.0
 Subquadratic	SpaceX	CLEAR	0.0	0	0	0	1	2	0	0	not ready		-	0	0.0
-Apple	SpaceX	CLEAR	2.5	0	1	0	1	2	3	2	bench	3	-	0.308	0.0
-IBM	SpaceX	CLEAR	2.5	0	0	0	0	1	0	2	bench	4	-	0.253	0.0
-OpenAI	Meta	CLEAR	2.5	0	1	0	2	3	2	3	bench	3	-	0.195	0.0
-Anthropic	Meta	FLAGGED	1.5	0	2	0	2	3	2	3	bench	6	-	0.061	0.0
-Google	Meta	CLEAR	1.5	0	1	0	2	3	0	3	bench	7	-	0.058	0.0
-SpaceX	Meta	CLEAR	1.5	0	0	0	2	3	0	2	bench	5	-	0.245	0.0
-Microsoft	Meta	CLEAR	1.5	0	1	0	2	3	2	2	bench	8	-	0.046	0.0
-Amazon	Meta	CLEAR	1.0	0	1	0	1	2	2	1	not ready		-	0.04	0.0
-Nvidia	Meta	CLEAR	-0.5	1	1	0	1	1	0	1	not ready		-	0	0.0
-Mistral	Meta	CLEAR	3.0	0	0	0	0	2	0	2	bench	2	swap: Meta tests it	0.215	0.0
-Cohere	Meta	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0	0.0
-Thinking Machines	Meta	CLEAR	3.0	0	0	0	0	2	0	2	outsider		-	0.286	0.0
-Reflection	Meta	CLEAR	3.0	0	0	0	0	2	0	2	bench	1	swap: Meta tests it	0.358	0.0
+Apple	SpaceX	CLEAR	2.5	0	1	0	1	2	3	2	bench	4	-	0.258	0.0
+IBM	SpaceX	CLEAR	2.5	0	0	0	0	1	0	2	bench	5	-	0.096	0.0
+OpenAI	Meta	CLEAR	2.0	0	1	0	2	3	1	3	bench	4	-	0.142	0.0
+Anthropic	Meta	FLAGGED	1.5	0	2	0	2	3	2	3	bench	8	-	0.025	0.0
+Google	Meta	CLEAR	1.5	0	1	1	2	3	0	3	bench	7	-	0.078	0.0
+SpaceX	Meta	CLEAR	1.0	0	0	1	2	3	1	2	bench	9	swap: Meta tests it	0.068	0.0
+Microsoft	Meta	CLEAR	0.5	0	1	1	2	3	0	2	bench	10	-	0.04	0.0
+Amazon	Meta	CLEAR	2.0	0	1	1	1	2	2	2	bench	5	-	0.089	0.0
+Nvidia	Meta	CLEAR	0.5	1	1	0	1	1	0	2	bench	11	-	0.026	0.0
+Mistral	Meta	CLEAR	3.0	0	0	0	0	2	0	2	bench	3	swap: Meta tests it	0.153	0.0
+Cohere	Meta	CLEAR	3.0	0	0	0	0	2	0	2	bench	2	-	0.234	0.0
+Thinking Machines	Meta	CLEAR	3.0	0	0	0	0	2	0	2	outsider		-	0.228	0.0
+Reflection	Meta	CLEAR	3.0	0	0	0	0	2	0	2	bench	1	-	0.258	0.0
 Subquadratic	Meta	CLEAR	0.0	0	0	0	1	2	0	0	not ready		-	0	0.0
-Apple	Meta	CLEAR	2.0	0	0	0	1	2	0	2	rival		-	0.424	0.0
-IBM	Meta	CLEAR	2.0	0	0	1	0	2	0	2	bench	4	swap: Meta tests it	0.071	0.0
+Apple	Meta	CLEAR	2.5	0	0	0	1	2	1	2	rival		-	0.628	0.0
+IBM	Meta	CLEAR	2.0	0	0	1	0	2	0	2	bench	6	swap: Meta tests it	0.031	0.0
 OpenAI	Microsoft	BARRED	0.0	3	0	3	2	3	1	3	barred		-	0	1.0
-Anthropic	Microsoft	BARRED	0.0	2	1	3	2	3	1	3	barred		-	0	1.0
-Google	Microsoft	CLEAR	2.5	0	0	0	2	3	0	3	bench	3	swap: Microsoft tests it	0.242	0.0
-SpaceX	Microsoft	CLEAR	2.0	0	0	1	2	3	3	2	bench	4	swap: Microsoft tests it	0.223	0.0
-Meta	Microsoft	CLEAR	2.5	0	0	1	2	3	2	3	bench	2	-	0.262	0.0
-Amazon	Microsoft	CLEAR	0.5	0	0	1	1	3	0	1	not ready		-	0.016	0.0
-Nvidia	Microsoft	CLEAR	0.0	0	1	0	1	2	0	1	not ready		-	0	0.0
+Anthropic	Microsoft	BARRED	0.0	2	2	3	2	3	1	3	barred		-	0	1.0
+Google	Microsoft	CLEAR	2.5	0	1	0	2	3	2	3	bench	2	swap: Microsoft tests it	0.25	0.0
+SpaceX	Microsoft	CLEAR	2.0	0	1	1	2	3	3	2	bench	4	-	0.351	0.0
+Meta	Microsoft	CLEAR	1.5	0	0	1	2	3	0	3	bench	7	-	0.093	0.0
+Amazon	Microsoft	CLEAR	2.5	0	1	1	1	3	2	2	bench	3	-	0.18	0.056
+Nvidia	Microsoft	CLEAR	1.0	0	1	1	1	2	0	2	bench	8	-	0.04	0.0
 Mistral	Microsoft	BARRED	0.0	1	3	1	0	2	0	2	barred		-	0	0.814
-Cohere	Microsoft	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0	0.0
-Thinking Machines	Microsoft	CLEAR	3.0	0	0	0	0	2	0	2	bench	1	-	0.345	0.0
-Reflection	Microsoft	CLEAR	3.0	0	0	0	0	2	0	2	outsider		-	0.492	0.0
+Cohere	Microsoft	CLEAR	2.0	0	0	1	0	2	0	2	bench	5	-	0.073	0.0
+Thinking Machines	Microsoft	CLEAR	3.0	0	0	0	0	2	0	2	bench	1	-	0.425	0.0
+Reflection	Microsoft	CLEAR	3.0	0	0	0	0	2	0	2	outsider		-	0.28	0.0
 Subquadratic	Microsoft	CLEAR	0.0	0	0	0	1	2	0	0	not ready		-	0	0.0
-Apple	Microsoft	CLEAR	2.0	0	0	0	1	2	0	2	rival		-	0.307	0.0
-IBM	Microsoft	CLEAR	2.0	0	0	1	0	2	0	2	bench	5	-	0.112	0.0
+Apple	Microsoft	CLEAR	2.0	0	0	0	1	2	0	2	rival		-	0.278	0.0
+IBM	Microsoft	CLEAR	2.0	0	0	1	0	2	0	2	bench	6	-	0.029	0.0
 OpenAI	Amazon	BARRED	0.0	2	1	2	2	2	0	3	barred		-	0	1.0
 Anthropic	Amazon	BARRED	0.5	3	1	3	1	3	0	3	barred		-	0	1.0
-Google	Amazon	CLEAR	3.0	0	0	0	1	2	0	3	outsider		-	0.605	0.0
-SpaceX	Amazon	CLEAR	2.0	0	1	1	1	2	2	2	bench	5	barred from both seated testers	0.112	0.0
-Meta	Amazon	FLAGGED	2.0	0	0	2	1	2	2	3	bench	6	-	0.029	0.0
-Microsoft	Amazon	CLEAR	2.5	0	0	0	1	3	0	2	bench	1	-	0.272	0.0
-Nvidia	Amazon	CLEAR	-1.0	0	1	1	2	2	0	1	not ready		-	0	0.075
-Mistral	Amazon	CLEAR	2.0	0	0	0	1	2	0	2	bench	3	-	0.181	0.0
-Cohere	Amazon	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0	0.0
-Thinking Machines	Amazon	CLEAR	2.0	0	0	0	1	2	0	2	bench	2	-	0.227	0.0
-Reflection	Amazon	CLEAR	2.0	0	0	0	1	2	0	2	rival		-	0.425	0.0
+Google	Amazon	CLEAR	3.0	0	0	0	1	2	0	3	outsider		-	0.583	0.0
+SpaceX	Amazon	CLEAR	2.0	0	1	1	1	2	2	2	bench	3	-	0.106	0.0
+Meta	Amazon	FLAGGED	2.0	0	0	2	1	2	2	3	bench	4	-	0.023	0.0
+Microsoft	Amazon	CLEAR	2.5	0	0	1	1	3	2	2	bench	1	-	0.189	0.0
+Nvidia	Amazon	CLEAR	0.0	0	1	1	2	2	0	2	bench	9	swap: Amazon tests it	0.03	0.075
+Mistral	Amazon	CLEAR	1.0	0	0	1	1	2	0	2	bench	6	-	0.099	0.0
+Cohere	Amazon	CLEAR	1.0	0	0	1	1	2	0	2	bench	5	-	0.115	0.0
+Thinking Machines	Amazon	CLEAR	2.0	0	0	0	1	2	0	2	rival		-	0.638	0.0
+Reflection	Amazon	CLEAR	1.0	0	0	1	1	2	0	2	bench	8	-	0.03	0.0
 Subquadratic	Amazon	CLEAR	1.0	0	0	0	0	2	0	0	not ready		-	0	0.0
-Apple	Amazon	CLEAR	2.0	0	0	1	0	2	0	2	bench	4	-	0.129	0.0
-IBM	Amazon	CLEAR	1.0	0	0	1	1	2	0	2	bench	7	-	0.018	0.0
-OpenAI	Nvidia	BARRED	0.5	2	0	2	1	1	0	3	barred		-	0	1.0
-Anthropic	Nvidia	BARRED	1.0	2	0	2	1	1	1	3	barred		-	0.117	0.617
-Google	Nvidia	CLEAR	2.0	0	0	1	1	2	0	3	outsider		-	0.665	0.0
-SpaceX	Nvidia	BARRED	-1.5	1	0	3	1	1	0	2	barred		-	0.009	0.817
-Meta	Nvidia	FLAGGED	0.5	1	0	2	1	1	0	3	bench	2	-	0.237	0.257
-Microsoft	Nvidia	FLAGGED	0.0	0	0	2	1	2	0	2	bench	3	-	0.126	0.247
-Amazon	Nvidia	CLEAR	-1.0	0	1	1	2	2	0	1	not ready		-	0.167	0.059
-Mistral	Nvidia	BARRED	-2.5	2	0	3	2	1	0	2	barred		-	0.008	0.935
-Cohere	Nvidia	BARRED	-2.5	2	0	3	1	1	0	1	barred		-	0	0.938
-Thinking Machines	Nvidia	BARRED	-2.5	2	0	3	2	1	0	2	barred		-	0.006	0.931
+Apple	Amazon	CLEAR	2.0	0	0	1	0	2	0	2	bench	2	-	0.114	0.0
+IBM	Amazon	CLEAR	1.0	0	0	1	1	2	0	2	bench	7	-	0.071	0.0
+OpenAI	Nvidia	BARRED	0.5	2	1	2	1	1	0	3	barred		-	0	1.0
+Anthropic	Nvidia	BARRED	1.0	2	0	2	1	1	1	3	barred		-	0.019	0.819
+Google	Nvidia	CLEAR	2.0	0	0	1	1	2	0	3	outsider		-	0.707	0.0
+SpaceX	Nvidia	BARRED	-1.5	1	1	3	1	1	0	2	barred		-	0.003	0.863
+Meta	Nvidia	FLAGGED	0.5	1	0	2	1	1	0	3	bench	2	-	0.133	0.257
+Microsoft	Nvidia	FLAGGED	0.0	0	0	2	1	2	0	2	bench	4	-	0.067	0.247
+Amazon	Nvidia	CLEAR	0.0	0	1	1	2	2	0	2	rival		-	0.58	0.059
+Mistral	Nvidia	BARRED	-2.5	2	0	3	2	1	0	2	barred		-	0.005	0.935
+Cohere	Nvidia	BARRED	-1.5	2	0	3	1	1	0	2	barred		-	0.009	0.938
+Thinking Machines	Nvidia	BARRED	-2.5	2	0	3	2	1	0	2	barred		-	0.009	0.931
 Reflection	Nvidia	BARRED	-2.5	2	0	3	2	1	0	2	barred		-	0	1.0
 Subquadratic	Nvidia	BARRED	-2.5	0	0	3	0	1	0	0	barred		-	0	0.747
-Apple	Nvidia	CLEAR	1.5	0	0	1	0	1	0	2	bench	1	-	0.267	0.0
-IBM	Nvidia	FLAGGED	0.0	0	1	2	1	2	0	2	rival		-	0.396	0.259
-OpenAI	Mistral	CLEAR	4.5	0	0	0	0	2	1	3	bench	2	swap: Mistral tests it	0.373	0.0
-Anthropic	Mistral	CLEAR	4.5	0	0	0	0	2	1	3	bench	1	swap: Mistral tests it	0.597	0.0
-Google	Mistral	CLEAR	3.0	0	1	0	0	2	0	3	bench	3	-	0.116	0.0
-SpaceX	Mistral	CLEAR	3.0	0	0	0	0	2	0	2	outsider		-	0.129	0.0
-Meta	Mistral	CLEAR	4.0	0	0	0	0	2	0	3	outsider		-	0.427	0.0
-Microsoft	Mistral	FLAGGED	1.0	1	0	2	0	2	0	2	bench	8	-	0.001	0.0
-Amazon	Mistral	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0.066	0.0
-Nvidia	Mistral	FLAGGED	-2.5	2	1	0	2	1	0	1	not ready		-	0	0.354
-Cohere	Mistral	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0	0.0
-Thinking Machines	Mistral	CLEAR	1.0	0	0	0	2	2	0	2	bench	6	-	0.083	0.0
-Reflection	Mistral	CLEAR	1.0	0	0	0	2	2	0	2	bench	5	-	0.102	0.0
+Apple	Nvidia	CLEAR	1.5	0	0	1	0	1	0	2	bench	1	-	0.233	0.0
+IBM	Nvidia	FLAGGED	0.0	0	1	2	1	2	0	2	bench	3	-	0.235	0.259
+OpenAI	Mistral	CLEAR	4.5	0	0	0	0	2	1	3	bench	2	swap: Mistral tests it	0.123	0.0
+Anthropic	Mistral	CLEAR	4.5	0	0	0	0	2	1	3	bench	1	swap: Mistral tests it	0.714	0.0
+Google	Mistral	CLEAR	3.0	0	1	1	0	2	0	3	bench	4	-	0.027	0.0
+SpaceX	Mistral	CLEAR	3.0	0	0	0	0	2	0	2	bench	3	-	0.072	0.0
+Meta	Mistral	CLEAR	4.0	0	0	0	0	2	0	3	outsider		-	0.435	0.0
+Microsoft	Mistral	FLAGGED	1.0	1	0	2	0	2	0	2	bench	10	-	0	0.0
+Amazon	Mistral	CLEAR	1.0	0	0	1	1	2	0	2	bench	8	-	0.09	0.0
+Nvidia	Mistral	FLAGGED	-1.5	2	1	1	2	1	0	2	bench	11	-	0.003	0.461
+Cohere	Mistral	CLEAR	1.0	0	0	1	1	2	0	2	bench	7	swap: Mistral tests it	0.118	0.0
+Thinking Machines	Mistral	CLEAR	1.0	0	0	0	2	2	0	2	bench	6	-	0.173	0.0
+Reflection	Mistral	CLEAR	1.0	0	0	0	2	2	0	2	rival		-	0.193	0.0
 Subquadratic	Mistral	CLEAR	1.0	0	0	0	0	2	0	0	not ready		-	0	0.0
-Apple	Mistral	CLEAR	2.5	0	0	0	0	1	0	2	bench	4	-	0.08	0.0
-IBM	Mistral	CLEAR	1.0	1	0	1	1	2	0	2	bench	7	-	0.025	0.061
-OpenAI	Cohere	CLEAR	4.0	0	0	0	0	2	0	3	bench	3	-	0.097	0.0
-Anthropic	Cohere	CLEAR	4.0	0	0	0	0	2	0	3	outsider		-	0.423	0.0
-Google	Cohere	CLEAR	4.0	0	0	0	0	2	0	3	bench	1	-	0.43	0.0
-SpaceX	Cohere	CLEAR	3.0	0	0	0	0	2	0	2	bench	4	-	0.097	0.0
-Meta	Cohere	CLEAR	4.0	0	0	0	0	2	0	3	bench	2	-	0.346	0.0
-Microsoft	Cohere	CLEAR	3.0	0	0	0	0	2	0	2	bench	5	-	0.065	0.0
-Amazon	Cohere	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0.035	0.0
-Nvidia	Cohere	FLAGGED	-1.5	2	1	0	1	1	0	1	not ready		-	0	0.256
-Mistral	Cohere	CLEAR	2.0	0	0	0	1	2	0	2	bench	7	-	0.149	0.0
-Thinking Machines	Cohere	CLEAR	2.0	0	0	0	1	2	0	2	bench	9	-	0.065	0.0
-Reflection	Cohere	CLEAR	2.0	0	0	0	1	2	0	2	bench	8	-	0.117	0.0
+Apple	Mistral	CLEAR	2.5	0	0	0	0	1	0	2	bench	5	-	0.012	0.0
+IBM	Mistral	CLEAR	1.0	1	0	1	1	2	0	2	bench	9	-	0.043	0.061
+OpenAI	Cohere	CLEAR	4.0	0	0	0	0	2	0	3	bench	3	-	0.076	0.0
+Anthropic	Cohere	CLEAR	4.5	0	0	0	0	2	1	3	outsider		-	0.396	0.0
+Google	Cohere	CLEAR	4.0	0	0	0	0	2	0	3	bench	1	-	0.465	0.0
+SpaceX	Cohere	CLEAR	3.0	0	0	0	0	2	0	2	bench	4	-	0.034	0.0
+Meta	Cohere	CLEAR	4.0	0	0	0	0	2	0	3	bench	2	-	0.218	0.0
+Microsoft	Cohere	CLEAR	2.0	0	0	1	0	2	0	2	bench	9	barred from both seated testers	0.013	0.0
+Amazon	Cohere	CLEAR	1.0	0	0	1	1	2	0	2	bench	10	-	0.076	0.0
+Nvidia	Cohere	FLAGGED	-0.5	2	1	0	1	1	0	2	bench	11	barred from both seated testers	0.013	0.256
+Mistral	Cohere	CLEAR	2.0	0	0	0	1	2	0	2	rival		-	0.207	0.0
+Thinking Machines	Cohere	CLEAR	2.0	0	0	0	1	2	0	2	bench	8	swap: Cohere tests it	0.114	0.0
+Reflection	Cohere	CLEAR	2.0	0	0	0	1	2	0	2	bench	6	-	0.203	0.0
 Subquadratic	Cohere	CLEAR	1.0	0	0	0	0	2	0	0	not ready		-	0	0.0
-Apple	Cohere	CLEAR	2.5	0	0	0	0	1	0	2	bench	6	-	0.008	0.0
-IBM	Cohere	CLEAR	2.0	0	0	0	1	2	0	2	rival		-	0.169	0.0
-OpenAI	Thinking Machines	CLEAR	4.0	0	0	0	0	2	0	3	outsider		-	0.238	0.0
-Anthropic	Thinking Machines	CLEAR	4.0	0	0	0	0	2	0	3	outsider		-	0.601	0.0
-Google	Thinking Machines	CLEAR	3.0	0	1	0	0	2	0	3	bench	4	-	0.077	0.0
-SpaceX	Thinking Machines	CLEAR	3.0	0	0	0	0	2	0	2	bench	2	swap: Thinking Machines tests it	0.136	0.0
-Meta	Thinking Machines	CLEAR	4.0	0	0	0	0	2	0	3	bench	1	swap: Thinking Machines tests it	0.402	0.0
-Microsoft	Thinking Machines	CLEAR	3.0	0	0	0	0	2	0	2	bench	3	barred from both seated testers	0.108	0.0
-Amazon	Thinking Machines	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0.071	0.0
-Nvidia	Thinking Machines	FLAGGED	-2.5	2	1	0	2	1	0	1	not ready		-	0	0.386
-Mistral	Thinking Machines	CLEAR	1.0	0	0	0	2	2	0	2	bench	8	-	0.045	0.0
-Cohere	Thinking Machines	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0	0.0
-Reflection	Thinking Machines	CLEAR	1.0	0	0	0	2	2	0	2	bench	7	-	0.085	0.0
+Apple	Cohere	CLEAR	2.5	0	0	0	0	1	0	2	bench	5	-	0	0.0
+IBM	Cohere	CLEAR	2.0	0	0	0	1	2	0	2	bench	7	swap: Cohere tests it	0.186	0.0
+OpenAI	Thinking Machines	CLEAR	4.0	0	0	0	0	2	0	3	outsider		-	0.184	0.0
+Anthropic	Thinking Machines	CLEAR	4.0	0	0	0	0	2	0	3	bench	1	-	0.407	0.0
+Google	Thinking Machines	CLEAR	3.0	0	1	0	0	2	0	3	bench	5	-	0.029	0.0
+SpaceX	Thinking Machines	CLEAR	3.0	0	0	0	0	2	0	2	bench	4	swap: Thinking Machines tests it	0.122	0.0
+Meta	Thinking Machines	CLEAR	4.0	0	0	0	0	2	0	3	bench	2	swap: Thinking Machines tests it	0.356	0.0
+Microsoft	Thinking Machines	CLEAR	3.0	0	0	0	0	2	0	2	bench	3	-	0.163	0.0
+Amazon	Thinking Machines	CLEAR	2.0	0	0	0	1	2	0	2	bench	7	swap: Thinking Machines tests it	0.17	0.0
+Nvidia	Thinking Machines	FLAGGED	-1.5	2	1	0	2	1	0	2	bench	11	barred from both seated testers	0.004	0.386
+Mistral	Thinking Machines	CLEAR	1.0	0	0	0	2	2	0	2	bench	10	-	0.036	0.0
+Cohere	Thinking Machines	CLEAR	2.0	0	0	0	1	2	0	2	rival		-	0.258	0.0
+Reflection	Thinking Machines	CLEAR	1.0	0	0	0	2	2	0	2	bench	9	-	0.1	0.0
 Subquadratic	Thinking Machines	CLEAR	1.0	0	0	0	0	2	0	0	not ready		-	0	0.0
-Apple	Thinking Machines	CLEAR	2.5	0	0	0	0	1	0	2	bench	5	swap: Thinking Machines tests it	0.049	0.0
-IBM	Thinking Machines	CLEAR	1.5	0	0	0	1	1	0	2	bench	6	-	0.189	0.0
-OpenAI	Reflection	CLEAR	4.0	0	0	0	0	2	0	3	bench	1	-	0.302	0.0
-Anthropic	Reflection	CLEAR	4.0	0	0	0	0	2	0	3	outsider		-	0.65	0.0
-Google	Reflection	CLEAR	3.0	0	1	0	0	2	0	3	bench	3	-	0.046	0.0
-SpaceX	Reflection	FLAGGED	1.0	0	2	0	0	2	0	2	bench	8	-	0.003	0.0
-Meta	Reflection	CLEAR	4.0	0	0	0	0	2	0	3	outsider		-	0.382	0.0
-Microsoft	Reflection	CLEAR	3.0	0	0	0	0	2	0	2	bench	2	swap: Reflection tests it	0.107	0.0
-Amazon	Reflection	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0.043	0.0
-Nvidia	Reflection	FLAGGED	-2.5	2	1	0	2	1	0	1	not ready		-	0	0.246
-Mistral	Reflection	CLEAR	1.0	0	0	0	2	2	0	2	bench	7	-	0.043	0.0
-Cohere	Reflection	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0	0.0
-Thinking Machines	Reflection	CLEAR	1.0	0	0	0	2	2	0	2	bench	6	-	0.06	0.0
+Apple	Thinking Machines	CLEAR	2.5	0	0	0	0	1	0	2	bench	6	-	0.013	0.0
+IBM	Thinking Machines	CLEAR	1.5	0	0	0	1	1	0	2	bench	8	-	0.158	0.0
+OpenAI	Reflection	CLEAR	4.0	0	0	0	0	2	0	3	bench	2	-	0.162	0.0
+Anthropic	Reflection	CLEAR	4.0	0	0	0	0	2	0	3	outsider		-	0.512	0.0
+Google	Reflection	CLEAR	3.0	0	1	0	0	2	0	3	bench	4	swap: Reflection tests it	0.019	0.0
+SpaceX	Reflection	FLAGGED	1.0	0	2	0	0	2	0	2	bench	10	-	0	0.0
+Meta	Reflection	CLEAR	4.0	0	0	0	0	2	0	3	bench	1	-	0.36	0.0
+Microsoft	Reflection	CLEAR	3.0	0	0	0	0	2	0	2	bench	3	swap: Reflection tests it	0.203	0.0
+Amazon	Reflection	CLEAR	1.0	0	1	0	1	2	0	2	bench	7	-	0.079	0.0
+Nvidia	Reflection	FLAGGED	-1.5	2	1	0	2	1	0	2	bench	11	-	0.008	0.246
+Mistral	Reflection	CLEAR	1.0	0	0	0	2	2	0	2	bench	9	swap: Reflection tests it	0.021	0.0
+Cohere	Reflection	CLEAR	2.0	0	0	0	1	2	0	2	bench	6	-	0.2	0.0
+Thinking Machines	Reflection	CLEAR	1.0	0	0	0	2	2	0	2	bench	8	-	0.073	0.0
 Subquadratic	Reflection	CLEAR	1.0	0	0	0	0	2	0	0	not ready		-	0	0.0
-Apple	Reflection	CLEAR	2.5	0	0	0	0	1	0	2	bench	4	-	0.068	0.0
-IBM	Reflection	CLEAR	2.0	0	0	0	1	2	0	2	bench	5	swap: Reflection tests it	0.295	0.0
-OpenAI	Subquadratic	CLEAR	3.5	0	0	0	1	3	0	3	bench	2	-	0.029	0.0
-Anthropic	Subquadratic	CLEAR	3.5	0	0	0	1	3	0	3	bench	1	-	0.386	0.0
-Google	Subquadratic	CLEAR	3.5	0	0	0	1	3	0	3	rival		-	0.491	0.0
-SpaceX	Subquadratic	CLEAR	2.0	0	0	0	1	2	0	2	bench	7	-	0.024	0.0
-Meta	Subquadratic	CLEAR	3.0	0	0	0	1	2	0	3	bench	6	-	0.118	0.0
-Microsoft	Subquadratic	CLEAR	2.0	0	0	0	1	2	0	2	bench	8	-	0	0.0
-Amazon	Subquadratic	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0.081	0.0
-Nvidia	Subquadratic	CLEAR	1.5	0	0	0	0	1	0	1	not ready		-	0	0.0
-Mistral	Subquadratic	CLEAR	3.0	0	0	0	0	2	0	2	outsider		-	0.273	0.0
-Cohere	Subquadratic	CLEAR	2.0	0	0	0	0	2	0	1	not ready		-	0	0.0
-Thinking Machines	Subquadratic	CLEAR	3.0	0	0	0	0	2	0	2	bench	5	-	0.136	0.0
-Reflection	Subquadratic	CLEAR	3.0	0	0	0	0	2	0	2	bench	3	-	0.279	0.0
-Apple	Subquadratic	CLEAR	1.5	0	0	0	1	1	0	2	bench	9	-	0	0.0
-IBM	Subquadratic	CLEAR	3.0	0	0	0	0	2	0	2	bench	4	-	0.183	0.0
-OpenAI	Apple	CLEAR	3.5	0	0	1	1	2	3	3	rival		-	0.658	0.0
-Anthropic	Apple	FLAGGED	1.0	0	1	2	1	2	0	3	bench	6	-	0.024	0.367
-Google	Apple	CLEAR	1.0	0	1	1	2	2	0	3	bench	7	-	0.015	0.0
-SpaceX	Apple	FLAGGED	1.5	0	0	2	1	2	3	2	bench	5	-	0.136	0.254
-Meta	Apple	FLAGGED	1.0	0	0	2	1	2	0	3	bench	8	swap: Apple tests it	0.007	0.25
-Microsoft	Apple	CLEAR	2.0	0	0	0	1	2	0	2	bench	4	swap: Apple tests it	0.165	0.0
-Amazon	Apple	CLEAR	1.0	0	1	0	0	2	0	1	not ready		-	0.004	0.0
-Nvidia	Apple	CLEAR	0.5	0	1	0	0	1	0	1	not ready		-	0	0.0
-Mistral	Apple	CLEAR	2.5	0	0	0	0	1	0	2	bench	1	-	0.3	0.0
-Cohere	Apple	CLEAR	1.5	0	0	0	0	1	0	1	not ready		-	0	0.0
-Thinking Machines	Apple	CLEAR	2.5	0	0	0	0	1	0	2	outsider		-	0.199	0.0
-Reflection	Apple	CLEAR	2.5	0	0	0	0	1	0	2	bench	2	-	0.262	0.0
+Apple	Reflection	CLEAR	2.5	0	0	0	0	1	0	2	bench	5	-	0.02	0.0
+IBM	Reflection	CLEAR	2.0	0	0	0	1	2	0	2	rival		-	0.343	0.0
+OpenAI	Subquadratic	CLEAR	4.0	0	0	0	1	3	1	3	bench	1	-	0.141	0.0
+Anthropic	Subquadratic	CLEAR	4.0	0	0	0	1	3	1	3	rival		-	0.4	0.0
+Google	Subquadratic	CLEAR	3.5	0	0	0	1	3	0	3	bench	2	-	0.325	0.0
+SpaceX	Subquadratic	CLEAR	2.0	0	0	0	1	2	0	2	bench	10	-	0.021	0.0
+Meta	Subquadratic	CLEAR	3.0	0	0	0	1	2	0	3	bench	6	-	0.123	0.0
+Microsoft	Subquadratic	CLEAR	2.0	0	0	0	1	2	0	2	bench	11	-	0.003	0.0
+Amazon	Subquadratic	CLEAR	3.0	0	0	0	0	2	0	2	bench	5	-	0.18	0.0
+Nvidia	Subquadratic	CLEAR	2.5	0	0	0	0	1	0	2	bench	9	-	0.13	0.0
+Mistral	Subquadratic	CLEAR	3.0	0	0	0	0	2	0	2	bench	3	-	0.199	0.0
+Cohere	Subquadratic	CLEAR	3.0	0	0	0	0	2	0	2	bench	8	-	0.037	0.0
+Thinking Machines	Subquadratic	CLEAR	3.0	0	0	0	0	2	0	2	bench	7	-	0.116	0.0
+Reflection	Subquadratic	CLEAR	3.0	0	0	0	0	2	0	2	bench	4	-	0.198	0.0
+Apple	Subquadratic	CLEAR	1.5	0	0	0	1	1	0	2	bench	12	-	0	0.0
+IBM	Subquadratic	CLEAR	3.0	0	0	0	0	2	0	2	outsider		-	0.128	0.0
+OpenAI	Apple	CLEAR	3.5	0	1	1	1	2	3	3	rival		-	0.514	0.062
+Anthropic	Apple	FLAGGED	1.0	0	1	2	1	2	0	3	bench	11	-	0.019	0.367
+Google	Apple	CLEAR	1.0	0	1	1	2	2	0	3	bench	10	-	0.023	0.0
+SpaceX	Apple	FLAGGED	1.5	0	0	2	1	2	3	2	bench	7	-	0.126	0.254
+Meta	Apple	FLAGGED	1.5	0	0	2	1	2	1	3	bench	9	swap: Apple tests it	0.033	0.25
+Microsoft	Apple	CLEAR	2.0	0	0	0	1	2	0	2	bench	5	swap: Apple tests it	0.268	0.0
+Amazon	Apple	CLEAR	2.0	0	1	0	0	2	0	2	bench	6	-	0.033	0.0
+Nvidia	Apple	CLEAR	1.5	0	1	0	0	1	0	2	bench	8	-	0.053	0.0
+Mistral	Apple	CLEAR	2.5	0	0	0	0	1	0	2	bench	1	-	0.255	0.0
+Cohere	Apple	CLEAR	2.5	0	0	0	0	1	0	2	bench	4	-	0.056	0.0
+Thinking Machines	Apple	CLEAR	2.5	0	0	0	0	1	0	2	bench	3	-	0.189	0.0
+Reflection	Apple	CLEAR	2.5	0	0	0	0	1	0	2	bench	2	-	0.224	0.0
 Subquadratic	Apple	CLEAR	-0.5	0	0	0	1	1	0	0	not ready		-	0	0.0
-IBM	Apple	CLEAR	2.5	0	0	0	0	1	0	2	bench	3	-	0.23	0.0
-OpenAI	IBM	CLEAR	3.5	0	1	1	0	2	1	3	bench	1	-	0.051	0.0
-Anthropic	IBM	CLEAR	3.0	0	1	1	0	2	0	3	bench	4	-	0.105	0.0
-Google	IBM	CLEAR	3.0	0	1	1	0	2	0	3	bench	3	swap: IBM tests it	0.269	0.0
-SpaceX	IBM	CLEAR	2.5	0	0	0	0	1	0	2	bench	5	-	0.233	0.0
-Meta	IBM	CLEAR	4.0	0	0	0	0	2	0	3	outsider		-	0.518	0.0
-Microsoft	IBM	CLEAR	3.0	0	0	0	0	2	0	2	bench	2	-	0.297	0.0
-Amazon	IBM	CLEAR	0.0	0	1	0	1	2	0	1	not ready		-	0.07	0.0
-Nvidia	IBM	CLEAR	0.0	0	1	1	1	2	0	1	not ready		-	0	0.0
-Mistral	IBM	CLEAR	1.0	1	1	1	1	2	0	2	bench	8	-	0.011	0.056
-Cohere	IBM	CLEAR	1.0	0	0	0	1	2	0	1	not ready		-	0	0.0
-Thinking Machines	IBM	CLEAR	1.5	0	0	0	1	1	0	2	bench	7	-	0.102	0.0
-Reflection	IBM	CLEAR	2.0	0	0	0	1	2	0	2	rival		-	0.25	0.0
+IBM	Apple	CLEAR	2.5	0	0	0	0	1	0	2	outsider		-	0.207	0.0
+OpenAI	IBM	CLEAR	3.5	0	1	1	0	2	1	3	bench	1	-	0.073	0.0
+Anthropic	IBM	CLEAR	3.0	0	1	1	0	2	0	3	bench	3	-	0.06	0.0
+Google	IBM	CLEAR	3.0	0	1	1	0	2	0	3	bench	2	-	0.208	0.0
+SpaceX	IBM	CLEAR	2.5	0	0	0	0	1	0	2	bench	4	-	0.296	0.0
+Meta	IBM	CLEAR	4.0	0	0	0	0	2	0	3	outsider		-	0.469	0.0
+Microsoft	IBM	CLEAR	2.0	0	1	0	0	2	0	2	bench	7	-	0.077	0.0
+Amazon	IBM	CLEAR	1.0	0	1	0	1	2	0	2	bench	9	-	0.106	0.0
+Nvidia	IBM	CLEAR	1.0	0	1	1	1	2	0	2	bench	10	-	0.064	0.0
+Mistral	IBM	CLEAR	1.0	1	1	1	1	2	0	2	bench	11	-	0.006	0.056
+Cohere	IBM	CLEAR	2.0	0	0	0	1	2	0	2	rival		-	0.236	0.0
+Thinking Machines	IBM	CLEAR	1.5	0	0	0	1	1	0	2	bench	8	-	0.132	0.0
+Reflection	IBM	CLEAR	2.0	0	0	0	1	2	0	2	bench	6	swap: IBM tests it	0.214	0.0
 Subquadratic	IBM	CLEAR	1.0	0	0	0	0	2	0	0	not ready		-	0	0.0
-Apple	IBM	CLEAR	2.5	0	0	0	0	1	0	2	bench	6	-	0.094	0.0
+Apple	IBM	CLEAR	2.5	0	0	0	0	1	0	2	bench	5	swap: IBM tests it	0.059	0.0

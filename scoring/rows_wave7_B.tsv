@@ -1,0 +1,152 @@
+tester	target	var
+Alibaba	Amazon	NEEDS
+Alibaba	ByteDance	NEEDS
+Alibaba	Google	NEEDS
+Alibaba	Microsoft	NEEDS
+Alibaba	Tencent	NEEDS
+Amazon	Alibaba	NEEDS
+Amazon	Cohere	NEEDS
+Amazon	DeepSeek	NEEDS
+Amazon	Google	NEEDS
+Amazon	Meta	NEEDS
+Amazon	MiniMax	NEEDS
+Amazon	Mistral	NEEDS
+Amazon	Moonshot	NEEDS
+Amazon	OpenAI	NEEDS
+Amazon	SpaceX	NEEDS
+Ant Group	Alibaba	NEEDS
+Ant Group	DeepSeek	NEEDS
+Ant Group	Moonshot	NEEDS
+Ant Group	Z.ai	NEEDS
+Anthropic	Nvidia	NEEDS
+Baidu	Alibaba	NEEDS
+Baidu	ByteDance	NEEDS
+Baidu	MiniMax	NEEDS
+Baidu	Moonshot	NEEDS
+Baidu	Z.ai	NEEDS
+ByteDance	China Mobile	NEEDS
+ByteDance	Google	NEEDS
+ByteDance	Microsoft	NEEDS
+ByteDance	MiniMax	NEEDS
+ByteDance	SpaceX	NEEDS
+China Mobile	Alibaba	NEEDS
+China Mobile	ByteDance	NEEDS
+China Mobile	DeepSeek	NEEDS
+China Mobile	MiniMax	NEEDS
+China Mobile	Moonshot	NEEDS
+China Mobile	StepFun	NEEDS
+China Mobile	Z.ai	NEEDS
+China Telecom	Alibaba	NEEDS
+China Telecom	ByteDance	NEEDS
+China Telecom	MiniMax	NEEDS
+China Telecom	Moonshot	NEEDS
+China Telecom	Tencent	NEEDS
+Cohere	Alibaba	NEEDS
+Cohere	Amazon	NEEDS
+Cohere	DeepSeek	NEEDS
+Cohere	Google	NEEDS
+Cohere	Microsoft	NEEDS
+Cohere	Mistral	NEEDS
+Cohere	OpenAI	NEEDS
+Cohere	Xiaomi	NEEDS
+Cohere	Z.ai	NEEDS
+DeepSeek	Amazon	NEEDS
+DeepSeek	ByteDance	NEEDS
+DeepSeek	China Mobile	NEEDS
+DeepSeek	China Telecom	NEEDS
+DeepSeek	Meta	NEEDS
+DeepSeek	Tencent	NEEDS
+Google	Anthropic	NEEDS
+Google	Meta	NEEDS
+Google	Mistral	NEEDS
+Google	OpenAI	NEEDS
+Huawei	Alibaba	NEEDS
+Huawei	DeepSeek	NEEDS
+Huawei	MiniMax	NEEDS
+Huawei	Z.ai	NEEDS
+IBM	Amazon	NEEDS
+IBM	Google	NEEDS
+IBM	Microsoft	NEEDS
+IBM	OpenAI	NEEDS
+JD.com	Alibaba	NEEDS
+JD.com	Google	NEEDS
+JD.com	Microsoft	NEEDS
+JD.com	MiniMax	NEEDS
+JD.com	OpenAI	NEEDS
+Meituan	Alibaba	NEEDS
+Meituan	Anthropic	NEEDS
+Meituan	ByteDance	NEEDS
+Meituan	DeepSeek	NEEDS
+Meituan	Google	NEEDS
+Meituan	MiniMax	NEEDS
+Meituan	Moonshot	NEEDS
+Meituan	OpenAI	NEEDS
+Meituan	Z.ai	NEEDS
+Meta	Google	NEEDS
+Meta	Microsoft	NEEDS
+Microsoft	Amazon	NEEDS
+Microsoft	Cohere	NEEDS
+Microsoft	Google	NEEDS
+Microsoft	Meta	NEEDS
+Microsoft	Mistral	NEEDS
+Microsoft	Moonshot	NEEDS
+Microsoft	SpaceX	NEEDS
+MiniMax	ByteDance	NEEDS
+MiniMax	Google	NEEDS
+MiniMax	Microsoft	NEEDS
+MiniMax	OpenAI	NEEDS
+Mistral	Amazon	NEEDS
+Mistral	Google	NEEDS
+Mistral	IBM	NEEDS
+Mistral	Microsoft	NEEDS
+Mistral	Z.ai	NEEDS
+Moonshot	Alibaba	NEEDS
+Moonshot	Anthropic	NEEDS
+Moonshot	Google	NEEDS
+Moonshot	Microsoft	NEEDS
+Nvidia	Ant Group	NEEDS
+Nvidia	Anthropic	NEEDS
+Nvidia	DeepSeek	NEEDS
+Nvidia	Google	NEEDS
+Nvidia	Microsoft	NEEDS
+Nvidia	Mistral	NEEDS
+Nvidia	OpenAI	NEEDS
+Nvidia	SpaceX	NEEDS
+OpenAI	Amazon	NEEDS
+OpenAI	Google	NEEDS
+Reflection	Amazon	NEEDS
+Reflection	Google	NEEDS
+Reflection	Microsoft	NEEDS
+Reflection	OpenAI	NEEDS
+SenseTime	DeepSeek	NEEDS
+SenseTime	Moonshot	NEEDS
+SenseTime	Z.ai	NEEDS
+SpaceX	Amazon	NEEDS
+SpaceX	Anthropic	NEEDS
+SpaceX	Google	NEEDS
+SpaceX	Meta	NEEDS
+StepFun	Alibaba	NEEDS
+StepFun	DeepSeek	NEEDS
+StepFun	Tencent	NEEDS
+Subquadratic	Amazon	NEEDS
+Thinking Machines	DeepSeek	NEEDS
+Thinking Machines	Google	NEEDS
+Thinking Machines	Microsoft	NEEDS
+Thinking Machines	Moonshot	NEEDS
+Thinking Machines	Nvidia	NEEDS
+Thinking Machines	OpenAI	NEEDS
+Xiaomi	Alibaba	NEEDS
+Xiaomi	Amazon	NEEDS
+Xiaomi	Baidu	NEEDS
+Xiaomi	ByteDance	NEEDS
+Xiaomi	DeepSeek	NEEDS
+Xiaomi	Google	NEEDS
+Xiaomi	Microsoft	NEEDS
+Xiaomi	Tencent	NEEDS
+Xiaomi	Z.ai	NEEDS
+Z.ai	Alibaba	NEEDS
+Z.ai	Anthropic	NEEDS
+Z.ai	Baidu	NEEDS
+Z.ai	Meituan	NEEDS
+iFlytek	DeepSeek	NEEDS
+iFlytek	MiniMax	NEEDS

@@ -5,10 +5,10 @@ Google	closed	closed	1	3	US
 SpaceX	closed	closed	1	2	US
 Meta	closed	open	1	3	US
 Microsoft	closed	closed	1	2	US
-Amazon	open	open	1	1	US
-Nvidia	open	open	1	1	US
+Amazon	open	open	1	2	US
+Nvidia	open	open	1	2	US
 Mistral	open	open	1	2	France
-Cohere	open	open	1	1	Canada
+Cohere	open	open	1	2	Canada
 Thinking Machines	open	open	1	2	US
 Reflection	open	open	1	2	US
 DeepSeek	open	open	1	2	China
@@ -17,18 +17,18 @@ Alibaba	closed	closed	1	2	China
 MiniMax	closed	open	1	2	China
 Z.ai	open	open	1	2	China
 StepFun	closed	open	1	0	China
-Tencent	open	open	1	1	China
-ByteDance	closed	closed	1	1	China
+Tencent	open	open	1	2	China
+ByteDance	closed	closed	1	2	China
 Xiaomi	open	open	1	1	China
-Baidu	open	open	1	0	China
+Baidu	open	closed	1	0	China
 Subquadratic	closed	closed	1	0	US
 Apple	closed	closed	1	2	US
 IBM	open	open	1	2	US
-Huawei	closed	open	1	2	China
+Huawei	closed	open	1	1	China
 Ant Group	open	open	1	2	China
 Meituan	open	open	1	2	China
 JD.com	closed	open	1	0	China
 China Telecom	open	open	1	1	China
-China Mobile	closed	closed	1	1	China
+China Mobile	closed	closed	1	2	China
 SenseTime	closed	closed	1	0	China
-iFlytek	closed	open	1	0	China
+iFlytek	closed	open	1	1	China

@@ -45,7 +45,7 @@ for j in targets:
     b=[r['tester'] for r in sorted((r for (i,k),r in P.items() if k==j and r['role']=='bench' and r['bench_note']=='-'),key=lambda r:int(r['bench_rank']))][:3]
     m=[i for (i,k),r in P.items() if k==j and r['role']=='barred' and int(r['SKILL'])>=2]
     rest=[i for i in RUN['testers'] if i!=j and i not in m]
-    if len(m)>5 or len(', '.join(m))>46: m=['All but '+rest[0]]+rest[1:] if len(rest)<len(m) and (len(rest)<5 or RH>62) else m
+    if not NEW and (len(m)>5 or len(', '.join(m))>46): m=['All but '+rest[0]]+rest[1:] if len(rest)<len(m) and (len(rest)<5 or RH>62) else m
     for x,names,none in((XB,b,'Nobody'),(XM,m,'Nobody')):
         px=(XM-XB if x==XB else W-72-XM)-14; fs=19.5; w=px/fs
         try: L=fit(names or [none],w)
@@ -62,7 +62,7 @@ for (t,y) in ph: heads+=T(XR,round(y,1),t,18,600,MUTE)
 boxes=''.join(box(XL,ty[l],l) for l in testers)+''.join(box(XR,py[l],l) for l in targets)
 def legend(y):
     s=''; x=XL
-    for c,m,d,o,l,w in((ACC,'ma','',1,*(('Rival: same release style',368) if NEW else ('Rival: same kind of lab',330))),(BLUE,'mb','',1,*(('Outsider: the other style',368) if NEW else ('Outsider: other kind',300))),*([(BLUE,'mb',' stroke-dasharray="13 8"',1,'Money tie short of the bar',376 if NEW else 330)] if any(P[s['tester'],s['target']]['verdict']=='FLAGGED' for s in ST) else []),(BLUE,'mbp','',.5,'Pale: seat could swap' if NEW else 'Pale, either color: seat could swap',0)):
+    for c,m,d,o,l,w in((ACC,'ma','',1,*(('Rival: same release style',368) if NEW else ('Rival: same kind of lab',330))),(BLUE,'mb','',1,*(('Outsider: the other style',368) if NEW else ('Outsider: other kind',300))),*([(BLUE,'mb',' stroke-dasharray="13 8"',1,'Money tie short of the bar',376 if NEW else 330)] if any(P[s['tester'],s['target']]['verdict']=='FLAGGED' for s in ST) else []),(BLUE,'mbp','',.5,'Pale, either color: seat could swap',0)):
         s+=f'<path d="M{x} {y-7}H{x+48}" stroke="{c}" stroke-opacity="{o}" stroke-width="5"{d} marker-end="url(#{m})"/>'+T(x+62,y,l,21,fill=INK2); x+=w
     return s
 CFG={k:v for f in('wide_text.json','all_text.json') if (F/f).is_file() for k,v in json.load(open(F/f)).items()}.get(NAME,{})

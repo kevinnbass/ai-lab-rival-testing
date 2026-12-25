@@ -1,0 +1,45 @@
+tester	target	var	lo	base	hi	facts	reason
+Alibaba	China Telecom	PAID	1	1	1	e30-006,e30-007,e30-008,h4-038	Three 2026 awards of about RMB 0.60bn, about 0.05% of Alibaba's yearly revenue (about $162bn)
+Alibaba	Meituan	PAID	0	1	2	e28-026,h4-038	Meituan teams used Qwen supplied by Alibaba Cloud; payment inferred, no sum; use discouraged since April 2026; no figure in the facts rules out 1%
+Alibaba	Moonshot	PAID	1	1	1	e14-004,h4-031,k3-019,k2-105,h4-038	Moonshot uses about 20,000 chips and cloud credits at Alibaba; 1% of Alibaba's revenue ($1.6bn) exceeds Moonshot's whole run rate of $1bn
+Alibaba	Xiaomi	PAID	0	1	2	e21-021,e21-003,e21-004,k2-110,h4-038	Named cloud supplier, payment inferred, no sum; 1% would be $1.6bn, about 2.5% of Xiaomi's revenue: unlikely, not impossible
+Amazon	DeepSeek	PAID	0	1	1	e13-007,k2-106,k2-107,h3-002	DeepSeek's pages run through Amazon CloudFront, payment inferred; 1% ($8bn) is far above DeepSeek's whole revenue
+Amazon	IBM	PAID	1	1	1	e25-004,e25-001,h3-002	IBM's Confluent owes all cloud suppliers together $236.5m within 12 months: at most 0.03% of Amazon's revenue
+Amazon	Microsoft	PAID	0	1	2	e06-029,e06-014,e06-015,h3-001	GitHub Copilot models hosted by Amazon, extra computing reported; payment inferred, no sum; Microsoft's size does not rule out 1% ($8bn)
+Amazon	Reflection	PAID	0	1	1	e12-009,e12-007,h3-002	Training sandboxes on AWS, payment inferred; $8bn a year is out of reach for a young lab
+Amazon	Xiaomi	PAID	0	1	1	e21-019,e21-001,k2-110,h3-002	Named cloud supplier, payment inferred; 1% ($8bn) would be about an eighth of Xiaomi's revenue
+Ant Group	Alibaba	PAID	2	2	3	e15-007	Alibaba paid RMB 18.0bn ($2.6bn) in service fees in FY2026; Ant's revenue is not in the facts: 10% is reached if it is below about $26bn, under 1% would need over $261bn
+Anthropic	Microsoft	PAID	1	2	3	e06-026,h1-063,h1-064	Microsoft pays "a lot of money", reported at over $2bn a year, also reported cut by a third; Anthropic's revenue is not in the facts: 2 holds for any revenue between $20bn and $200bn
+ByteDance	China Telecom	PAID	0	1	2	e30-015,e30-018,e30-019,k2-103	China Telecom sells ByteDance's closed models and builds a product on them; payment inferred, no sum; no figure in the facts rules out 1% ($2.4bn)
+ByteDance	DeepSeek	PAID	0	1	1	e13-001,e13-006,k2-106,k2-107,k2-103	DeepSeek uses Volcano Engine services, payment inferred; 1% ($2.4bn) exceeds DeepSeek's whole revenue
+ByteDance	Meituan	PAID	0	1	2	e28-025,k2-103	Meituan teams used Doubao through Volcano Engine; payment inferred, no sum, being wound down; no figure in the facts rules out 1% ($2.4bn)
+ByteDance	MiniMax	PAID	0	1	1	e16-003,e16-004,e16-005,h4-039,k2-103	MiniMax resells ByteDance's closed video model, payment inferred; MiniMax's whole revenue is about 0.1% of ByteDance's
+China Mobile	China Telecom	PAID	0	1	2	e30-021	Interconnection charges to all operators would be 1.6% of China Mobile's revenue if all went to it; China Mobile not named, its part not printed
+DeepSeek	Tencent	PAID	0	1	3	e19-015,k3-025,k2-106,k2-107	Tencent calls WorkBuddy the biggest customer of almost all open-weight models; DeepSeek not named, payment inferred, no sum: largest-user reading, high 3
+Google	IBM	PAID	1	1	1	e25-006,e25-003,h2-044	IBM's Confluent owes all cloud suppliers together $236.5m within 12 months: at most 0.05% of Google's revenue
+Google	Microsoft	PAID	0	1	2	e06-028,e06-013,h1-084,h2-075,h2-044	GitHub Copilot uses Gemini on Google Cloud; payment inferred, no sum, no contract of $1bn found; Microsoft's size does not rule out 1% ($5.1bn)
+Google	MiniMax	PAID	0	1	1	e16-002,h4-039,h2-044	MiniMax offers Google's Veo in its paid plans, payment inferred; MiniMax's whole revenue is under 0.1% of Google's
+Google	Xiaomi	PAID	0	1	1	e21-022,e21-005,k2-110,h2-044	Named cloud supplier, payment inferred; 1% ($5.1bn) would be about 8% of Xiaomi's revenue
+Huawei	China Mobile	PAID	1	2	2	e31-027,e31-028,e31-029,n6-096,n4-045,n4-046	Direct switches only $62m, but radio gear of undisclosed size with Huawei first in both bands, and about $3.9bn over two years for Huawei-based servers bought from builders; together about 1% or more of $126bn to $150bn
+Huawei	China Telecom	PAID	1	2	2	e30-004,e30-005,n4-045,n4-046	Tender of up to RMB 25.8bn (about $3.6bn) to end 2027 for Huawei Ascend machines, over 2% of Huawei's revenue a year if all reached it; paid to server makers, Huawei's part not printed
+Huawei	DeepSeek	PAID	1	1	2	e13-020,n4-019,n4-020,n4-021,n4-045,n4-046	Reported order of $2.56bn, 1.7 to 2% if all fell in one year; about a tenth delivered, so about 0.2%
+JD.com	ByteDance	PAID	1	1	1	e20-018	TikTok leases a JD Property warehouse at an estimated GBP 2.8m a year, a tiny sum beside JD.com's revenue
+JD.com	Tencent	PAID	0	0	1	e29-005,e29-006,e29-007,n7-014,n7-015	All printed payments run the other way, from JD.com to Tencent; the pact does not say who supplies cloud to whom, so a small payment to JD.com cannot be excluded
+Microsoft	IBM	PAID	1	1	1	e25-005,e25-002,h1-049	IBM's Confluent owes all cloud suppliers together $236.5m within 12 months: at most 0.06% of Microsoft's revenue
+Microsoft	Xiaomi	PAID	0	1	1	e21-020,e21-002,e21-006,k2-110,h1-049	Named cloud supplier, payment inferred; 1% ($3.7bn) would be about 6% of Xiaomi's revenue
+MiniMax	ByteDance	PAID	0	0	2	e20-013,k3-045,h4-039	ByteDance's cloud sells MiniMax's public-weight model; no payment to MiniMax is shown; MiniMax is so small that any share could pass 1%
+MiniMax	China Telecom	PAID	0	1	2	e30-012,e30-017,h4-039	Announced deal puts MiniMax's flagship on China Telecom's paid platform; that money passes on is inferred, no sum
+MiniMax	Google	PAID	0	0	1	e16-010,h4-039	Google's hosted MiniMax M2 was retired in October 2026, only self-deployment of free weights remains; no payment shown
+MiniMax	Tencent	PAID	0	1	3	e19-013,k3-026,h4-039	Tencent calls WorkBuddy the biggest customer of almost all open-weight models; MiniMax not named, payment inferred, no sum: largest-user reading, high 3
+Moonshot	Amazon	PAID	1	1	2	s1-010,k2-088,e14-008,e14-009,k2-105	One outlet says the revenue share with overseas clouds is in place; terms not disclosed
+Moonshot	Microsoft	PAID	0	1	2	e14-006,e14-007,k2-087,s1-010,k2-105	Microsoft itself sells Kimi K3.1 Pro; a share of up to 30% was asked, no signed deal with Microsoft shown; payment inferred, no sum
+Moonshot	Tencent	PAID	0	1	3	e19-014,k3-028,k2-105	Tencent calls WorkBuddy the biggest customer of almost all open-weight models; Moonshot not named, payment inferred, no sum: largest-user reading, high 3
+OpenAI	Apple	PAID	0	1	2	e24-011,n2-036,h1-038	Apple staff may use ChatGPT, payment inferred, no sum; nothing paid for ChatGPT in Siri; Apple's size does not rule out 1% ($0.4bn)
+OpenAI	MiniMax	PAID	0	1	1	e16-001,e16-005,h4-039,h1-038	MiniMax offers OpenAI's image models in its plans, payment inferred; 1% ($0.4bn) exceeds MiniMax's whole revenue
+OpenAI	Nvidia	PAID	0	1	2	e08-031,e08-023,h1-038	Codex is the default tool of Nvidia's engineers; payment inferred, no sum; Nvidia's size does not rule out 1% ($0.4bn)
+SpaceX	Microsoft	PAID	0	1	2	e06-027,e06-017,e06-018,h1-083,h2-009	Grok runs on SpaceX's servers for GitHub Copilot and is rolling out in Microsoft 365; payment inferred, no sum; 1% is about $0.6bn, not ruled out
+SpaceX	Nvidia	PAID	0	1	2	e08-032,h2-009	Nvidia uses Cursor (counted with SpaceX) across its development; payment inferred, no sum; 1% is about $0.6bn, not ruled out by Nvidia's size
+StepFun	Tencent	PAID	0	1	3	e19-016,k3-030,e18-016,k2-108	WorkBuddy offered Step 5 Preview and Tencent's cloud sells the closed Step 5; StepFun not named as paid, no sum; its revenue is so small that 10% is possible
+Tencent	DeepSeek	PAID	0	1	1	e13-002,e13-003,k2-106,k2-107,k2-102	DeepSeek's app uses a Tencent Cloud kit, payment inferred; 1% (RMB 8.3bn) exceeds DeepSeek's whole revenue
+Z.ai	Tencent	PAID	0	1	3	e19-012,k3-027,k2-104	Tencent calls WorkBuddy the biggest customer of almost all open-weight models; Z.ai not named, payment inferred, no sum: largest-user reading, high 3
+iFlytek	China Mobile	PAID	2	2	2	n15-017,n15-018,n15-019,n15-021,n15-089	RMB 1.135bn of RMB 27.1bn in 2025 (4.2%); RMB 377m of RMB 11.6bn in the first half of 2026 (3.2%)

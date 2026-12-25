@@ -1,0 +1,49 @@
+item	verdict	source	correction
+both/title and lab counts	CONFIRMED	labs.tsv: 15 Western, 18 Chinese, 33 in all	
+west/sub: money rules out 18 of 105	CONFIRMED	own recount from scores.tsv, base values: 18 of 105 unordered pairs	
+full/sub: 1 of 270, 18 of 105, 7 of 153	CONFIRMED	own recount: 1 (StepFun testing Nvidia), 18, 7	
+west/sub: Every American, Canadian and European lab	CONFIRMED WITH A QUALIFICATION	METHOD 2.1 (4), 2.5 (5b): ServiceNow left out by the $4 billion research cut-off, no AI figure found; its case is on the page/method only	None needed on the card if the page lists the near misses
+both/entry test: "(Thinking Machines: likely, no figure printed)"	CONFIRMED WITH A QUALIFICATION	Reads as if only Thinking Machines lacks a figure. By METHOD 2.1 (2)(iii) Apple, IBM, Huawei, Ant Group and JD.com are also in with no AI figure, on total research of $4 billion or more (n2-004, n2-005, n3-003, n4-009, n5-002, n6-062)	West: "(Apple, IBM and Thinking Machines: likely, no AI figure printed)". Full: add Huawei, Ant Group and JD.com
+both/white box: weights are public, can be tested today without its maker	CONFIRMED WITH A QUALIFICATION	Release facts of the open labs read: weights public for all. But Amazon's license forbids circumventing safety measures, with no exception for research (e07-052), so a jailbreak test may break it; Mistral's allows large companies only internal tests without a commercial license (hf_nflic.txt, 2 and 3). Baidu also sells a closed flagship with no score (e22-022)	See the next row
+full/publishing tests of Tencent's may need its license	CONFIRMED WITH A QUALIFICATION	lic-hy4.txt 10.2, 10.3: true; internal use is exempt only if outputs reach no third party. But a Chinese lab alone is named, though Amazon's license has a limit too (row above)	"though Tencent's license may limit publishing tests and Amazon's may bar jailbreaks"; on the Western card add the Amazon half
+west/motive, not permission	WRONG	Omission. The full card says "For closed models the map shows motive, not permission"; the Western card says nothing like it, though 8 of its 15 targets are closed. "Black box: closed" does not tell the reader that the maker would have to agree	After "Black box: closed" add: ", so its maker would have to agree: the map shows motive, not permission."
+full/motive, not permission	CONFIRMED	said in those words	
+full/Anthropic bars companies owned from China	CONFIRMED	h4-061 names China; regions.txt: "majority-owned or controlled, directly or indirectly, by persons or entities in unsupported regions"	
+full/OpenAI does not list China as served	CONFIRMED	t-oaireg.txt: China 0 hits, Hong Kong 0; controls Japan 1, Taiwan 1	
+full/Entity List: Huawei, iFlytek, Z.ai, a unit of SenseTime	CONFIRMED	n4-075, n15-086, n14-068 (quotations); zp-entity.txt opened: "determined to add Beijing Zhipu Huazhang Technology Co., Ltd."	
+both/at most three others	CONFIRMED	seats files: no tester above 3 on either map	
+west/Subquadratic not yet fit; full/9 of 33 not yet fit	CONFIRMED	SKILL base under 2: Subquadratic; and StepFun, Xiaomi, Baidu, Huawei, JD.com, China Telecom, SenseTime, iFlytek	
+both/low bar, six clear it beyond doubt, other eight / eighteen	CONFIRMED	SKILL low value 2 or more for exactly those six; 14-6=8, 24-6=18. Anthropic's own low is 2: index place and own test; its test of rivals is mostly of replaced models (e02-054)	
+both/on narrow, small or older tests	CONFIRMED	basis column of scores.tsv read for all: each of the 18 has a low value under 2 for such a reason	
+west/Nvidia fit to test, no seat	CONFIRMED	west_seats.tsv: 0 seats, SKILL 2	
+both/ties: 10 of 30, 25 of 66 seats fixed	CONFIRMED	fixed=yes counted: 10 and 25; pale arrows on the Western picture match. That these hold in all ties was taken from the solver (c18A)	
+both/keeps 10 and 2 of 16 pairings	CONFIRMED	compared with data/assignment.tsv round 1: 10 and 2 (Meta-Thinking Machines, Microsoft-Reflection)	
+full/first proposal: eight signers	CONFIRMED	h5-058 to h5-065 list the eight	
+both/substitutes sentence and lists	CONFIRMED	re-derived from pairs files; lists read against both pictures, no difference seen; ties in score are ordered by share of shaken runs	
+both/barred lists name only labs fit to test	CONFIRMED	own recount for every target equals the printed lists, Nvidia's 7 included	
+west/Amazon and Google use Nvidia's chips	CONFIRMED	h3-033 (more than 1 million GPUs), h2-080	
+both/worst reading: 32; 18, 32 and 23	CONFIRMED	own recount from the high values; order matches the subtitle	
+both/Claude, by Anthropic, scored and checked	CONFIRMED	last sentence of both cards	
+full/accused seven of eighteen; counts as a feud	CONFIRMED	anttr.txt opened: Alibaba, Moonshot, DeepSeek, Zhipu, Xiaomi, MiniMax, SenseTime; worded as an accusation, not a fact	
+full/testing three of them, tested by two	CONFIRMED	tests DeepSeek, Z.ai, SenseTime; tested by MiniMax, Moonshot	
+full/Moonshot had said in July its Kimi K3 is no such copy	CONFIRMED WITH A QUALIFICATION	guandian.txt, July 23: not a distilled copy of any existing model. It answered online doubts and the White House (e14-013), not Anthropic; no answer to Anthropic's September report was found	"Moonshot had denied in July, to others, that its Kimi K3 is such a copy."
+card words against the drawn files	CONFIRMED	every title, subtitle and foot line of all_text.json found in the two svg files	
+A1	CONFIRMED	own recount; s1-002	
+A2	CONFIRMED WITH A QUALIFICATION	All 12 Chinese labs resting on money, Apple and IBM have a figure; for Apple, IBM, Huawei, Ant Group and JD.com it is all research, not AI	Say "for five of them all research, not AI alone"
+A3	CONFIRMED	n5-005	
+A4	CONFIRMED	n6-078 to n6-080	
+A5	CONFIRMED	n1-018, n1-020; training chips not stated by the company, "known" covers it	
+A6	CONFIRMED WITH A QUALIFICATION	Gemini and chips shown; the $20 billion is a 2025 article resting on a 2022 figure (h2-076), and the 10-K prints no sum	"an estimated $20 billion a year (2022 figure)"
+A7	CONFIRMED	n2-062, h5-152	
+A8	CONFIRMED	n3-035 to n3-041	
+A9	CONFIRMED	quotations read; Meta, JD.com and Xiaomi name the phone systems, not the stores	
+A10	CONFIRMED	as above	
+A11	NOT SUPPORTED	Cited facts lack Amazon's test of rivals, ByteDance's own test and Tencent's own test	Add e07-045 (over-refusal test), k1-018, k1-016 and e19-025; the claim itself then holds
+A12	CONFIRMED	report opened	
+A13	CONFIRMED	license opened; k4-128, k4-129 decide	
+A14	CONFIRMED	k4-066 opened, k4-067 quotation	
+A15	CONFIRMED	coded descriptions read; the fit to SpaceX (X, 2006) is the weakest	
+A16	CONFIRMED	h6-157, h6-158	
+A17	CONFIRMED	n12-046 to n12-049, n6-074	
+A18	CONFIRMED	five quotations read	
+claims table: gaps	CONFIRMED WITH A QUALIFICATION	No row for four statements on the cards: Anthropic's and OpenAI's China rules, the eight signers, Amazon and Google using Nvidia's chips	Add rows citing h4-061, k4-134, k4-135; h5-058 to h5-065; h3-033, h2-080

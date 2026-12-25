@@ -1,0 +1,152 @@
+tester	target	var	lo	base	hi	facts	reason
+Alibaba	Amazon	NEEDS	0	0	1	e15-015	Shop lists only free Qwen3 models; no payment shown
+Alibaba	ByteDance	NEEDS	0	1	1	e15-014,k3-024	ByteDance's Doubao Work sells the closed Qwen4-Max; the GPU order is one unnamed source and denied
+Alibaba	Google	NEEDS	0	0	1	e15-017,k2-058	Hosted Qwen ended Oct. 2026, only free weights remain; small staff use of Gemini, not known to go on
+Alibaba	Microsoft	NEEDS	0	0	1	e15-016	Free Qwen base models listed; no payment shown
+Alibaba	Tencent	NEEDS	0	1	1	e15-013	Tencent's WorkBuddy sells the closed flagship Qwen4-Max
+Amazon	Alibaba	NEEDS	1	1	1	e07-036,k2-082	Own coding product Kiro sells Qwen3 Coder Next beside many others; free weights
+Amazon	Cohere	NEEDS	0	1	1	e07-027	Bedrock sells Cohere's models; one supplier among many
+Amazon	DeepSeek	NEEDS	1	1	1	e07-033,k2-083	Kiro sells DeepSeek 3.2 beside many others; free weights
+Amazon	Google	NEEDS	0	0	1	e07-023,h3-109	Bedrock lists only the open Gemma models; no contract found
+Amazon	Meta	NEEDS	0	0	1	e07-025	Bedrock lists only the open Llama 4 models
+Amazon	MiniMax	NEEDS	1	1	1	e07-034,k2-084	Kiro sells MiniMax M2.5 beside many others; free weights
+Amazon	Mistral	NEEDS	0	1	1	e07-026	Bedrock sells Mistral's models; not shown inside an Amazon product
+Amazon	Moonshot	NEEDS	1	1	1	e07-032,k2-081,s1-010	Kiro and Bedrock sell Kimi K3, reported with a revenue share; many alternatives
+Amazon	OpenAI	NEEDS	1	1	2	e07-021,e07-029,h3-016	Bedrock and Kiro sell closed GPT models; custom models for Amazon's own applications announced, use not shown
+Amazon	SpaceX	NEEDS	1	1	1	e07-024,e07-031	Bedrock and Kiro sell closed Grok models beside many others
+Ant Group	Alibaba	NEEDS	2	2	3	e27-005,n5-007,n5-024,e27-010	Cloud tenant at $2.8 billion a year, lately $2.4 billion in a half year; Nvidia-chip training and other sources shown; share of its computing unknown
+Ant Group	DeepSeek	NEEDS	0	1	1	e27-007,e27-011,e27-012	Its agent platform offers DeepSeek; pages of 2025, today's list not confirmed
+Ant Group	Moonshot	NEEDS	0	1	1	e27-008,n5-032	Its agent platform offered Kimi in 2025; a published design was borrowed
+Ant Group	Z.ai	NEEDS	0	1	1	e27-009	Its agent platform offered GLM in 2025; today's list not confirmed
+Anthropic	Nvidia	NEEDS	2	2	3	s0-013,e02-050	Own filing names Nvidia chips as one of four families in use, through several clouds; Nvidia's share not printed
+Baidu	Alibaba	NEEDS	0	0	1	e22-011	Cloud lists open Qwen3 models only
+Baidu	ByteDance	NEEDS	0	1	1	e22-014	Film tool of subsidiary iQIYI uses Seedance beside about 30 others; video only
+Baidu	MiniMax	NEEDS	0	0	1	e22-010	Cloud lists the open MiniMax-M4; no contract found
+Baidu	Moonshot	NEEDS	0	0	1	e22-013	Cloud listing of open Kimi models, one being withdrawn
+Baidu	Z.ai	NEEDS	1	1	1	e22-008,e22-009	A lesser model sold under the ERNIE name is built on open GLM; not the flagship
+ByteDance	China Mobile	NEEDS	0	1	1	e20-017	China Mobile's cloud sells ByteDance's closed video model; no sum
+ByteDance	Google	NEEDS	1	1	1	e20-009,e20-022	Coding tool TRAE sells closed Gemini models; old cloud contract has run out
+ByteDance	Microsoft	NEEDS	1	2	2	e20-015,k2-052,k4-088	Reported to spend over $1 billion a year on Azure and OpenAI models there; own cloud and models in use
+ByteDance	MiniMax	NEEDS	0	0	1	e20-013,k3-045	Cloud lists the open MiniMax M4; no sum
+ByteDance	SpaceX	NEEDS	1	1	1	e20-010	TRAE sells closed Grok 4.6; being reduced
+China Mobile	Alibaba	NEEDS	1	1	1	e31-020,n6-103,e31-024	MoMA sells Qwen under a cooperation; own model borrows Qwen's vocabulary
+China Mobile	ByteDance	NEEDS	1	1	1	e31-023,n6-104	Joint paid service on its cloud runs ByteDance's closed models
+China Mobile	DeepSeek	NEEDS	1	1	2	e31-015,e31-022,n6-100	Own Lingxi assistant runs on DeepSeek beside others; open weights
+China Mobile	MiniMax	NEEDS	1	1	2	e31-018,e31-019	Own Lingxi assistant runs on MiniMax beside others; open weights
+China Mobile	Moonshot	NEEDS	1	1	2	e31-017,n6-101	Own Lingxi assistant runs on Kimi beside others; open weights
+China Mobile	StepFun	NEEDS	0	1	1	e31-021	Open Step model is a preferred model in its router's research table; present use not shown
+China Mobile	Z.ai	NEEDS	1	1	2	e31-016,n6-102,n7-058	Own Lingxi assistant runs on GLM beside others; cooperation on coding products
+China Telecom	Alibaba	NEEDS	1	1	2	e30-009,e30-010,e30-006,e30-007,e30-008	Alibaba supplies chips and cloud for a rented-out pool; three awards of about $85 million; no training of its own model on it shown
+China Telecom	ByteDance	NEEDS	1	1	1	e30-018,e30-015,e30-019	Its DramaFlow product is built on Seedance; closed Doubao sold on its platform
+China Telecom	MiniMax	NEEDS	0	1	1	e30-012,e30-017	TokenHub sells MiniMax's flagship under a cooperation; open weights, no sum
+China Telecom	Moonshot	NEEDS	0	1	1	e30-011,e30-016	Own consumer token plan can be spent on Kimi beside others; open weights
+China Telecom	Tencent	NEEDS	0	0	1	e30-020	2024 agreement to add Tencent Cloud to its platform; no result shown
+Cohere	Alibaba	NEEDS	0	1	1	e10-028	Model Vault sells open Qwen models; cannot be cut off
+Cohere	Amazon	NEEDS	0	1	1	e10-020	Bedrock and SageMaker sell its closed models; no computing contract shown
+Cohere	DeepSeek	NEEDS	0	1	1	e10-021	Model Vault sells open DeepSeek models; cannot be cut off
+Cohere	Google	NEEDS	1	2	3	e10-015,e10-016,e10-017,e10-025	Own pages name Google Cloud as its host and only infrastructure subprocessor; page looks old, other clouds reported, no sum
+Cohere	Microsoft	NEEDS	1	1	2	e10-017,e10-019,e10-027	Azure sells its closed models; a reporter names Azure among clouds it depends on, no sum
+Cohere	Mistral	NEEDS	0	1	1	e10-029	Model Vault sells open Mistral models; cannot be cut off
+Cohere	OpenAI	NEEDS	0	1	1	e10-026	Model Vault sells open GPT-OSS; cannot be cut off
+Cohere	Xiaomi	NEEDS	0	1	1	e10-023	Model Vault sells open MiMo; cannot be cut off
+Cohere	Z.ai	NEEDS	0	1	1	e10-022	Model Vault sells open GLM; cannot be cut off
+DeepSeek	Amazon	NEEDS	0	0	1	e13-007,e13-015	Delivery network and a listing of older free models
+DeepSeek	ByteDance	NEEDS	0	1	1	e13-001,e13-006,e13-011	Volcano Engine kits in its app and cloud service told to a regulator; support tools, not model computing
+DeepSeek	China Mobile	NEEDS	0	0	1	e13-004	Phone login kit only
+DeepSeek	China Telecom	NEEDS	0	0	1	e13-005	Phone login kit only
+DeepSeek	Meta	NEEDS	0	1	1	e13-018	Two side models of Jan. 2025 built on open Llama; flagships are its own
+DeepSeek	Tencent	NEEDS	0	0	1	e13-002,e13-003	Name-lookup kit and WeChat login only
+Google	Anthropic	NEEDS	1	1	2	e03-019,e03-020,e03-021	Cloud, Antigravity and staff use closed Claude; Gemini stays the main model; no sum found
+Google	Meta	NEEDS	0	0	1	e03-024,h2-081	Managed listing of open Llama 4 only; no purchase found
+Google	Mistral	NEEDS	0	1	1	e03-023	Cloud sells Mistral Medium 3
+Google	OpenAI	NEEDS	0	1	1	e03-018	Cloud sells closed GPT-6 models, by application
+Huawei	Alibaba	NEEDS	0	0	1	e26-014	Cloud lists open Qwen image models only
+Huawei	DeepSeek	NEEDS	1	1	2	e26-009,e26-013,n4-042	Own paid assistant runs on DeepSeek beside its own and MiniMax's model; open weights
+Huawei	MiniMax	NEEDS	1	1	1	e26-010,n4-043	Own paid assistant offers MiniMax M3 beside three others
+Huawei	Z.ai	NEEDS	1	1	1	e26-011,e26-012,n4-041	Cloud sells GLM and a HarmonyOS coding model trained further from it; open weights
+IBM	Amazon	NEEDS	1	1	2	e25-001,e25-004,n3-032,e25-013	Subsidiary Confluent runs on three clouds, $454 million owed to all together; AWS also sells Granite
+IBM	Google	NEEDS	1	1	2	e25-003,e25-006,e25-010,e25-016	Confluent runs on three clouds, under $1 billion; Gemini put into Bob and watsonx Orchestrate
+IBM	Microsoft	NEEDS	1	1	2	e25-002,e25-005,n3-033,n3-025	Confluent runs on three clouds, under $1 billion; Foundry lists the free Granite
+IBM	OpenAI	NEEDS	1	1	2	e25-009,e25-017,n3-019,n3-022	OpenAI models in IBM's consulting platform and as Bob's safety filter; other models in use, sum undisclosed
+JD.com	Alibaba	NEEDS	1	1	2	e29-012,n7-022	A published JoyAI model line starts from open Qwen weights; not shown for the flagship
+JD.com	Google	NEEDS	1	2	3	n9-005,e29-010	Own risk factors name dependence on Android; a new subsidiary runs on Google Cloud
+JD.com	Microsoft	NEEDS	0	1	1	e29-008	New subsidiary's staff tool ran on Azure OpenAI in 2025; not confirmed since
+JD.com	MiniMax	NEEDS	1	1	1	n7-019,e29-013	Office product offers MiniMax beside JD's own and others
+JD.com	OpenAI	NEEDS	0	1	1	e29-009,n7-023	Subsidiary's tool used OpenAI through Microsoft; open GPT-OSS gave some training answers
+Meituan	Alibaba	NEEDS	1	1	1	e28-013,e28-021,e28-026	Browser offers Qwen and a small search model is built on it; own use cut back in 2026
+Meituan	Anthropic	NEEDS	1	1	2	e28-009,e28-022	International browser runs on closed Claude beside two others, own model absent there; no sum
+Meituan	ByteDance	NEEDS	1	1	1	e28-014,e28-025	Browser offers Doubao; staff purchases being wound down
+Meituan	DeepSeek	NEEDS	1	1	1	e28-010,e28-019,e28-020	Browser and coding tool offer DeepSeek beside its own model
+Meituan	Google	NEEDS	1	1	2	e28-008,e28-023	International browser runs on closed Gemini beside two others, own model absent there; no sum
+Meituan	MiniMax	NEEDS	1	1	1	e28-015,e28-018	Browser and coding tool offer MiniMax beside its own model
+Meituan	Moonshot	NEEDS	1	1	1	e28-012,e28-017	Browser and coding tool offer Kimi beside its own model
+Meituan	OpenAI	NEEDS	1	1	2	e28-007	International browser runs on closed GPT beside two others, own model absent there; no sum
+Meituan	Z.ai	NEEDS	1	1	1	e28-011,e28-016	Browser and coding tool offer GLM beside its own model
+Meta	Google	NEEDS	2	2	3	h2-064,h2-065,h3-054,n8-003,e05-017,e05-022	Cloud deal of at least $10 billion over six years and a multibillion TPU rental, reported; filing names dependence on Android; larger deals not signed
+Meta	Microsoft	NEEDS	1	1	2	h1-078,h3-059,e05-016,h3-106	Rents models through Azure for hundreds of millions a year; Foundry sells closed Muse models
+Microsoft	Amazon	NEEDS	1	1	2	e06-014,e06-015	Amazon hosts Claude for GitHub Copilot and is reported to add computing; no sum
+Microsoft	Cohere	NEEDS	0	1	1	e06-024	Azure sells Cohere's models
+Microsoft	Google	NEEDS	1	1	2	e06-013,e06-014,h2-075	GitHub Copilot uses Gemini, and Claude, on Google Cloud; no sum
+Microsoft	Meta	NEEDS	0	0	1	e06-023	Azure sells only open Llama models
+Microsoft	Mistral	NEEDS	1	2	2	h1-077,e06-019,e09-019	Multibillion commitment for Mistral's GPU capacity, large alternatives in use; one trade paper reads the deal the other way
+Microsoft	Moonshot	NEEDS	1	1	1	e06-020,e06-021	GitHub Copilot and Azure sell Kimi; open weights
+Microsoft	SpaceX	NEEDS	1	1	1	e06-017,e06-018	Closed Grok offered in Copilot and GitHub Copilot beside others; no sum
+MiniMax	ByteDance	NEEDS	1	1	1	e16-003,e16-004,e16-005	Its design and video products sell ByteDance's Seedance beside its own models
+MiniMax	Google	NEEDS	1	2	3	n9-002,e16-002,e16-010	Prospectus names dependence on Android; its video product sells Google's Veo
+MiniMax	Microsoft	NEEDS	0	0	1	e16-008	Foundry lists the free M3 through Fireworks; no contract found
+MiniMax	OpenAI	NEEDS	1	1	1	e16-001,e16-005	Its video product's plans include OpenAI image models beside its own
+Mistral	Amazon	NEEDS	0	1	1	e09-020,e09-021	Bedrock is one of six cloud shops; newest models not listed there
+Mistral	Google	NEEDS	0	1	2	e09-022,e09-025,s0-048,e03-023	Vertex sells its models; Google Cloud hosted customer data in 2025, since then own data centers
+Mistral	IBM	NEEDS	0	1	1	e09-024,n3-029,n3-028	watsonx sells its models, one of six cloud shops
+Mistral	Microsoft	NEEDS	0	1	2	e09-017,e09-018,e09-019,e09-023	Foundry sells its models, first with the largest; no computing bought from Microsoft is shown
+Mistral	Z.ai	NEEDS	1	1	2	e09-011,e09-014,e09-015,e09-016	Sells GLM and made it the web app's default in Sept. 2026; own model is the later default; open weights
+Moonshot	Alibaba	NEEDS	2	3	3	h4-031,e14-001,e14-002,k3-019,e14-005	Only known computing contract, about 20,000 Nvidia chips, reported as a key or large part of its computing; exact share not printed
+Moonshot	Anthropic	NEEDS	0	0	1	e14-012,h5-174	Only accusations of relaying requests and copying; no supply contract, and an accusation is not proof
+Moonshot	Google	NEEDS	0	0	1	e14-010,e14-011	Hosted Kimi ended Oct. 2026; only self-deployed free weights remain
+Moonshot	Microsoft	NEEDS	0	1	1	e14-006,e14-007	Microsoft itself sells the newest Kimi, whose licence asks large sellers for an agreement; terms not printed
+Nvidia	Ant Group	NEEDS	0	0	1	e08-033	Open Ring-1T was one of nine models behind one puzzle data set
+Nvidia	Anthropic	NEEDS	0	1	1	e08-042	A closed but old Claude filtered one training data set; slight
+Nvidia	DeepSeek	NEEDS	0	1	1	e08-027	Open DeepSeek models wrote some of the flagship's training data; cannot be cut off
+Nvidia	Google	NEEDS	1	1	1	e08-025,e08-024,e08-021	Its safety filter is built on open Gemma; closed Gemini filtered one data set
+Nvidia	Microsoft	NEEDS	0	1	1	e08-043,e08-022	Open phi-4 rewrote mathematics training data; Foundry support for a free model
+Nvidia	Mistral	NEEDS	0	1	2	e08-034,e08-038,e08-039	Flagship's base model was made jointly with Mistral; slight use of its open models; joint work belongs mainly to FATE
+Nvidia	OpenAI	NEEDS	1	1	2	e08-031,e08-023	Engineers use closed Codex as default tool and GPT-5.6 judged training data; sum not printed
+Nvidia	SpaceX	NEEDS	1	1	1	e08-032	Buys Cursor for its engineers; Codex is an alternative in use
+OpenAI	Amazon	NEEDS	2	2	3	e01-027,h1-024,h1-022,h1-026,e01-028	$138 billion contract, about 2 gigawatts of Trainium; several other clouds in use; Bedrock sells its flagship
+OpenAI	Google	NEEDS	1	2	3	h1-026,h2-069,h1-027,e01-029	Own statement names Google Cloud among five suppliers; TPU rental of undisclosed size; shop sells its flagship
+Reflection	Amazon	NEEDS	1	1	1	e12-007,e12-011	Part of its training sandboxes ran on Amazon's cloud; free model listed; sum not printed
+Reflection	Google	NEEDS	1	1	2	e12-008,s0-047,e12-013	Google Cloud used for training work and sandboxes; sum not printed
+Reflection	Microsoft	NEEDS	0	0	1	e12-012	Foundry merely lists the free model
+Reflection	OpenAI	NEEDS	0	0	1	e12-016	Open GPT-OSS sits on a grading jury of three; slight
+SenseTime	DeepSeek	NEEDS	0	0	1	e32-004,e32-007	Its platform listed open DeepSeek models; its latest plan page is noted to name only its own
+SenseTime	Moonshot	NEEDS	0	0	1	e32-006	Its platform listed open Kimi K3; whether still offered is open
+SenseTime	Z.ai	NEEDS	0	0	1	e32-005,e32-010	Its platform listed open GLM-5.2; whether still offered is open
+SpaceX	Amazon	NEEDS	1	1	1	e04-015,e04-026,h3-041	Own list names AWS as cloud supplier; Bedrock sells closed Grok; no sum
+SpaceX	Anthropic	NEEDS	1	1	2	e04-019	Grok Build sells closed Claude to paying users beside Grok and others
+SpaceX	Google	NEEDS	1	2	3	n8-006,n9-009,e04-016,e04-020,e04-024	Own filing names Google Play as a store it is subject to; also a cloud supplier, and Gemini is sold in Grok Build
+SpaceX	Meta	NEEDS	1	1	1	e04-021	Grok Build sells two Muse models beside others
+StepFun	Alibaba	NEEDS	1	1	1	e18-015,e18-012,e18-013	Alibaba's cloud sells its closed flagship; small models built on open Qwen
+StepFun	DeepSeek	NEEDS	1	1	1	e18-010,e18-011,e18-014	Its platform sells DeepSeek V4.1 Flash; a research model is built on DeepSeek's; open weights
+StepFun	Tencent	NEEDS	1	2	3	k3-021,e18-016	Announced supplier of computing to train and run its models; size and other suppliers not printed; shop sells the closed flagship
+Subquadratic	Amazon	NEEDS	0	0	1	e23-007,e23-008,e23-009,e23-010	One relayed interview puts its model in Amazon's shop; the company's later list and Amazon's own list do not
+Thinking Machines	DeepSeek	NEEDS	1	1	1	e11-026,k2-069	Tinker sells open DeepSeek models; design follows DeepSeek-V3
+Thinking Machines	Google	NEEDS	2	2	3	e11-018,e11-019,s0-029,n12-005	Cloud contract reported in single-digit billions, used for frontier training; noted Crusoe contract as another source; yearly share unknown
+Thinking Machines	Microsoft	NEEDS	0	0	1	e11-029	Foundry lists the free model through Fireworks; no deal found
+Thinking Machines	Moonshot	NEEDS	1	1	2	e11-023,k2-068,k2-070	Flagship trained partly on Kimi output, and Tinker sells Kimi; open weights, small share of training
+Thinking Machines	Nvidia	NEEDS	2	3	3	s0-028,h2-074,e11-025	At least one gigawatt of Nvidia systems committed, and Nvidia systems at Google; no other chip maker shown
+Thinking Machines	OpenAI	NEEDS	1	1	1	e11-017,e11-024	OpenAI's moderation service is a named subcontractor; Tinker sells open GPT-OSS
+Xiaomi	Alibaba	NEEDS	1	1	2	e21-003,e21-004,e21-015,e21-008	Named cloud supplier beside others, page about four years old; Alibaba's cloud sells its model supplied directly
+Xiaomi	Amazon	NEEDS	1	1	2	e21-001,e21-017	Named cloud supplier for phone user data beside others, old page; marketplace offer; no sum
+Xiaomi	Baidu	NEEDS	0	0	1	e21-010	Only a registration list for one unreleased phone
+Xiaomi	ByteDance	NEEDS	0	0	1	e21-011	Only a registration list for one unreleased phone
+Xiaomi	DeepSeek	NEEDS	0	1	1	k3-049,e21-012	Phone assistant ran DeepSeek R1 in 2025; present use not established, own model since
+Xiaomi	Google	NEEDS	1	2	3	n11-001,n11-002,e21-005,e21-007	Own risk factors of 2021 name dependence on Google's Android; also cloud and Gemini in its phones
+Xiaomi	Microsoft	NEEDS	1	1	2	e21-002,e21-006	Named cloud supplier for phone user data beside others; no sum
+Xiaomi	Tencent	NEEDS	0	0	1	e21-014,e21-016	Tencent's cloud lists MiMo, whose contract is not shown; phone registration list only
+Xiaomi	Z.ai	NEEDS	0	0	1	e21-009	Only a registration list for one unreleased phone
+Z.ai	Alibaba	NEEDS	1	1	2	e17-005,n7-056,e17-006,k3-018	Revenue share for GLM on Alibaba's cloud; also said to take much of its computing, no amount
+Z.ai	Anthropic	NEEDS	0	0	1	e17-013	Its plan can be used inside Claude Code; no contract, no model bought
+Z.ai	Baidu	NEEDS	0	1	1	e17-009	Baidu's token exchange sells GLM supplied by the maker itself; no sum
+Z.ai	Meituan	NEEDS	0	0	1	e17-012	Early access given to Meituan's coding tool; one outlet among many
+iFlytek	DeepSeek	NEEDS	1	1	1	e33-016,e33-041,n15-038	Coding subscription and a product run on open DeepSeek beside Spark
+iFlytek	MiniMax	NEEDS	1	1	1	e33-013,n15-042	Coding subscription offers open MiniMax-M2.5 beside Spark and others

@@ -1,0 +1,45 @@
+tester	target	var
+Alibaba	China Telecom	PAID
+Alibaba	Meituan	PAID
+Alibaba	Moonshot	PAID
+Alibaba	Xiaomi	PAID
+Amazon	DeepSeek	PAID
+Amazon	IBM	PAID
+Amazon	Microsoft	PAID
+Amazon	Reflection	PAID
+Amazon	Xiaomi	PAID
+Ant Group	Alibaba	PAID
+Anthropic	Microsoft	PAID
+ByteDance	China Telecom	PAID
+ByteDance	DeepSeek	PAID
+ByteDance	Meituan	PAID
+ByteDance	MiniMax	PAID
+China Mobile	China Telecom	PAID
+DeepSeek	Tencent	PAID
+Google	IBM	PAID
+Google	Microsoft	PAID
+Google	MiniMax	PAID
+Google	Xiaomi	PAID
+Huawei	China Mobile	PAID
+Huawei	China Telecom	PAID
+Huawei	DeepSeek	PAID
+JD.com	ByteDance	PAID
+JD.com	Tencent	PAID
+Microsoft	IBM	PAID
+Microsoft	Xiaomi	PAID
+MiniMax	ByteDance	PAID
+MiniMax	China Telecom	PAID
+MiniMax	Google	PAID
+MiniMax	Tencent	PAID
+Moonshot	Amazon	PAID
+Moonshot	Microsoft	PAID
+Moonshot	Tencent	PAID
+OpenAI	Apple	PAID
+OpenAI	MiniMax	PAID
+OpenAI	Nvidia	PAID
+SpaceX	Microsoft	PAID
+SpaceX	Nvidia	PAID
+StepFun	Tencent	PAID
+Tencent	DeepSeek	PAID
+Z.ai	Tencent	PAID
+iFlytek	China Mobile	PAID

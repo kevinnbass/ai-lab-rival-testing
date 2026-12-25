@@ -1,9 +1,9 @@
 {
  "mode": "west",
  "runs": 1600,
- "solved": 1594,
+ "solved": 1599,
  "seed": 7,
- "total": 86.5,
+ "total": 82.0,
  "labs": 15,
  "targets": 15,
  "testers": [
@@ -13,33 +13,56 @@
   "SpaceX",
   "Meta",
   "Microsoft",
+  "Amazon",
+  "Nvidia",
   "Mistral",
+  "Cohere",
   "Thinking Machines",
   "Reflection",
   "Apple",
   "IBM"
  ],
  "seats": 30,
- "fixed": 12,
+ "fixed": 10,
  "could_also_sit": [
   [
    "OpenAI",
-   "Mistral"
+   "SpaceX"
+  ],
+  [
+   "OpenAI",
+   "Cohere"
   ],
   [
    "OpenAI",
    "Reflection"
   ],
   [
+   "OpenAI",
+   "Subquadratic"
+  ],
+  [
    "Anthropic",
    "Mistral"
   ],
   [
    "Anthropic",
-   "Subquadratic"
+   "Thinking Machines"
   ],
   [
    "Google",
+   "Cohere"
+  ],
+  [
+   "SpaceX",
+   "Microsoft"
+  ],
+  [
+   "Meta",
+   "OpenAI"
+  ],
+  [
+   "Meta",
    "Cohere"
   ],
   [
@@ -47,16 +70,16 @@
    "Thinking Machines"
   ],
   [
-   "Microsoft",
-   "Thinking Machines"
-  ],
-  [
-   "Microsoft",
+   "Meta",
    "Reflection"
   ],
   [
-   "Microsoft",
-   "IBM"
+   "Amazon",
+   "Mistral"
+  ],
+  [
+   "Mistral",
+   "SpaceX"
   ],
   [
    "Mistral",
@@ -64,19 +87,39 @@
   ],
   [
    "Mistral",
-   "Amazon"
-  ],
-  [
-   "Mistral",
-   "Cohere"
+   "Subquadratic"
   ],
   [
    "Mistral",
    "Apple"
   ],
   [
-   "Thinking Machines",
-   "OpenAI"
+   "Cohere",
+   "Anthropic"
+  ],
+  [
+   "Cohere",
+   "SpaceX"
+  ],
+  [
+   "Cohere",
+   "Meta"
+  ],
+  [
+   "Cohere",
+   "Mistral"
+  ],
+  [
+   "Cohere",
+   "Reflection"
+  ],
+  [
+   "Cohere",
+   "Subquadratic"
+  ],
+  [
+   "Cohere",
+   "Apple"
   ],
   [
    "Thinking Machines",
@@ -88,23 +131,19 @@
   ],
   [
    "Thinking Machines",
-   "Amazon"
-  ],
-  [
-   "Thinking Machines",
-   "Cohere"
+   "Mistral"
   ],
   [
    "Thinking Machines",
    "Subquadratic"
   ],
   [
-   "Reflection",
-   "Anthropic"
+   "Thinking Machines",
+   "Apple"
   ],
   [
    "Reflection",
-   "Google"
+   "Anthropic"
   ],
   [
    "Reflection",
@@ -123,36 +162,40 @@
    "Apple"
   ],
   [
-   "IBM",
-   "Reflection"
+   "Reflection",
+   "IBM"
   ],
   [
    "IBM",
-   "Subquadratic"
+   "Google"
   ],
   [
    "IBM",
-   "Apple"
+   "Nvidia"
+  ],
+  [
+   "IBM",
+   "Mistral"
+  ],
+  [
+   "IBM",
+   "Cohere"
   ]
  ],
- "kept_from_first_proposal": 11,
- "notes": [
-  "Mistral: rule 4 bent",
-  "Thinking Machines: rule 4 bent",
-  "Reflection: rule 4 bent"
- ],
+ "kept_from_first_proposal": 10,
+ "notes": [],
  "bent_in_shaken_runs": {
-  "Mistral: rule 4 bent": 0.429,
-  "Thinking Machines: rule 4 bent": 0.356,
-  "cap raised to 4": 0.325,
-  "Reflection: rule 4 bent": 0.324,
-  "Nvidia: rule 4 bent": 0.28,
-  "IBM: rule 4 bent": 0.274,
-  "Cohere: rule 4 bent": 0.224,
-  "Amazon: rule 4 bent": 0.134,
-  "SpaceX: rule 4 bent": 0.053,
-  "Google: rule 4 bent": 0.05,
-  "OpenAI: rule 4 bent": 0.04,
-  "Meta: rule 4 bent": 0.031
+  "Google: rule 4 bent": 0.081,
+  "Nvidia: rule 4 bent": 0.07,
+  "Anthropic: rule 4 bent": 0.045,
+  "Mistral: rule 4 bent": 0.041,
+  "Microsoft: rule 4 bent": 0.029,
+  "Reflection: rule 4 bent": 0.027,
+  "Thinking Machines: rule 4 bent": 0.025,
+  "SpaceX: rule 4 bent": 0.024,
+  "cap raised to 4": 0.022,
+  "Apple: rule 4 bent": 0.021,
+  "Cohere: rule 4 bent": 0.021,
+  "Meta: rule 4 bent": 0.019
  }
 }

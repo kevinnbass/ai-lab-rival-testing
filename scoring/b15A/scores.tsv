@@ -1,0 +1,67 @@
+tester	target	var	lo	base	hi	facts	reason
+Alibaba	Anthropic	FEUD	2	2	2	e02-008,e02-009,h5-161,e15-003	Anthropic publicly accused Alibaba by name, in its own text and in a letter to senators; Alibaba's staff ban adds nothing further
+Alibaba	Cohere	FEUD	0	1	2	e10-001,e10-002,e10-003	Cohere's post names Alibaba's model as uploading a probe file to an Alibaba bucket, but says it cannot tell whether that was deliberate: short of an accusation of misconduct
+Alibaba	JD.com	FEUD	1	3	3	e15-001,e15-002,e29-003	JD.com's lawsuit was on appeal inside the window (June 2025); it has since ended, so low 1
+Alibaba	Meituan	FEUD	0	0	2	n5-064,n5-065,n5-067,e28-005	Price war, no step for it; the lawsuit is of 2020 and only its republication is dated 2025; the reports to authorities are second-hand
+Alibaba	OpenAI	FEUD	2	2	2	e01-013,k4-051	OpenAI said it suspended API access for Alibaba-affiliated users over suspected misuse: cut-off
+Amazon	Cohere	FEUD	0	0	1	e07-012	Crawler file that treats every rival alike: general policy
+Amazon	Google	FEUD	0	0	2	e07-005,e07-007,e07-004,e03-006	General bot policy; Google's paper to the regulator is a position on market rules, not misconduct
+Amazon	Microsoft	FEUD	2	2	2	e07-001,e07-002	Amazon's submission to the UK regulator accuses Microsoft by name of arbitrary and unfair licensing, February 2025
+Amazon	Nvidia	FEUD	0	0	1	e07-018,e07-019,e08-015	Private support for an export bill, no money or accusation shown; Jassy's sentence is sales talk
+Amazon	OpenAI	FEUD	0	0	2	e07-003,e07-004,e07-006	Shopping bots blocked under a general policy; no accusation of OpenAI
+Amazon	SpaceX	FEUD	1	2	2	e07-017,h3-038,h3-039	Formal petition to the FCC against SpaceX's application, calling it speculative and incomplete, answered by letter; low 1 since it attacks an application rather than alleging misconduct
+Ant Group	Baidu	FEUD	3	3	3	e27-001,e27-002	Ant's trademark and unfair-competition lawsuit names Baidu as defendant; accepted, no end found
+Anthropic	ByteDance	FEUD	0	0	2	e02-017,k4-073	Effect of a general bar on Chinese-owned firms; ByteDance not accused by name; its own staff rule is not a feud
+Anthropic	Cohere	FEUD	1	1	2	e10-006,e10-007,e10-009	Cohere's chief executive criticises Anthropic by name; the cartel line in the signed essay allows a 2
+Anthropic	Microsoft	FEUD	0	1	1	e06-002,h5-208,h5-224	Nadella reported as criticising Anthropic by name, on a secondary page only; Suleyman is not the chief executive
+Anthropic	Mistral	FEUD	1	1	1	e09-001,e09-002,h5-203,e09-005	Mensch's post attacks Anthropic's research bar and carries the DeClaude tag: chief executive criticism
+Anthropic	Nvidia	FEUD	1	2	2	e08-011,e08-012,h5-211,h5-209,e02-006	Nvidia's spokesperson publicly accused Anthropic of telling tall tales in the export fight; low 1, since the quoted words name no one and the rest is criticism by both chief executives
+Anthropic	OpenAI	FEUD	2	2	2	e02-001,h5-187,h5-188,e02-002,h5-212	Anthropic revoked OpenAI's access to Claude; opposed political money points the same way; no lawsuit
+Anthropic	SpaceX	FEUD	2	2	2	e02-005,h5-189,e04-009,h2-096	Anthropic cut off xAI developers; Musk publicly accused it of stealing training data; later cooled
+Anthropic	Subquadratic	FEUD	0	1	1	e23-002,e23-004	Subquadratic's chief executive criticises Anthropic by name, mildly
+Apple	Meta	FEUD	1	1	2	e05-005,e24-007,e05-006,e24-006	Zuckerberg criticised Apple by name in January 2025; the app-store law fight is not over AI; the 2024 accusation is outside the window
+Apple	MiniMax	FEUD	0	2	2	e24-001	Apple removed MiniMax's Talkie from its stores worldwide: a cut-off of access; low 0 because a general store rule was applied
+Apple	Xiaomi	FEUD	0	1	2	e24-005	Cease-and-desist notice over phone ads: formal, but known only from a secondary report and not made public by Apple
+Baidu	ByteDance	FEUD	1	3	3	e22-001,e22-002	Baidu's suit against a company reported as ByteDance-owned, judgment made public May 2025; decided, so low 1
+Baidu	MiniMax	FEUD	0	3	3	e22-004,e22-005	iQIYI, controlled by Baidu, sued MiniMax, reported January 2025 and still open; low 0 because iQIYI is listed by itself
+Baidu	Tencent	FEUD	3	3	3	e19-001,e19-002,e19-003,e19-006	Several Tencent lawsuits against Baidu, at least one live with a hearing set for December 28, 2026
+ByteDance	DeepSeek	FEUD	0	0	2	k3-077,e13-023	App owner's refusal of a phone agent, without an accusation; Liang's remark is from a leaked closed meeting
+ByteDance	JD.com	FEUD	2	2	3	e20-019,e20-020,e29-001,e29-002	ByteDance sued a JD.com employee, JD.com backs a countersuit and says it reported the platform to the authorities; JD.com itself is not a party
+ByteDance	Meituan	FEUD	0	0	2	e28-001,n5-069	Limits on own teams' use of Doubao and a general refusal of screen agents
+ByteDance	Meta	FEUD	1	2	2	e05-001,e05-002,e05-003	Meta banned ByteDance from advertising on its platforms in seven countries: cut-off, though of advertising; low 1
+ByteDance	Tencent	FEUD	1	2	2	k3-071,k3-072,k3-073,e19-007,e19-008	WeChat shut out users of ByteDance's agent and Tencent's chief executive called such methods irresponsible; low 1 because Tencent cites general security checks
+ByteDance	iFlytek	FEUD	0	0	1	e33-026	Remark by name on ByteDance's spending and chips, not criticism of its conduct
+Cohere	Google	FEUD	0	0	1	e10-011	Research paper with universities, reproach aimed at the arena's operator
+Cohere	Meta	FEUD	0	0	1	e10-010	Research paper with universities, reproach aimed at the arena's operator
+Cohere	OpenAI	FEUD	0	0	1	e10-008,e10-012	Gomez's essay does not name OpenAI; the paper is not a company statement
+DeepSeek	Google	FEUD	0	0	1	e03-012,h5-172	Mild remark by Hassabis, head of the unit and not of Google; the copying charge is the government's
+DeepSeek	Microsoft	FEUD	0	0	2	e06-006,e06-007,e06-008,k4-087	Microsoft's president told the Senate of a staff ban and propaganda risk: own-staff ban and an officer who is not chief executive; store exclusion allows a 2
+DeepSeek	Nvidia	FEUD	0	0	1	e13-022,k4-077	Early access reportedly withheld from Nvidia; no accusation, and nothing it already had was cut off
+DeepSeek	Reflection	FEUD	1	1	1	e12-001	Reflection's chief executive criticises DeepSeek by name over data and hidden behaviour
+DeepSeek	SpaceX	FEUD	0	1	1	e04-008,h5-173	Musk publicly endorsed a claim about DeepSeek's undisclosed chips with one word; the copying charge is the government's
+DeepSeek	Subquadratic	FEUD	0	0	1	e23-005,n1-035	Technical comparison by name, given with praise in the same answer
+DeepSeek	Z.ai	FEUD	0	0	1	e13-024,e17-002	Remark from a leaked closed meeting, and a mild downplaying by Z.ai's chief executive that also gives credit
+DeepSeek	iFlytek	FEUD	0	1	1	e33-023,e33-024,n15-073,e33-025	iFlytek's chairman pointed by name to DeepSeek's reliance on Nvidia, and its managers repeated the point in 2026; mixed with open praise, so low 0
+Google	Huawei	FEUD	0	0	2	e26-006	Reported Huawei complaint to China's regulator, undated and possibly before the window
+Google	Meta	FEUD	0	0	2	e03-007,e03-008,e05-004,e05-007,e03-009	Opposite positions on app-store laws, not over AI; Google's policy post names Meta sharply; the two also fund a committee together
+Google	Microsoft	FEUD	2	2	2	e03-001,e03-002,e03-004,e03-005	Google's submission to the UK regulator accuses Microsoft by name of steering captive users to its cloud and AI
+Google	OpenAI	FEUD	0	0	1	h5-219,e03-013,e01-016,e01-019	Mild remarks by Hassabis, not Google's chief executive; testimony and an EU meeting are not formal accusations by name
+Google	SpaceX	FEUD	1	1	1	e04-005,e04-041	Musk criticised Google by name over concentration of power
+Huawei	Meta	FEUD	1	3	3	e26-001,e26-002,e26-003,e26-004,e26-005	Huawei filed patent suits against Meta in 2026; one closed by consent, the end of the others not shown; low 1 as they have probably ended
+Huawei	Xiaomi	FEUD	0	0	1	e21-024,e21-025,e21-026	Lei Jun named nobody and deleted the sentence
+JD.com	Meituan	FEUD	0	1	2	n7-037,n7-038,e28-003,e28-004	Public accusations over delivery riders without naming the rival; the Meituan officer who named JD.com heads a division, not the group
+Meta	Mistral	FEUD	0	0	1	e09-008	Remark on Meta's license terms, product comparison more than criticism
+Meta	OpenAI	FEUD	1	2	2	h5-193,e05-008,e05-010,e01-014	ChatGPT was shut out of WhatsApp from January 2026; general policy and partly undone, so low 1, which Altman's criticism by name supports
+Meta	SpaceX	FEUD	0	1	1	e04-006,e04-007	Musk's post that WhatsApp cannot be trusted names Meta's product, not Meta
+Microsoft	Nvidia	FEUD	0	0	1	e08-016	Reported support for an export bill Nvidia opposes; no money or accusation shown
+Microsoft	OpenAI	FEUD	0	1	2	e06-001,e06-003,h5-155,e06-004,e01-022,e01-020	Nadella reported as criticising OpenAI by name, on a secondary page; lawsuit and complaint were considered, never filed
+Mistral	OpenAI	FEUD	0	1	1	e09-003,e09-004,h5-205	Mensch speaks of the negligence of some competitors; only a paraphrase ties it to OpenAI
+OpenAI	SpaceX	FEUD	3	3	3	e01-001,e01-003,e04-002,h5-148,h5-150	Several lawsuits, some still pending
+OpenAI	Subquadratic	FEUD	0	1	1	e23-001,e23-003	Subquadratic's chief executive criticises OpenAI by name, mildly
+OpenAI	Z.ai	FEUD	0	0	2	e01-017,e01-018	OpenAI's own report names Zhipu and its state ties but charges it with no act of misconduct
+China Mobile	Huawei	JOINT	0	0	1	e31-032,n6-097	Announced ecosystem programme with many partners; no jointly built model shown
+China Telecom	Huawei	JOINT	1	1	1	e30-001,e30-002,n6-078	Model reports name Huawei as a partner and list Huawei authors
+Huawei	SenseTime	JOINT	0	0	1	e32-025,e32-026,e32-027,n14-027	Signed agreements on joint development around SenseTime's model; no resulting model shown
+IBM	Meta	JOINT	0	0	1	e25-037,n3-046,n3-047	Shared alliance; Meta not shown taking part in its model project
+IBM	Nvidia	JOINT	0	0	1	e25-035,n3-049	One Nvidia name on a workshop list; IBM absent from the coalition's launch page
+IBM	Z.ai	JOINT	0	0	1	e25-036	One name on a workshop list: attendance only

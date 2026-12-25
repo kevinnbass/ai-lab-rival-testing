@@ -1,14 +1,29 @@
 claim_id	claim	facts_or_data
 A1	Money rules out 1 of the 270 pairings between a Western and a Chinese lab, StepFun testing Nvidia; 18 of the 105 among Western labs; 7 of the 153 among Chinese labs	s1-002, s1-019; data/all/scores.tsv
-A2	Fifteen Western and eighteen Chinese labs pass the entry test, by the readings printed in the method; the sources here give the figures for labs whose place rests on money	n1-003, n2-004, n2-005, n3-003, n4-009, n5-002, n5-003, n5-037, n6-048, n6-051, n6-062, n7-005, n12-020, n12-021, n12-038, n12-039; METHOD.md 2.0, 2.1, 2.5
+A2	Fifteen Western and eighteen Chinese labs pass the entry test, by the readings printed in the method; the sources here give the figures for the Chinese labs, Apple and IBM, whose place rests on money; for Apple, IBM, Huawei, Ant Group and JD.com the figure is all research, not AI alone, and for SenseTime and iFlytek all research is counted as AI, SenseTime’s capital spending too; for China Telecom and China Mobile it is planned spending on computing, partly for rent	k1-075, k1-078, k1-080, s1-015, n1-003, n2-004, n2-005, n3-003, n4-009, n5-002, n5-003, n5-037, n6-048, n6-051, n6-062, n7-005, n12-020, n12-021, n12-038, n12-039; METHOD.md 2.0, 2.1, 2.5
 A3	Alibaba holds 33% of Ant Group	n5-005; data/all/scores.tsv
 A4	All of China Telecom’s known training was on Huawei’s chips	n6-078, n6-079, n6-080, n6-081; data/all/scores.tsv
 A5	Subquadratic’s only known computing is rented Nvidia chips	n1-017, n1-018, n1-019, n1-020; data/all/scores.tsv
-A6	Apple’s models are built on Google’s Gemini, its known training ran on Google’s chips, and Google pays it an estimated $20 billion a year	h5-107, n2-015, n2-016, n2-017, h2-076, n2-013; data/all/scores.tsv
+A6	Apple’s models are built on Google’s Gemini, its known training ran on Google’s chips, and Google pays it an estimated $20 billion a year (2022 figure)	h5-107, n2-015, n2-016, n2-017, h2-076, n2-013; data/all/scores.tsv
 A7	Apple and OpenAI are suing each other	h5-152, h5-153, n2-062, n2-063; data/all/scores.tsv
 A8	IBM trains its Granite models on Nvidia’s chips and also runs them on its own	n3-035, n3-036, n3-037, n3-038, n3-040, n3-041; data/all/scores.tsv
-A9	Anthropic, SpaceX, Meta, MiniMax and JD.com name Apple’s and Google’s phone systems or stores as something they depend on; Xiaomi names Google’s	n11-001, n2-033, n2-043, n8-001, n8-003, n8-004, n8-006, n9-001, n9-002, n9-004, n9-005; METHOD.md 2.2, 2.4
+A9	Anthropic, SpaceX, Meta, MiniMax and JD.com name Apple’s and Google’s phone systems or stores as something they depend on or are subject to; Xiaomi named Google’s in 2021	n11-001, n2-033, n2-043, n8-001, n8-003, n8-004, n8-006, n9-001, n9-002, n9-004, n9-005; METHOD.md 2.2, 2.4
 A10	The US has put Huawei, iFlytek, Z.ai and a unit of SenseTime on its Entity List	n4-075, n15-086, h4-054, n14-068; data/facts.tsv
-A11	Huawei, Ant Group and Meituan have published tests of rivals’ models, of small or older ones, and qualify as testers with two points of three	n4-080, n4-082, n4-088, n5-083, n5-084, n5-086, n5-072, n5-074, n5-075; data/all/scores.tsv; METHOD.md 1.8
+A11	Cohere, Nvidia, Amazon, ByteDance, Tencent, China Mobile, Ant Group and Meituan have published safety tests of their own models and of named rivals, narrow, small or old ones, and qualify as testers with two points of three	e10-033, e10-034, e08-002, e08-001, e07-043, e20-001, e19-023, e31-001, e31-002, n5-083, n5-084, n5-072, n5-074, e07-045, k1-018, k1-016, e19-025; METHOD.md 1.8, 2.14
 A12	Anthropic has publicly accused seven of the eighteen Chinese labs of copying its models	h5-158, h5-159, h5-160, h5-161, h5-162, h5-163, h5-164, h5-165, h5-166, n14-059; data/facts.tsv
-A13	Tencent’s license may be needed to publish tests of its model	k4-124, k4-125, k4-126, k4-127, k4-128, k4-129; METHOD.md
+A13	DeepSeek’s license sets no limit on tests; Moonshot’s and Z.ai’s put conditions on commercial use by big sellers of model access; Tencent’s may be needed to publish tests of its model	k4-124, k4-125, k4-126, k4-127, k4-128, k4-129; METHOD.md
+A14	In July 2026 Moonshot denied the White House’s charge that its Kimi K3 was distilled from an Anthropic model; DeepSeek’s researchers said in 2025 that R1 did not learn from OpenAI’s reasoning examples	e14-013, k4-066, k4-067
+A15	MiniMax’s and Z.ai’s prospectuses rank sellers of AI models under coded names that fit labs on the map	s1-023, s1-025, s1-026, s1-027, s1-028, s1-029, s1-030, s1-032, s1-033, s1-034, n15-070, k3-058; METHOD.md 2.9
+A16	OpenAI and Anthropic were reported in September 2026 to be negotiating a binding pact to test each other	h6-157, h6-158
+A17	Kuaishou files its models as general-purpose but builds each for coding or for long video; Li Auto falls just short on money	n12-046, n12-047, n12-048, n12-049, n6-074
+A18	Lawsuits between labs found in the last search: Huawei against Meta, Tencent against Baidu, a Douyin company against a Tencent company, Ant Group against Baidu, Baidu against a Xiaomi company (hearing set for June 2025)	e26-001, e19-001, s1-035, e27-001, uc-001
+A19	Anthropic bars companies owned from China, and OpenAI does not list China as served	h4-061, k4-134, k4-135
+A21	Amazon and Google use Nvidia’s chips	h3-033, h2-080
+A22	Amazon’s license for its open model forbids getting around its safety measures, with no exception written for research	e07-052, e07-051
+A23	Alibaba’s delivery service said it reported to the authorities that Meituan had its staff take dishes off Alibaba’s platform; Meituan told the paper that its survey of merchants was done for authorities and had nothing to do with competition, and the article prints no answer from it on the dishes	uc-002
+A24	The terms of OpenAI, Anthropic, Google, SpaceX and Subquadratic bar attack tests without their permission; Google Cloud’s let a customer benchmark and publish if others can repeat the test and Google may test the customer’s products in return	k4-133, k4-137, k4-138, k4-140, e04-036, e23-023
+A25	Nine Chinese labs publish the weights of their strongest model (for Baidu, its newest): DeepSeek, Moonshot, Z.ai, Tencent, Xiaomi, Baidu, Ant Group, Meituan and China Telecom	h6-081, h6-083, h6-085, h6-086, h6-090, h6-091, n5-001, n5-034, e30-036
+A26	Alibaba, MiniMax, StepFun and Huawei keep their newest model closed but publish an earlier one	h4-046, h6-088, h4-048, e26-024
+A27	Anthropic, SpaceX, Baidu and MiniMax name rivals in AI models in their filings; IBM names Google, Amazon and Microsoft as rivals of its software segment	h2-059, h2-030, r6-001, r1-001, r1-006, n3-052, n3-053, n3-054
+A28	OpenAI and Anthropic tested each other’s models in 2025	h6-107
+A29	Nvidia has a stake of undisclosed size in Cohere	s0-036

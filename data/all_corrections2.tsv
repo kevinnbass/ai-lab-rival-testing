@@ -1,0 +1,31 @@
+tester	target	var	lo	base	hi	basis	facts	method
+Moonshot	-	SKILL	0	2	3	(a) 43.06 on the list of Dec. 23, 2026, under the line of 43.2: 0, high 1 (it passes on the page of Dec. 24); (b) and (c) 1, low 0	h6-032,h6-028	2.14
+Anthropic	-	SKILL	2	3	3	(a) and (b) 1; (c) 1, low 0: its broad test of rivals is mostly of models since replaced	h6-028,e02-054	2.14
+Meta	OpenAI	FEUD	1	1	2	Altman criticised Meta by name; Meta's ban on chatbots in WhatsApp is a rule for all	none	2.14
+Anthropic	Nvidia	FEUD	1	1	2	criticism by a spokesperson and by name-calling in the export fight; no formal accusation	none	2.14
+OpenAI	Z.ai	FEUD	0	0	2	OpenAI's text names Zhipu but charges no misconduct	none	2.14
+Alibaba	ByteDance	FEUD	0	0	2	refused ByteDance's phone agent like many others	none	2.14
+Meta	Microsoft	FEUD	0	0	2	Meta's ban on chatbots in WhatsApp is a rule for all	none	2.14
+Google	Baidu	FEUD	0	0	2	one unnamed source; no accusation or cut-off shown	none	2.14
+Alibaba	Z.ai	FEUD	0	0	2	same event as with DeepSeek, read alike	none	2.14
+Tencent	Alibaba	FEUD	0	0	2	one rule for all links, applied to its own app first	none	2.14
+Amazon	SpaceX	FEUD	0	2	2	formal objection to an application; low 0 as no misconduct is clearly charged	none	2.14
+Baidu	ByteDance	FEUD	0	3	3	lawsuit decided; made public May 2025, day of judgment not printed	none	2.14
+ByteDance	JD.com	FEUD	1	2	3	ByteDance's company sues staff JD.com backs; JD.com is not the defendant	none	2.14
+OpenAI	Baidu	FEUD	0	2	2	public charge against listings that came through intermediaries	none	2.14
+ByteDance	Tencent	FEUD	1	3	3	a Douyin company sues a Tencent company, hearing Nov. 4, 2026; outcome not found	s1-035,k3-071,k3-072	2.14
+Google	DeepSeek	NEEDS	0	1	1	Google sells the open model as a managed service	k2-094	2.14
+Google	Z.ai	NEEDS	0	1	1	Google sells the open model as a managed service	k2-095	2.14
+Anthropic	Nvidia	NEEDS	2	2	3	contracts above $1 billion for computing on its chips; other makers' chips in use	s0-013	2.14
+iFlytek	DeepSeek	NEEDS	1	1	2	its own paid products run DeepSeek beside its own model	none	2.14
+Huawei	China Telecom	PAID	0	1	2	tender ceiling of about $3.6 billion for machines; no payment to Huawei shown	none	2.14
+Huawei	China Mobile	PAID	1	1	2	direct orders with a sum are 0.04% of Huawei's revenue; the rest is not printed	none	2.14
+Anthropic	Microsoft	PAID	1	2	2	more than $2 billion a year by one source, about 3%; its prospectus says no customer passed 10%	none	2.14
+Anthropic	Apple	PAID	0	1	2	staff use by press report; payment inferred, no sum	none	2.14
+SenseTime	Z.ai	PAID	0	1	2	sells it computing and token service; payment inferred, no sum	none	2.14
+Alibaba	Meituan	PAID	0	1	1	payment inferred; 1% of Alibaba's revenue is out of reach	none	2.14
+ByteDance	Meituan	PAID	0	1	1	payment inferred; 1% of ByteDance's revenue is out of reach	none	2.14
+ByteDance	China Telecom	PAID	0	1	1	payment inferred; 1% of ByteDance's revenue is out of reach	none	2.14
+StepFun	Tencent	PAID	0	1	2	Tencent's cloud sells its closed model; payment inferred	none	2.14
+Baidu	Xiaomi	FEUD	1	3	3	Baidu sued a Xiaomi company for unfair competition; hearing June 13, 2025; outcome not found	uc-001	2.15
+Alibaba	Meituan	FEUD	0	2	2	Alibaba’s delivery service says it reported Meituan to the authorities over orders it says Meituan gave its staff; low 0 as one paper relays it	uc-002,e28-002,e28-005	2.15

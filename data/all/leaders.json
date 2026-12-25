@@ -2,24 +2,22 @@
  "OpenAI": {
   "western_labs_that_can_sit_in_a_top_lineup": [],
   "least_chinese_testers_in_a_top_lineup": 2,
-  "best_total_without_a_chinese_tester": 190.0,
+  "best_total_without_a_chinese_tester": 193.5,
   "chinese_testers_in_each_test": {
    "seed7": 2,
    "flat": 2,
-   "b7": 1,
+   "b7": 2,
    "b8": 2,
    "b9": 2,
    "anth_up": 2,
-   "anth_down": 2,
+   "anth_down": 1,
    "home": 2
   }
  },
  "Google": {
-  "western_labs_that_can_sit_in_a_top_lineup": [
-   "Microsoft"
-  ],
-  "least_chinese_testers_in_a_top_lineup": 1,
-  "best_total_without_a_chinese_tester": 191.0,
+  "western_labs_that_can_sit_in_a_top_lineup": [],
+  "least_chinese_testers_in_a_top_lineup": 2,
+  "best_total_without_a_chinese_tester": 193.5,
   "chinese_testers_in_each_test": {
    "seed7": 2,
    "flat": 2,
@@ -34,7 +32,7 @@
  "Anthropic": {
   "western_labs_that_can_sit_in_a_top_lineup": [],
   "least_chinese_testers_in_a_top_lineup": 2,
-  "best_total_without_a_chinese_tester": 190.5,
+  "best_total_without_a_chinese_tester": 192.5,
   "chinese_testers_in_each_test": {
    "seed7": 2,
    "flat": 2,
@@ -42,9 +40,24 @@
    "b8": 2,
    "b9": 2,
    "anth_up": 2,
-   "anth_down": 1,
+   "anth_down": 2,
    "home": 2
   }
  },
- "best_total": 191.5
+ "best_total": 194.5,
+ "without_anthropics_accusations": {
+  "OpenAI": {
+   "least_chinese_testers_in_a_top_lineup": 1,
+   "best_total_without_a_chinese_tester": 190.5
+  },
+  "Google": {
+   "least_chinese_testers_in_a_top_lineup": 2,
+   "best_total_without_a_chinese_tester": 190.0
+  },
+  "Anthropic": {
+   "least_chinese_testers_in_a_top_lineup": 1,
+   "best_total_without_a_chinese_tester": 190.5
+  },
+  "best_total": 191.0
+ }
 }

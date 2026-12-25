@@ -14,12 +14,16 @@ def mid(k):
     v=[d[k] for d in B]; b=sorted(x[0][1] for x in v)[1]; near=next(x for x in v if x[0][1]==b); return (min(x[0][0] for x in v),b,max(x[0][2] for x in v),near[1][:150].replace('\t',' ') if b or near[0][2] else '',near[2] or 'none')
 OLDL=[l['lab'] for l in OL]; L=OLDL+list(NEW); n={}; diff=[]; rows=[]
 FMF={'OpenAI','Anthropic','Google','SpaceX','Meta','Microsoft','Amazon','Nvidia'}; PLEDGE={'Alibaba','ByteDance','DeepSeek','MiniMax','Tencent','Z.ai','Baidu'}|{l for l,x in NEW.items() if x['pledge']==1}; PMAY={l for l,x in NEW.items() if x['pledge']==.5}|{'Moonshot','StepFun','Xiaomi'}
-rel={**{l['lab']:l['release'] for l in OL},**{l:x['release'] for l,x in NEW.items()}}; alt={**{l['lab']:l['release_alt'] for l in OL},**{l:x['release_alt'] for l,x in NEW.items()}}; home={**{l['lab']:l['home'] for l in OL},**{l:x['home'] for l,x in NEW.items()}}
+rel={**{l['lab']:l['release'] for l in OL},**{l:x['release'] for l,x in NEW.items()}}; alt={**{l['lab']:l['release_alt'] for l in OL},**{l:x['release_alt'] for l,x in NEW.items()},'Baidu':'closed'}; home={**{l['lab']:l['home'] for l in OL},**{l:x['home'] for l,x in NEW.items()}}
 JOINT={frozenset(k.split('|')):tuple(v) for x in NEW.values() for k,v in x.get('joint',{}).items()}
+J7=R/'data/all_joint_wave7.json'
+if J7.is_file(): JOINT.update({frozenset(k.split('|')):tuple(v) for k,v in json.load(open(J7)).items()})   # METHOD.md 2.12
 RE={('Z.ai','Tencent','NEEDS'),('Z.ai','Alibaba','NEEDS'),('Tencent','Z.ai','PAID'),('Alibaba','Z.ai','PAID')}   # scored again on facts n7
 for r in old:
     k=(r['tester'],r['target'],r['var'])
     if k in RE: lo,b,hi,w,f=mid(k); r={**r,'lo':lo,'base':b,'hi':hi,'basis':w,'facts':f}
+    if r['var']=='FATE' and 'Baidu' in k[:2]:   # METHOD.md 2.13 (2), 2.14 (4)
+        o=rel[k[0] if k[1]=='Baidu' else k[1]]; r={**r,'lo':max(0,int(r['lo'])-(o=='open')),'hi':min(3,int(r['hi'])+(o=='closed'))}
     rows.append(r)
 def add(i,j,v,t): rows.append(dict(zip(H,(i,j,v,*t))))
 def count(k):

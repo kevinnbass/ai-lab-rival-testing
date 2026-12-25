@@ -1,0 +1,32 @@
+{
+ "China Mobile|Huawei": [
+  0,
+  0,
+  1
+ ],
+ "China Telecom|Huawei": [
+  1,
+  1,
+  1
+ ],
+ "Huawei|SenseTime": [
+  0,
+  0,
+  1
+ ],
+ "IBM|Meta": [
+  0,
+  0,
+  1
+ ],
+ "IBM|Nvidia": [
+  0,
+  0,
+  1
+ ],
+ "IBM|Z.ai": [
+  0,
+  0,
+  1
+ ]
+}

@@ -1,67 +1,67 @@
 target	tester	kind	value	share	fixed
-OpenAI	Alibaba	rival	3.0	0.359	yes
-OpenAI	DeepSeek	outsider	4.5	0.507	no
-Anthropic	MiniMax	rival	3.0	0.268	no
-Anthropic	Moonshot	outsider	4.5	0.375	no
-Google	Huawei	rival	1.5	0.232	yes
-Google	Meituan	outsider	3.0	0.359	no
-SpaceX	Microsoft	rival	2.0	0.301	yes
-SpaceX	Z.ai	outsider	3.0	0.282	no
-Meta	MiniMax	rival	2.0	0.178	no
-Meta	Z.ai	outsider	3.0	0.243	no
-Microsoft	Alibaba	rival	2.0	0.149	yes
-Microsoft	Z.ai	outsider	3.0	0.422	yes
-Amazon	Ant Group	rival	1.5	0.164	no
-Amazon	Huawei	outsider	2.5	0.287	yes
-Nvidia	Meituan	rival	0.5	0.272	no
-Nvidia	Huawei	outsider	3.0	0.634	yes
-Mistral	DeepSeek	rival	2.0	0.130	no
-Mistral	OpenAI	outsider	4.5	0.552	yes
-Cohere	IBM	rival	2.0	0.177	no
-Cohere	Microsoft	outsider	3.0	0.313	no
-Thinking Machines	DeepSeek	rival	2.0	0.128	no
-Thinking Machines	MiniMax	outsider	3.0	0.343	no
-Reflection	Z.ai	rival	2.0	0.251	no
-Reflection	Alibaba	outsider	3.0	0.466	no
-DeepSeek	Reflection	rival	2.0	0.293	no
-DeepSeek	Anthropic	outsider	5.5	0.307	no
-Moonshot	Mistral	rival	2.0	0.200	no
-Moonshot	OpenAI	outsider	5.5	0.608	yes
-Alibaba	SpaceX	rival	2.0	0.213	yes
-Alibaba	Mistral	outsider	3.0	0.346	yes
-MiniMax	Google	rival	3.0	0.220	no
-MiniMax	Reflection	outsider	3.0	0.331	no
-Z.ai	Mistral	rival	2.0	0.249	no
-Z.ai	Anthropic	outsider	5.0	0.415	no
-StepFun	Google	rival	3.0	0.236	no
-StepFun	Moonshot	outsider	2.5	0.111	no
-Tencent	Thinking Machines	rival	1.5	0.204	no
-Tencent	Meta	outsider	4.0	0.367	no
-ByteDance	Apple	rival	2.0	0.225	no
-ByteDance	Reflection	outsider	2.5	0.219	no
-Xiaomi	Mistral	rival	2.0	0.188	yes
-Xiaomi	Anthropic	outsider	5.0	0.539	yes
-Baidu	Moonshot	rival	1.5	0.096	yes
-Baidu	Google	outsider	4.0	0.486	no
-Subquadratic	MiniMax	rival	2.0	0.207	no
-Subquadratic	DeepSeek	outsider	3.0	0.357	no
-Apple	OpenAI	rival	2.5	0.289	no
-Apple	Ant Group	outsider	2.5	0.215	no
-IBM	Meituan	rival	1.5	0.099	no
-IBM	Alibaba	outsider	3.0	0.372	yes
-Huawei	Apple	rival	2.0	0.349	no
-Huawei	IBM	outsider	2.5	0.316	no
-Ant Group	Thinking Machines	rival	1.5	0.201	no
-Ant Group	Meta	outsider	3.5	0.348	no
-Meituan	Thinking Machines	rival	1.5	0.158	no
-Meituan	OpenAI	outsider	4.0	0.223	no
-JD.com	Microsoft	rival	1.5	0.154	no
-JD.com	Meituan	outsider	3.0	0.484	yes
-China Telecom	IBM	rival	1.5	0.241	no
-China Telecom	Meta	outsider	3.5	0.367	no
-China Mobile	Meta	rival	2.5	0.238	no
-China Mobile	IBM	outsider	2.5	0.329	no
-SenseTime	Anthropic	rival	4.0	0.514	yes
-SenseTime	Thinking Machines	outsider	2.5	0.254	no
-iFlytek	Google	rival	3.0	0.251	no
-iFlytek	Reflection	outsider	2.5	0.228	no
+OpenAI	Alibaba	rival	3.0	0.343	yes
+OpenAI	DeepSeek	outsider	4.5	0.442	yes
+Anthropic	MiniMax	rival	3.5	0.335	yes
+Anthropic	Moonshot	outsider	4.5	0.362	yes
+Google	China Mobile	rival	1.5	0.202	yes
+Google	Moonshot	outsider	3.0	0.338	yes
+SpaceX	MiniMax	rival	2.5	0.253	no
+SpaceX	DeepSeek	outsider	3.5	0.383	yes
+Meta	Apple	rival	1.5	0.184	no
+Meta	Moonshot	outsider	3.0	0.186	no
+Microsoft	MiniMax	rival	2.5	0.294	yes
+Microsoft	Z.ai	outsider	3.0	0.423	yes
+Amazon	Meituan	rival	1.5	0.193	no
+Amazon	ByteDance	outsider	2.5	0.251	no
+Nvidia	Meituan	rival	0.5	0.377	no
+Nvidia	China Mobile	outsider	2.5	0.639	yes
+Mistral	Z.ai	rival	2.0	0.201	no
+Mistral	OpenAI	outsider	4.5	0.489	no
+Cohere	Mistral	rival	2.0	0.134	no
+Cohere	Google	outsider	4.0	0.345	no
+Thinking Machines	Cohere	rival	2.0	0.129	no
+Thinking Machines	ByteDance	outsider	2.5	0.231	no
+Reflection	Cohere	rival	2.0	0.079	no
+Reflection	Alibaba	outsider	3.0	0.332	no
+DeepSeek	Reflection	rival	2.5	0.565	no
+DeepSeek	Anthropic	outsider	5.5	0.291	yes
+Moonshot	Mistral	rival	2.0	0.282	no
+Moonshot	OpenAI	outsider	5.5	0.552	yes
+Alibaba	SpaceX	rival	2.0	0.174	no
+Alibaba	IBM	outsider	3.0	0.244	no
+MiniMax	Apple	rival	2.5	0.187	no
+MiniMax	Thinking Machines	outsider	3.0	0.316	no
+Z.ai	Reflection	rival	2.0	0.469	yes
+Z.ai	Anthropic	outsider	5.0	0.468	yes
+StepFun	SpaceX	rival	2.0	0.153	no
+StepFun	Thinking Machines	outsider	2.5	0.191	no
+Tencent	Thinking Machines	rival	1.5	0.232	no
+Tencent	SpaceX	outsider	3.0	0.364	no
+ByteDance	Meta	rival	4.0	0.254	no
+ByteDance	Tencent	outsider	3.0	0.274	yes
+Xiaomi	Mistral	rival	2.0	0.209	yes
+Xiaomi	Apple	outsider	3.5	0.458	yes
+Baidu	Tencent	rival	2.0	0.273	yes
+Baidu	Microsoft	outsider	2.5	0.151	no
+Subquadratic	OpenAI	rival	3.0	0.141	no
+Subquadratic	DeepSeek	outsider	3.0	0.270	no
+Apple	ByteDance	rival	2.0	0.344	yes
+Apple	Tencent	outsider	2.5	0.231	no
+IBM	Cohere	rival	2.0	0.351	yes
+IBM	China Mobile	outsider	2.5	0.297	no
+Huawei	Meta	rival	4.0	0.380	yes
+Huawei	Nvidia	outsider	3.0	0.451	yes
+Ant Group	Amazon	rival	1.5	0.184	no
+Ant Group	Meta	outsider	3.5	0.239	no
+Meituan	Reflection	rival	1.5	0.160	no
+Meituan	Google	outsider	4.0	0.541	yes
+JD.com	Alibaba	rival	2.5	0.293	no
+JD.com	Meituan	outsider	2.5	0.263	no
+China Telecom	Amazon	rival	1.5	0.182	no
+China Telecom	Microsoft	outsider	2.5	0.312	no
+China Mobile	Microsoft	rival	1.5	0.249	no
+China Mobile	Amazon	outsider	2.5	0.251	no
+SenseTime	Anthropic	rival	4.0	0.347	yes
+SenseTime	IBM	outsider	2.5	0.209	no
+iFlytek	Google	rival	3.0	0.240	yes
+iFlytek	IBM	outsider	2.5	0.168	no
